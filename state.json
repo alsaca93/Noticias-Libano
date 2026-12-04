@@ -111,6 +111,70 @@
 {
 "title": "Sur del Líbano: después de la FPNUL, ¿quién escoltará a los civiles de Debel, Aïn Ebel y Rmeich?",
 "ts": 1796391307
+},
+{
+"title": "Boletín Matutino 2025 Opciones para el período post-FPNUL",
+"ts": 1796420231
+},
+{
+"title": "Diodato Abagnara, jefe de los cascos azules en Líbano, ante el final de la misión en la que participa España: «Es muy importante evitar un vacío de seguridad en el sur»",
+"ts": 1796420231
+},
+{
+"title": "En el sur del Líbano, un alcalde se prepara para el futuro pese a la salida de la FPNUL: “Vamos a plantar rosas y árboles”",
+"ts": 1796420231
+},
+{
+"title": "Presidente Aoun: Nuestro pueblo en Tebnine y en todo el sur del Líbano todavía recuerda con gratitud la contribución de más de 5.000 soldados belgas que sirvieron en sucesivas rotaciones con la FPNUL, ayudando a mantener la paz, limpiar minas terrestres y restaurar la seguridad.",
+"ts": 1796420231
+},
+{
+"title": "FPNUL: Continuaremos nuestras misiones hasta finales de diciembre, a la espera de resoluciones internacionales",
+"ts": 1796420231
+},
+{
+"title": "Limitar las armas es una elección del Estado... Aoun describe las características de la era post-FPNUL",
+"ts": 1796420231
+},
+{
+"title": "Solicitó una presentación de su homólogo belga sobre los acuerdos posteriores a la FPNUL.",
+"ts": 1796420231
+},
+{
+"title": "Francia propone un plan para mantener fuerzas de paz en el Líbano, días antes de que expire el mandato de Unifil",
+"ts": 1796420231
+},
+{
+"title": "Raji habla de la etapa post-FPNUL... y de varias opciones en discusión",
+"ts": 1796420231
+},
+{
+"title": "La Falange Libanesa celebra el Día de Bárbara en Marjayoun en medio de difíciles condiciones de seguridad",
+"ts": 1796420231
+},
+{
+"title": "Raji y Brivo discutieron las relaciones bilaterales y los acontecimientos en el Líbano, la región y la era posterior a la FPNUL.",
+"ts": 1796420231
+},
+{
+"title": "A pesar de las condiciones de seguridad... El Rey de Bélgica está en Beirut llevando un mensaje de apoyo al Líbano y un debate posterior FPNUL #LBCINews @petraabouhaidar https://t.co/JzVCHweMsD",
+"ts": 1796420231
+},
+{
+"title": "Corresponsal de MTV en Washington: La iniciativa relativa al Líbano de la próxima semana es un proyecto de resolución francés distribuido por París a los miembros del Consejo de Seguridad, que propone que la FPNUL, durante su retirada gradual después del 31 de diciembre, continúe supervisando la implementación de la 1701 y facilite la comunicación entre los ejércitos libaneses y el",
+"ts": 1796420231
+},
+{
+"title": "Fuentes estadounidenses dijeron a MTV: Washington aprobó el proyecto de resolución francés sobre el fin de las misiones de las fuerzas de UNIFIL, pero le hizo algunas enmiendas y habla de una retirada gradual y parcial de UNIFIL, con tareas y mandatos claros definidos.",
+"ts": 1796420231
+},
+{
+"title": "Información de la LBCI: Hoy, Francia, titular de la pluma en el Consejo de Seguridad, presentó un nuevo borrador sobre el futuro de la FPNUL y pidió a los Estados miembros que expresaran sus comentarios al respecto durante la próxima semana. Este paso se produce después de que París tuviera en cuenta los comentarios de los estados sobre el primer borrador.",
+"ts": 1796420231
+},
+{
+"title": "Muerte de Seán Rooney: el forense examina los controles de los vehículos de la FPNUL",
+"ts": 1796420231
 }
 ],
 "diag": {
@@ -297,73 +361,39 @@
 ],
 "type": "aereo",
 "un": false
+},
+{
+"body": "",
+"first_ts": 1796395138,
+"msg_id": "1578525652783726734",
+"places": [
+"Taybeh",
+"Qantara"
+],
+"sig": "Taybeh|explosion",
+"sources": [
+{
+"level": "B",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnbW1QYnRyZy04dE1uRnBCd1lXZjZCczV6UVROSl9jUzdLYnNZREtzZk90eEM3TnU0TXhhYThYeGxOU1M1eEt2Z3FvZw?oc=5",
+"name": "MTV Lebanon (vía Google News)",
+"origin": "Medio libanés o árabe",
+"title": "\"Agencia Nacional\": El ejército israelí llevó a cabo dos atentados con bombas en Qantara y Taybeh, en el distrito de Marjayoun.",
+"ts": 1796395138
+},
+{
+"level": "B",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95S1UzeTFpQ2pPMGRqTzdiWnhEcFY0SC0wTlRyTFo2eFh3VV9mMnVXMU9CZTlqTUVPWHJkYl82WURnUGNkQUtYTmw5U0xJMFU?oc=5",
+"name": "MTV Lebanon (vía Google News)",
+"origin": "Medio libanés o árabe",
+"title": "ANN: Las fuerzas israelíes realizaron dos explosiones en Qantara y Taybeh, en el distrito de Marjayoun",
+"ts": 1796395822
+}
+],
+"type": "explosion",
+"un": false
 }
 ],
 "pending": [
-{
-"line": "• [Dos cartas a Aoun y Salam como parte de los esfuerzos parlamentarios para apoyar la continuación de la FPNUL](<https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMWVPZG5JSUNYamRuTHpOVFZmMExEM0lhNi1keDNlcXNrWUszYi0xXzdrbWRXZXc5c080bzZxQVlGeFVIVklNRkhIUmtSTVpFV0l2Sk1DRFAzMXVWa0llRVVOWGt4cmJWYXVQZ05MLUFUQ1c0bWRjbEpNdXRzaGRaUUtKVHlYZ2hKZ0ZSYzlmVHNzRWdva01NTjdjTVlpZndwTzcxQlA4QnlmTHhzZjJqUTFSMFRqV2gwNE5EcndaWkk3MmwyM0I3LTBqWlNkRm9kdDd0YUtnbUZsSl9ZeWhmeEJhaExwRXYwU1lTelZMc2pBdmtSN0dtOHJPUzJyYUlXc3VnZWlsd1lNcG1JSGszY014WWxTUlZBMGUtQlZPdzQyWkh2MEdZUGhWQVF4dEJoV3hRTWtyT2ZhaGR3WlhsVmNOdDNMTXdjZldtVVBtM0pvNEl3UTZsMVJsa3E0enp4aEFQTEV3YjZxQ242MkJpdFVSMzRRWnVzNW5uSUZHVE9XSm96bmFHY2FwemJNM1MxMWdyZzQzc0MxY1BDWUdweWMtcVM1Yk1zaUlrNFFGSUlNc1JFMGNENTlTV09QN0RYUzJPRkw5Qm8zaVhUeFNaOTloYXU1bWdGMlROY2hNOWdQUW4wb3pjX3F0M2xZT2hh?oc=5>)\n-# الديار (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [Los representantes entregaron dos mensajes al Presidente Aoun y al Primer Ministro en apoyo de la continuación de la misión de la FPNUL en el sur](<https://news.google.com/rss/articles/CBMisANBVV95cUxNNGhOUFlRQjFuU1o4SC1EbkVDZTFyWTF4STI3dERkRmFJVVNfc1ZiLTI1MXAtalZraWRlSGdiYlhOaTZKc2J3SVQxRC00SHN1MDc4a0d1cmNRck1WVUVneVV4QnktZzZiYWVhX1ExZFRvZUx5YV9TYnMwU3RhQmtYY2ZkOE9JNXFuZ25OM3ROSWpVUHVheHpYVFVfZlZOamlhNnNKWjZjWTh0YUJ1ZUpNSDBISFVhQVBCT2JoVU5DSlQ2czVuRDVyMUp4dlVjR2RTS2NDUUNuYzh0eVVQel9Sem1FbjhtNE9BRFVNLXFST3puOHBvc3ZPMWFpbm9TajluRTlfMGd4WDd0YkkwSUtJTjJMdV9yQWMtZzRqaFBfeU1nZC1mZXEzb2YwcF9IYmVOVlpkWkw3QTZ6enJBYU93d2xFZzA2QVVoY1lUNnRzaUlURUZ2cWJDeU95V0YxVjY1eVlLSzRubWhCTnE1a2FORjZQZnBWbVZYUUY1aGotMURnX0xLRTlkd19QNnB1dnVkM3VjclRrMks1Y1pwcGo2VzRiVFc0M1Q0ekZQY1JzVHE?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B",
-"ts": 1795897351
-},
-{
-"line": "• [16 alcaldes franceses en Marjayoun...una iniciativa de cooperación y apoyo a los estudiantes -...](<https://news.google.com/rss/articles/CBMiggRBVV95cUxOVE9XU2gxcE53SnFja1RGcmtxaUZCRmFVVmFIZFRwTGFwT2t3empIZ0R0THhBX1dqRWgzT1VVdkxMYU5sV09jam9ON2RFeDhfRlh0VWdwTnplY0FHb3M5UG1VY3VSTHJDdjdLdlAwMlppNkVyNXpnVDJTMzdtSWdEMVhKSGQ0OVVYZnk3V3BsXzJVWVhvSFpieHRqWDZOUjF0WTFpQ1dpUmJXNDdsMXJ5ME4yeHZ2RGpjX0lHbndRSkdORmgweV9VYmJxTDFid1RyT1lmN3g2RlFEOFZXZ3ZybDg1ZVc2dmNVdTJ2Uld0azFaREZoWThSRGhhR0YwTXVlOEo0QzB2WllPeDRFZllYM1AyeWlaV0dPQ1RlQnVfS09MV0FxNDVrT2J1V1NBZmxmZjIxekhkSlV5SkFKZWN4RFpraVZHbzcwOTdxaFZLQUwzQjNKSlZzeUI2M01IZ1RJa3Q3ejJfb2NGTnpuelJBbThVWHZCdHRyR3ZGZEViUFhVdmt2RmZqaVNRZVZSYVZiZmNwbVdWalV4emh3czRTeEptWDNmajc5VkNlZjNHLWVnU3dOcF80N3dtWHNxT1dva1YydGdaVjBxQy1jN2xmVVpVcFpoUThlSHdYMnNiaHRjcm1XN3RqSzZSb0tGUlhyZW5SV1ZnZEo5OVZPYmlyTWJ3?oc=5>)\n-# LBCI Lebanon (vía Google News) · fiabilidad B · Marjayoun, 2,9 km al SO",
-"ts": 1795897351
-},
-{
-"line": "• [Proteger al Líbano del vacío después de finales de 2026... ¡Una medida parlamentaria de 86 representantes con Aoun y Salam para establecer el paraguas](<https://news.google.com/rss/articles/CBMizwJBVV95cUxPam9oYkpQTGpNZko5QjNzYm9JT3hqTTNzWXFoMUhyVzV6Sl9WVGI4ZXpHRU9zNXp5dTd3YlVKUmxOOVlMZElvUE9IMTV2TEw5S0xiVTV0MDB2cHlmdmN6TTlkYTFxYWZySXZPZTU1Sm1uRmcxS29COUQ5Mk0yOVIzWHUwczFjZjRpczJydDdUSlc3ejJXS0wtOXZSUk5DcS1XZklOZVBxWlN6Z1dlVHo0WXpTTG8xSDBrNUFzb1pCQmZIZExUQ3RBZjVDakRPY3lnb2FOQ041aE01TFRSNWhJbmtKWU53em0zelAzZ193RGcxWmx1N1V1NkwycUROYWJ0WUM5c29QYzd4emsteGw3Vy1XaUFycVhTWld2Wk5Sc0JweDlrN3ZHUGMxZE01YWZ6RVBiQXRJd0FrS2tEMm1RWl9JZzc1UXpCc1ozaTcybw?oc=5>)\n-# جنوبية (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [Céntrico | Un proyecto francés para mantener parte de la FPNUL más allá del mandato. Salam: No cederemos a las amenazas del partido. Geagea: El Estado](<https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcDRtQlJqLTIwRkVGLU5ETnpsUGRFby1vNnY4UGk4Nms5d29yeU5ONGZhc1ZCQ1o2dUVubFRza19YakUtck8tRFpYNi1IZy11djUxaWx6MHpzNVAxanZmTHNkbll3ZjhvZGNlbnp4SWVGVkMxRjV0bmFtMkNQVFBKcFdYU2VkYURrbVVjNW5sZHVjOTJGSjdVWDZaYjl3Z0p5MDhSa1lNWlo0X01WNnA1NFl5c2NnT0p2Z3NzUWVacmxZcFZhTnlobWo5X2hzbUFRRmhOeEIxSDRSelZpSzZKb01QV2NfbVhYeEV3ZUZ0VElRRjRJUW9lV1BLTFVTMUlqRUpzSDJPZW9jYXpmQmphNnBKLThvX0p3c0xSZ2tUNEY3YmdtZnZ5Q01oTDFydTZvdktXRGpKcXRqeFIxSkRhejl0djlQaGFTdHBFV29XTXBCdGd0cVQtMjYwZ1luUEg3dVc1WE1lX0sxQQ?oc=5>)\n-# المركزية (vía Google News) · fiabilidad B",
-"ts": 1795897351
-},
-{
-"line": "• [Antes del final del mandato... ¿una sorpresa internacional sobre el destino de la FPNUL en el sur del Líbano? |...](<https://news.google.com/rss/articles/CBMipwRBVV95cUxPem9oUkhJWUZ3eXQzRXhxZVZTSDJJZlUxY0dmMEM0SFJ3ME9jbWwwQ05xdVpiZXZGdWdlam84RVFSVl9EZUJyRjNKc3gyR2xiM25TUU9KTzNqRkQ4aHNncFlJcVlncnhHMVJsNDkxMENNZFFxeDNmT01BbEFDSkgySWItMy11ZW5hdmZsWU1oT2RSOTJjWVFEcWw2SHdENFpxVmdKUlhSUG1KNThwMXUwRXVJM2dmSUdBNUFOdDJfMmFXeEZma2NJcEdvZ3c1a0RMOGZXeEVHSi1mOVZPcXdGV0oxaURYVlMxbUxEeDdfR1BzQ2d0eFVzT3VkazFtN1ZfVU0tekRzU3ZEa05fM2FTMUpOU3ZWNWlTU3RjUFFlNzF5dHF2Vi1xRTgyNU5XNFFERFpjV3V2T1VLVFFMTUVGQjI4Q3ZXMVhZY1Bwa1o4a1NBRVI5R1l5QWNzNXhuYlNXNUVXV3lhdVJjZ2w0YmI5U3NvTGFLQWNfWXJQNzV6UGV3TEg1QVVfMjlZbm02VUFFUi1LOHZsanZSQkw4SEZXZUZ1bC1MLTU3dzF5dm9mRWRISDQ4QUI3dk41c3pKSFdqeFJqR0Z0dzA3T0t6WjhsV05IeE4xUGdfenJIbTNLS1pJZGwxVXBwUW9ESkRjTGxsT2w4dzdsazlkdkhCRDBzUEVYRUEzYnlCTHlMak9GUVBhamhESEJQb3k4YVplR0lQemd6a1N6VQ?oc=5>)\n-# aljadeed (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [El Líbano pide una prórroga temporal del mandato de la FPNUL](<https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2tCZkU3cGU2M1dnSGFUS2Vza2VoM0pYb0h1cmRXMTdtS3M4WkZ1d01NQTJHRG1Ucl9vSWZWQUd6RzFRWG1hNFo2R1laZHRmWnBkOWFmOVp6MkJHZ2xleWszdlI5WHdTQ0p2ekFKVmtBVkt0bDkzRy1TNEFySHg3TkVNV0c4dFlOaUFiSzNwaXM3V0M3VGVXV092eVBWdVdyWHRSTUMtanctOWdaQko3RzloTW5JWlcxa1ZHdG5NNl9ZRHg2ZTVOWHp0UC1sUFA0VFBKQWxBZDY?oc=5>)\n-# Le Monde.fr (vía Google News) · fiabilidad B",
-"ts": 1795897351
-},
-{
-"line": "• [Actualmente... ¿Qué está haciendo la FPNUL entre Beirut y el sur?](<https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DZXhTRC1oclVxSDRlR1lzRThfVDdmVW9IVjhTRXI3ZVNoRS1lMExhYk9TYlZfLTVrSG4xQVV4Z2lBUS13ZW9QUjBJdXd0OVNQdTdN?oc=5>)\n-# شبكة تواصل الإخبارية (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [Apoyo internacional al esfuerzo de Francia por ampliar la misión de la FPNUL e implementar la “exclusividad de armas”](<https://news.google.com/rss/articles/CBMiugVBVV95cUxOLTdtTGo0WDc5bWhmZzItNmVFN2RGNzFobzV3eUVYMGJBN0d3YmJEZ1VFQUU4cXRxR3NvYTNnSExhUC1JRFVHRW1XZGw5UE1KejVLTldnMlZYSEVPWndlOHFibVhmTG5nbzBJT2lpWXBCQk9reEl1cm83SWxvdnMyRXBFTDU5SmdnWkpYa1kwSXRsT1NFVUR4RXd6bzZLRGdoZWgwaWdzX2dYcTVSSlJRVWZWcWhuUHBkT095ZzVzbTBzMTd2UHBCMmRqRTBMQjBTdllhRVBWNUE2dXh3UzRISktZOXEyZXpZbWZrR3V6ZDlkV0JudE9xaEtfMDBob2hpdkc4RUFQZmYtR3lfVlQyRHVSeEVZRG9TdXhmMFVxdWhrclM5MW83a3FaZFFINjRfc0QwaG1NZmh2WW9wazR4ai1DQnZvNng2ekJWVWVLMEhJdGlCcHEzNnRJVVN1UUtnNGNGSzFtRVJsekJLcnpwVXJtYUxkVWtyb011M2N0eE9MSE1TakZaOFgxc0R1RzVpaTZid3VPTnBqNjFTQ1ZodGNVVGc1M1labU9EOXduMVJ0dlhESXRGMGpNcE1CdnNmSThERHFwN2tGU3FHUkZCOXpOdjZGU1NWMVJFaU9ETWl2cGsyZWg5NDVTcDZBWGlYNk9Hd2N5VTNsLTJzNHJKUDVTMDRab1ZlTUtETnl4LXk5Vmx5d25SX0kxbVV4TkVTdm1tNEJ1VU1KazNKSDhDd2ItZlpzMzhiRUlRQ2FOenBWcVFYLVhaeDgxZGhLR0N0cy1IU1Bid0F3cF80eUVxN3g3TkRNaDNvLVIzUmJ5NDZBWmM2UnVjbWk4bWtTV3JBRnNUU3I2Y09lZktYRTRjNzVZT3ZMMmNuZFM2X09yX3hmSTNPOUppYnEtMXBLOE85NXRudE9jTDZUUQ?oc=5>)\n-# الشرق الأوسط (vía Google News) · fiabilidad B",
-"ts": 1795897351
-},
-{
-"line": "• [FPNUL después de 2026... un proyecto francés que enfurece a Israel](<https://news.google.com/rss/articles/CBMivgJBVV95cUxPd0FhX2RVdkx5VFNqLWRkQVluMTB4bTg0aXVCZ1VOaXBWNHFFNzhPU0J4WlNpQ1dSWVE4b3BjdlN4a2NtMzNKMk5ablNlcGhJQUlqbWw0eTZHQmFJQ09odVQzMWFIQkJ4VkVkakgwMGhJNjhmSHdJVGF2dGt1b3I5VTlISXVTV0N1Ql9Tc3VOWU1YZmVrQ3lULURpWXNzbFMxZlNsMnpRWjQtTXNqbThSLXNST0UzNW9qcG4zN1k1WllIcXpOZlJFUm1YSmVaQjg2N24wMkxHZ19OYWNBZjlBVkZEZlIwQ3dUVkdqTEU1anZqems4MVJpeXQzcWt3NVJSbjh5M0FSMEtJeE45S2xsc1gxMGpISHZXU19rTERNMUg4MDRPNDNaZFB2TFpURXNxN3IzWHR2clh0UU9rb0E?oc=5>)\n-# جنوبية (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [Ante la medida francesa respecto a la FPNUL... ¡“fuerte oposición israelí”!](<https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjTHgwMWk4VmZtdThkUXN5bUNYNXd4RWNwNUI1ZENURG1LSzliTjY1Sm9yd1VjZjJJWVFWWlRFUmVleUFpcUJvT0tEMA?oc=5>)\n-# VDL NEWS (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [¿Tomará el Consejo de Ministros libanés decisiones excepcionales para organizar la fase post-FPNUL?](<https://www.annahar.com/lebanon/370688/هل-يتخذ-مجلس-الوزرا-قرارات-استثنائية-لتنظيم-مرحلة-ما-بعد-اليونيفيل>)\n-# An-Nahar · fiabilidad B",
-"ts": 1795897351
-},
-{
-"line": "• [La ocupación israelí amplía su control en el sur del Líbano y sustituye a la FPNUL](<https://news.google.com/rss/articles/CBMilARBVV95cUxPS0ZEdGFyRXRfMTI1RzJMTGZnek9lbVpYVTR6RnliUFNUV19OcVNydmNnX0xiTWNYOGJKSzN5ajZRUjJOd2JWQ2VLUWpULV9oYVVIcUQ1cENkYXpieW0wZk43cXotcC0ybjZQUGZlc2xQV2k4SDhvRG9IaDhHTG9LYWNZSDFzTXU2eXdnaDNmUXQ2dmd2N2YxeXRhNnVqT3FUSHpmSW8wZGFfRlEtaTBDQ2xMZUVsN3llMG54bE02VjdtemFRa3VCNjd5ek05Y2lzYmtQV0JheEpITURQZ2REOU1zU0xUYzRYZXRKODBYUFRjdV85U2ZTSWwzQ21peG1qNEdtcDJtUU9aRk9fMXd1RUFxUEJoSWo0dUZzR1BiMnlJVEhrbXgwSlZOSHFqcWN4eUlIMVFoX2FaTEtPVV9GOVo0eHg4cmpSY3V6cGpVcUlaUUQ5cUxhRW5iV3F4cWQyeEpncU80UTMyajNDeEpnRC1PMjEzSjNvRGl6c0lqX0t6UWZHNDVvUUVSTUxhci0yaHVGblJ6cUV5UXVoSjA4b0wxVktoY2NMSDVTcTJsajEwZXJMTkdaTm5pZ051d1ZsdjE1RnhiZHdYbWFlM1JMSFVBeTBLdTZxY004UGNqRXF3dzBnck9BMkV3VFlCNWs5a2RnVUhTbHpCR3pvcUtxR1c3QkFnX2JGeGFuZXd0cmk4Ri1a?oc=5>)\n-# قناة العالم (vía Google News) · fiabilidad C",
-"ts": 1795897351
-},
-{
-"line": "• [Fuentes oficiales dijeron a Al-Jadeed: Existe una similitud en las opiniones sobre la FPNUL entre los estadounidenses y los franceses, específicamente](<https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKNlIySlJPYjNHRXR2N0dzTndQYmY0cHg1Q3ZSM2tCOUxFWUdFU3liSHkxNkg2UVVmZ1Q1QkdfSkpuQ1N2YjBXMVB1VQ?oc=5>)\n-# VDL NEWS (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
-{
-"line": "• [Francia hacia el sur del Líbano... de la solidaridad a una asociación firme](<https://www.annahar.com/lebanon/370785/فرنسا-نحو-جنوب-لبنان-من-التضامن-إلى-شراكة-تصون-الصمود>)\n-# An-Nahar · fiabilidad B · Kawkaba, 2,9 km al NE",
-"ts": 1795897351
-},
-{
-"line": "• [Líbano: Dos años desde el acuerdo del 27 de noviembre... ¿Qué se prepara para el sur después de la FPNUL?](<https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IQU5rbkhnUWhGUzMxaUdoT2hkRDkwVVRTamR2c0Jrd1czdXB5SEFrWFV1WC1JdnRhTjdQQXBSeEJiaDFXcjNMVGtWNTBPdFcwMHow?oc=5>)\n-# شبكة تواصل الإخبارية (vía Google News) · fiabilidad ?",
-"ts": 1795897351
-},
 {
 "line": "• [Una iniciativa parlamentaria para actuar con las Naciones Unidas e iniciar un camino de apoyo para la continuación de la FPNUL.](<https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmg0RkpsMnVUT1YxdTJKRjZxcm1nVmI3WlZxcld1blhGX1VDVm82eU51YVJFZzBFUldzaElDUDVWU0FjNDZmMU1DOHRhN1FYS1FiOWYxWm1HNEItTkFfQ0hSelV6R2Q0OFQ4OGktbzBNOG1oY2VtamQtdjZlUzNoM3hDbnlzdmJNVm1PMGpFY0NpX1doV3g0cEV4YjJ1R3hFZGtucDlxNVNob1BxZGtkUDMyVzViNlBiQ1FPT21WQlZzVmZzaHI2ZzRQYUY3VWU1UGViU3ZkanpKdXJEbzkyVEZCeDF3Wjg5WHd6dFZpYUFITmVKVDRIQUFEZDZwRGZvU05Ea2JxdFJMN2pSVTdrMGt2RFBYLW1tQjVOT2VTQTVmWnh4NWZma2gyQ211dzhHUGZWc1FSMXB3U3EzVUVLOG9pMDJRbE5VazVwV2ZTc0tvbnpDWmlUSG5TMUdOU0JkclFYRGNfNWprY0wzV1N0b3dla0g5QUdsb3R1NG1wbkNtT3pJTmYyNzNUUTEzbkJsSVFBb011S1hHN0tJVnFCWmpSUGwtSm5YcHVqdkV1ZDZpa3FIc0JNRkJIbU9rUW5kbGpndjZmdkI0eXNYb01RN3N3b0xXZlNHaVRGV2c0MGlwcjNtelZrMkxnV0tyVndqaWVfZmRpbmh1LWFUUm9aekZMMnIyTFlCOWlrbF9hNHYxUjExX1gxZ09TTHhZTzdaRm85SFItSnRFekhIN2NFSUxiUWNGNFJpYk9lWWhzU3RzMlRkY290eDhWOXhMeEVEeldEbjVRZWZVdFJmdm1NZDJaWkVYdlFkd1VhbnN0UVdHejg?oc=5>)\n-# tayyar.org (vía Google News) · fiabilidad ?",
 "ts": 1795942903
@@ -1071,6 +1101,70 @@
 {
 "line": "• [Sur del Líbano: después de la FPNUL, ¿quién escoltará a los civiles de Debel, Aïn Ebel y Rmeich?](<https://news.google.com/rss/articles/CBMiogFBVV95cUxQcHE4VTRYY21wY1UwcEF5Q3JJRXluUXRNSWxPcEY0SnBkWi1MQlZidDZ4Q1R1WkZBWVl0UnBNZXA1YXVoaGY2NFVJdElKTHZrX21uU0tDT0wxcHZ3dVZNRnBtV3hiNUpiRjNoR2F6QUY1alVfV185aWdidnpLRWs4REV1M0E4Ym56ejBkSjNrU3VtcEdfa21RNUJMa203SWZkcUE?oc=5>)\n-# Libnanews (vía Google News) · fiabilidad ?",
 "ts": 1796391307
+},
+{
+"line": "• [Boletín Matutino 2025 Opciones para el período post-FPNUL](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY3JZdkEtaXRKZS1tU2FEeTN5R0dJMl91U3I3OGNrbjE2c0VzNUtrRkh1c19NT3o1VVZIM3VfVmJWQlJGWURxSWhTQTcxVU9WQ0FxX01iNjZsbVUxMGJwcQ?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Diodato Abagnara, jefe de los cascos azules en Líbano, ante el final de la misión en la que participa España: «Es muy importante evitar un vacío de se](<https://news.google.com/rss/articles/CBMiowJBVV95cUxQWTRPbURlNU16ZWVkMTVPWm9CcHVXZnR4YjR4ZXJYem93WXMtZlpHSFBqZ1dGTWExZVpVWExhUzJ6Zm9zcVFqallCTXIzWm82VmdocVNXMktJNkRGb1VPQ1htdUJNOHA0bVMzYUVrVnlxeFpidDJkMzluRjF3OWVXWmpaY1luZ29jOFViajhNS2Zab1JSdXpBSXlBWXlzRk1FVDJZazQ5TVpBUl9CamJoWXB1UWVzclVJSnE5YXpqNTBtMXNmVlZUZmdNR3lfRFlDNy1rQzVtaFhudEJIQ3hGOTJxRk8xa2ViZTRiTVgtTHRCY2prS3gxRUtkRDVKNm9tRWRzRm9Mb1oyc2JFbEcwQW9aUUROOFNJbXR5dXgwUE5iWE0?oc=5>)\n-# La Razón (vía Google News) · fiabilidad ?",
+"ts": 1796420231
+},
+{
+"line": "• [En el sur del Líbano, un alcalde se prepara para el futuro pese a la salida de la FPNUL: “Vamos a plantar rosas y árboles”](<https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGszOUdFS3BJeXltVmZUXzdvVHhXQW9haU9nY2drWlJRMEV5elM1clU2ME1jdm5LNGhZMi1vUTkxanhKWEgwcWlFcXpzdjR0aTB0THpNQi1vSDRhTV9DNVB1Q1ZyZ2NzN3RBd3NGR0xKOU14N0trN25yaUV2cGQ0UHVhU3FMWGR2V0FydEN5NG0tazFEUFNXT3RXb3Fqc0dBcDZMdVFTZmNvVGpBczB4QTRvSjhDM1hlbUhZaUQ0TWtqVjNGbUd5bFdOZkg4bWd3OXNFbmtMZ19XUVRmbkNiR0NldXVQOXNMTjdfbi1JX29EOVRqQlFjYnIzaUk?oc=5>)\n-# La Vie.fr (vía Google News) · fiabilidad ?",
+"ts": 1796420231
+},
+{
+"line": "• [Presidente Aoun: Nuestro pueblo en Tebnine y en todo el sur del Líbano todavía recuerda con gratitud la contribución de más de 5.000 soldados belgas q](<https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYWWQ0TlBWS3FTOUJrZFIzY255aHVtUFN3RG85WkJVRm5zeW02TUFWak5TbkxsT3p1MnllaGdrN2JKZWdtR3Q2TXlQR3N4dlE?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [FPNUL: Continuaremos nuestras misiones hasta finales de diciembre, a la espera de resoluciones internacionales](<https://news.google.com/rss/articles/CBMiwgJBVV95cUxQRldIV2h0S0tPV3B3ODJZZ3JodDBsUlZiZVQxWXpBY2xhb3hMS0FJMkNaX2FJWERHajRlenQxSGhhSVFwSUFaVzJZbVFWV0E1Ri1sUVVYTmlSWEg4NzN3R2hOUUpTQjhoTkEzaHhmUVgwamxCelJOTzZQTVJISmpCd05qMEJSTWQwWlMyd2NLSnpraFY3SGdpejlTcHJfZVBQU2dPbFRlQUVCdFM2WFFHdXI0Yl80ZHQ0RXFRQkRTLTBaOVVtWkEtUWRHN1BKZTRDUnRyaTRJYWljLTNZNHc0LXNQOF9DZDBzRTBXOE9TMmMtNV82R2NnUnIwQnp3QzFqOVpBWDdoMndoLVNoal9SZFRRTlJ3VUFpQmxQdGpmaGlETEtnVGE3MG5hUWd0cktORmtkLU16SDBHNlNsMnVzV0pB?oc=5>)\n-# هلا اخبار (vía Google News) · fiabilidad ?",
+"ts": 1796420231
+},
+{
+"line": "• [Limitar las armas es una elección del Estado... Aoun describe las características de la era post-FPNUL](<https://news.google.com/rss/articles/CBMi_gNBVV95cUxNRXltdzQzUXdGU3RESWR0MnlyZXlNU3NaVm1CM3NxN05yV2FfUTVLSElXQ3ExdnBfQmRDenZoZnk0a2RfVGhMN1NjTGppTFI1TVVpV3NkaGVzZGhqY1UtdFp2b3VTU2xFcWZsZ3RTR0hDVEVlSXdXQWY1cXlhRktWcnFyWDdjRzlZWDFsSlltVlVNNEZTS1ZLVGZ1TGE2RUljZzVHSFZWc3VhZkwtckZScnZhc1M1Y0taSmVrWGNOVGEyeTZ0M3dnRzVnRHlxeXJvODlPaWthUWpxTUt4OWRITmM4aWp0Q0xEZ2hBdERsTU15U2FSQ2pQalZwNnJaNjdkRUJCS2tMem1fUWF5cXRwU0ZxaFNTUko1bzRXTVBsNDAwa2RCOW4zZUp0bFprYjFFMmdxQVdqaXNEQXA2SW1HU3lBem03SHJ1NlZjLWhsaGxGMUR0MW90aF9qMnVOTTlvTTlTdDZxNGc1MnNDQUxSMF9Ebm8xMWhidFJicHlqYVE4a21aMnFBdldDRURpVjN1N1NZVGhWLXdza0VaaXJvUWZ2cFdISERGREg5SFp1N2VnWHZqZS1yWl9RQ0M5OU9WTWlXcVhPbW1LVWQtdUZ3UVhWbDB1ZkJIbU0zbk14MVg5V0xfTG5GQlFOM0NpYnVUUmxXakt1bzJWeElQRnc?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
+"ts": 1796420231
+},
+{
+"line": "• [Solicitó una presentación de su homólogo belga sobre los acuerdos posteriores a la FPNUL.](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hS2ZaYUUyQUYwbDJCX0FNNWdEZUJYQklDN2R6LTRHREhJVUoxYVFkYlJKZkZFZ3EtWWtzSlBOSXd2OGNtenZROTNtcw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Francia propone un plan para mantener fuerzas de paz en el Líbano, días antes de que expire el mandato de Unifil](<https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeU45dUtWWkt3aEoyNmFGX2EzQU1xM2wxc2picUVkcmtpTXpueTZyR2s4RDRHVzRIWUFpMDd4RnZaS3ZrV3Noc29IS2xxOU1XbHNpc0c2M0FKdTNhYzR4QWlRejdmZEJ5dDBrRkE2Nk1RQ2RjUUhVWGpDU3dFSDZsczc4UnBNZTRLaVpYNmJWWUhydG1meXF3QkNZVC1iaW16bjlYc250VGZJQjBRM282aDlzeG5ib25UUWFXblluTENhY0pWVlVkMW9XVEkxY25Fakhnanl1SlhLUQ?oc=5>)\n-# The National (vía Google News) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Raji habla de la etapa post-FPNUL... y de varias opciones en discusión](<https://news.google.com/rss/articles/CBMi3gNBVV95cUxQZ0J4c0pTNnNfdzFkd1dkQS02M2dEOFFtcV9XZ05tYkxJTTZWS05Md3NDbi1JcUVXeDl4TnJjZTZ5WXlpbklDMmVEc2FvWEt0eHlIWWRqRUxlLUZCNHRzRE9uSTlBNVo4WEFLUXptOWpZaENxZ2VpSlFENk9PVk5uZFlhZ0Jyb25UOWxUbjRFRi1JT09aNGgxQ1d3dzFUTUJfNjc5eTE3RkRYU3lFMk5SRVN2MXp1eWg1bnFuby1NRVVVb29SQUJub3VCbjY3emh3WEV0RnhHS0w2U2xrakZaWk1zZ0ZXd2JNc0dfQUtoNGZYZjRlTElTanlYdEtHQVhGb05kd1dQczlxTDhHNnJLb2hzbzNzVDJqbWhoZF9UNzdBZldRcDJOalJUTUpvdkdvME8tUUJBVkh3MlM3M0JVcF8yWE1pOUdQdVNMVm1MRWNGYXlMWEQyXzQtbk5OazltVjNEdHlUQXJlakJGMjJ6LTl0ek5TOWNaVUV1VDZYWTRyeThJNUtyY1Nnc1g4T3RFYzhFeVVFdVAtQVo5MU5NUkdncm9IWDgxcEhrVWZybWlBWDl5dmhoTl9xckRTVWJJY2pQYU9fTjVZSm9zN2tEWVlUeXVmOXRkcE5OVi13?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
+"ts": 1796420231
+},
+{
+"line": "• [La Falange Libanesa celebra el Día de Bárbara en Marjayoun en medio de difíciles condiciones de seguridad](<https://news.google.com/rss/articles/CBMixARBVV95cUxPVzY2WWk2N3lfeXpfdjdEMVkzdVZtQzF1aG90TzVmeGlYWm5QZlI5cDUzWUtUUjZ1em9CZmZfQU5qdk1HcGNvTm5wejZWeWRIUkRFejNPa2VzU0FHLWkxb1B3VGlYNVRvWlpUM2pselpsb0JzNTlCNU1NaU9uMEpERmJXYjJCcFJPbEVyWDZjOHU3b0hmaEZKZ0NuTjBzUkpYMTdaR1ptN1BId3dMaXBCekk5cmpIaTVocUVzTGFIS1RWV0VaZEIyTkVqZ2hVQVZmX2tOQ0dDSWRMX3dnRFZmd0RwUGUxT01ZemlBOGpzNWtrcndsZGdvdFhxSTBrTllTaV90WFpPTzY0Y2c1Vmd4cEpnbnY2empjRVZBeVlLRjA4VHJYYzg5bk9KYmp3Uzg0YmhMd3QydnpQQnI0aUJHUmptR3lXSGpaQnl6V1JUanhsUlZMZVVPMUpaQlJYWFlYaHJTM01EU3llTmh0RXdpeXN6Nk9lT0Njbmg4X1RwY25QS0FoRUpvajZyckt3b3dsbkh0RmVWMkVIbjFObGVjSm5NaWNEWllOeGJzWTducXg5X2JmT1FVSHp1UkdKYjdQRjZqX0pEYUM4aGpwWmxzNWFpSFkyMmFvcVpHYmw5VzRqMmh3X2NSMGEydTVNU1FrZC1WbThwYnMybU1QVGVOSjdOY2hOYXNZZnFCdVRicURkLVUtb2dZTnFzVXBzSElJYjJKY21reVZCZ053ZFc2UHZZdzdOZFVoZEVIZnRiZDJTaFJY?oc=5>)\n-# الكتائب (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
+"ts": 1796420231
+},
+{
+"line": "• [Raji y Brivo discutieron las relaciones bilaterales y los acontecimientos en el Líbano, la región y la era posterior a la FPNUL.](<https://news.google.com/rss/articles/CBMitwNBVV95cUxQRzZuQm80QkZBcEc4Ul9jbEYxb0Rfc2hVYlgxNFAwSkI4SDBpcnJXQ0lhY0NITmU0WXBZNjJBLTMwSENtSm40emRkT2ZIeWhvQlNOdkJvRG8wTllCUnNRWHAxc3BJMmFBUGY5X1U3Z3FVWll6VkNUWjloVFQwZGtxa2J6VzJqX0JZcW1NZlZmUU90bXB6Z1hCdHpfeWY1SzBBQmR1R082QmRDSkUxNk5OaFNrMHJtOGN5SWRLOXhESjVkbG9RVGFTeGFSQ0pPQ09SY2VIenYxQlY2WExtdE5UenI4QzAtOHRfYTVnODhoemhtb1E1WnlwUmREZWQtbDFxSXVwZUNQR0FWV0ZJTVJ0ZllGVW9nS19qWXVwdUtSX25jdFBsZ2VHVzk0dnZEaE5nV2xLZTEteWx4U3JOQ1JDMFdNV1hEOTYzSERhMXZuTTF1OU1keFFsQUJPR3Z6V3dpenYxLTZtMlJ5WEt3elRUNVRYQWk5OEtZUVB3MFRUSExuODFOM3NQeVl3X1d2d1lYUC1HbEdOMmlDSHV4emh6QWxwdlNXYjF4NG83N1RfUHd1aXVzd3pN?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [A pesar de las condiciones de seguridad... El Rey de Bélgica está en Beirut llevando un mensaje de apoyo al Líbano y un debate posterior FPNUL #LBCINe](<https://t.me/LBCI_NEWS/327316>)\n-# LBCI (Telegram) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Corresponsal de MTV en Washington: La iniciativa relativa al Líbano de la próxima semana es un proyecto de resolución francés distribuido por París a ](<https://t.me/MTVLebanonNews/353296>)\n-# MTV Lebanon (Telegram) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Fuentes estadounidenses dijeron a MTV: Washington aprobó el proyecto de resolución francés sobre el fin de las misiones de las fuerzas de UNIFIL, pero](<https://t.me/MTVLebanonNews/353300>)\n-# MTV Lebanon (Telegram) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Información de la LBCI: Hoy, Francia, titular de la pluma en el Consejo de Seguridad, presentó un nuevo borrador sobre el futuro de la FPNUL y pidió a](<https://t.me/LBCI_NEWS/327327>)\n-# LBCI (Telegram) · fiabilidad B",
+"ts": 1796420231
+},
+{
+"line": "• [Muerte de Seán Rooney: el forense examina los controles de los vehículos de la FPNUL](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXY0bTh5ZWhVNzRLcUhzQ2NvQjJ4YlNhZkJ6NnJoMjRuR3YxenU2cnV1VHp5eC1vZkhSY2w1NWd6VTFmR1dBX1Jqb3Q3TFdCOVc3aUpHeC1kbFpoVlZZYV9uSGw4VklPTE1yX09MVlBKYjVPX3dTRGxrcGFoc0k0eWhPYWk0WXB5RVBfYnV1bWw4SXRUNy0tLWFWMnQ2Ykc2eDFN?oc=5>)\n-# Libnanews (vía Google News) · fiabilidad ?",
+"ts": 1796420231
 }
 ],
 "seen": {
@@ -1116,6 +1210,7 @@
 "0e85919d554d6709": 1795868528,
 "0ea30b08af37fedd": 1795897351,
 "0f87e75cf6430c51": 1796012364,
+"10a1ac9e4fcf744c": 1796420231,
 "1112308243a94ec0": 1796258043,
 "118c43f449893197": 1796105429,
 "1211227d23d9eaa5": 1795816548,
@@ -1137,8 +1232,10 @@
 "1a9d80a0f8304771": 1796012364,
 "1aa77b362e9dc7b6": 1795816548,
 "1c0e88a487e55628": 1795816548,
+"1c3926c37d7668af": 1796420231,
 "1da0e0ba27888229": 1795816548,
 "1dd1374eec2d0ebd": 1796053509,
+"1f0a04c877f426b9": 1796420231,
 "1f12e6a998569095": 1795897351,
 "1f56f1715b365cc3": 1796391307,
 "20148cdc9c7f1499": 1795816548,
@@ -1172,6 +1269,7 @@
 "2ab69ce43e2ea252": 1795816548,
 "2b615754e1130547": 1795816548,
 "2bbf0f5a698bc055": 1795868528,
+"2c5e1fc71a1d3bd2": 1796420231,
 "2c822f16b904b756": 1796177682,
 "2cdc1cc4d22fa65a": 1796105429,
 "2d438a4154a0a0db": 1795868528,
@@ -1187,6 +1285,7 @@
 "33336655a3979bd4": 1795868528,
 "33461697b66cf728": 1795994374,
 "339892623d1d43fa": 1795973981,
+"33a347330a09c49f": 1796420231,
 "33d5fb33f7e45a19": 1796391307,
 "33e0f5ac756285b8": 1795816548,
 "34101d8feb92c5b5": 1796012364,
@@ -1194,6 +1293,7 @@
 "34ecd8a13150ee80": 1795816548,
 "35572332bcab92a4": 1795837254,
 "374673c4cf2a361b": 1795816548,
+"3843ded8a6e63c09": 1796420231,
 "38896b095faf054e": 1796053509,
 "38c9b694a21c6e76": 1795897351,
 "38db124f4aabce7a": 1795868528,
@@ -1217,6 +1317,7 @@
 "4223b9fac6af50ab": 1795816548,
 "4229fdf0579d9d1f": 1795837254,
 "4360d8cf7f07488f": 1796105429,
+"43a7c1281fd59d2e": 1796420231,
 "4494e21221e2c14d": 1796053509,
 "45bdfaeb12fb7d0a": 1796177682,
 "4641c3da195e6d1d": 1795837254,
@@ -1226,11 +1327,13 @@
 "47ddab266fa72c7c": 1795973981,
 "47e855d1f8887747": 1795994374,
 "481f97af485d98a7": 1795816548,
+"486b793277a408be": 1796420231,
 "48c3145ad9e88129": 1796258043,
 "494b6952c3a9f059": 1796105429,
 "497754542d7972ef": 1796053509,
 "49a1d05440047af6": 1796053509,
 "4a1e520688dcbde9": 1796012364,
+"4a6d3e1a240bb2e0": 1796420231,
 "4a8b882a7cf86be0": 1795942903,
 "4ac27c4112b2bb56": 1795973981,
 "4adeffb44fa0f568": 1796177682,
@@ -1242,6 +1345,7 @@
 "4dd31c2c79d0ca8c": 1796105429,
 "4e20793474098cdd": 1796105429,
 "4f8c2b73958205ea": 1795973981,
+"4fa7b07f10dbf3bb": 1796420231,
 "4fd69dce47de2be7": 1796105429,
 "500edc30227ba50c": 1795868528,
 "50839a475f04bf36": 1795816548,
@@ -1270,7 +1374,9 @@
 "5aa7946389f69fca": 1796347524,
 "5b1d3f43afd76ceb": 1795973981,
 "5ce4b4afd817b064": 1796177682,
+"5ee27fa24e3ab35a": 1796420231,
 "5ee2832cee965b99": 1796053509,
+"5eeac8f76e0f84ce": 1796420231,
 "5f1495fc8e141ebb": 1795816548,
 "5f654afcbdd1d58f": 1795837254,
 "601d377ccbeba58a": 1796105429,
@@ -1315,12 +1421,14 @@
 "6e19b854fb53f083": 1795868528,
 "6e2fb19f0dcad035": 1796347524,
 "6e6ece269d41ae89": 1795897351,
+"6ed79f2546d93907": 1796420231,
 "6f26d391522068da": 1795816548,
 "6f317bac6b5a3be9": 1796105429,
 "702930c64604a0df": 1795973981,
 "704fe6875dc1d0f0": 1795915574,
 "719b238ed85f628d": 1795816548,
 "722f03c8324d42be": 1796105429,
+"72d7ba499dd40e37": 1796420231,
 "72f885f12c73edfb": 1795868528,
 "73406b5193f9c40f": 1795816548,
 "73aaa3428dac1e09": 1795973981,
@@ -1330,7 +1438,9 @@
 "748166d2276372b0": 1795837254,
 "74b0be8d0f442226": 1795816548,
 "7532a413ce0cbeac": 1795868528,
+"754b1580ade8e0d9": 1796420231,
 "768af316edc3b173": 1795897351,
+"777a23a5bcba3b62": 1796420231,
 "77f627bfd1eeeb0d": 1795942903,
 "7801d752a7797e6a": 1795816548,
 "7841ff1b5eb2fe99": 1796105429,
@@ -1359,6 +1469,8 @@
 "81bf7a44547e34e6": 1796391307,
 "82d77d93a817b911": 1795942903,
 "82ea05883acef233": 1795942903,
+"83104e6bef3a24e8": 1796420231,
+"83928a68606ae56f": 1796420231,
 "83a5ee404b1c8172": 1796347524,
 "84121fec78ec7437": 1795816548,
 "8490c26cd749d5f7": 1796258043,
@@ -1376,6 +1488,7 @@
 "8963139e43d29d31": 1796105429,
 "8a377d19e82005b4": 1795994374,
 "8a81602f253e7faa": 1795868528,
+"8a858c9501c725f4": 1796420231,
 "8af30d3016973329": 1796391307,
 "8b1e14d5d32e4ada": 1795816548,
 "8b50d957a20b1797": 1795816548,
@@ -1393,6 +1506,7 @@
 "927b0fff021035eb": 1795915574,
 "92ceae73b690389d": 1796105429,
 "9394f426e0542a0b": 1796391307,
+"93ecee99c658fbbb": 1796420231,
 "94695a0d404ae45e": 1795816548,
 "94f5005cfccdb9a1": 1796391307,
 "953af96b8740c900": 1796105429,
@@ -1427,6 +1541,7 @@
 "a1990626789ac238": 1795897351,
 "a1a49c28e8e641a6": 1796391307,
 "a1b591064ad865bf": 1796053509,
+"a1e5f5985e65f3c5": 1796420231,
 "a32ce19c52c75e17": 1796391307,
 "a3b01ca90e976e29": 1796177682,
 "a3e95adf560d75ee": 1796053509,
@@ -1438,6 +1553,7 @@
 "a56419c5502063c8": 1796391307,
 "a5be98cfbc022d7f": 1795837254,
 "a5c12b3a6107cd2d": 1796053509,
+"a5c303e908b718f7": 1796420231,
 "a5ff8f77296fc193": 1795816548,
 "a648f0c244770813": 1795942903,
 "a6fe863ba247ba80": 1795868528,
@@ -1449,6 +1565,7 @@
 "a85db47bcf612b74": 1795837254,
 "a94291806e85ea76": 1795868528,
 "a9b2f5d9deaf9a5a": 1796105429,
+"aa19147c7e99c974": 1796420231,
 "aa9cb64b26b8cb97": 1795994374,
 "abb3db5f1b8f31b0": 1796177682,
 "abdb66a5003e4ee8": 1795816548,
@@ -1557,6 +1674,7 @@
 "dbb7f67485bdbd63": 1795816548,
 "de74132d78f90fbe": 1796053509,
 "debaafb604cbb471": 1796105429,
+"df069dc76b165cd1": 1796420231,
 "df441786a6ec4a40": 1795816548,
 "df57ab2e7d2c6e01": 1795816548,
 "e00b0d94f37c435c": 1795973981,
