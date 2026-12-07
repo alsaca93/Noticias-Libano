@@ -1,22 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Un “enfrentamiento existencial” contra el Estado… ¡y apaciguamiento de Israel!",
-"ts": 1796546933
-},
-{
-"title": "Tareas de las fuerzas de la FPNUL",
-"ts": 1796546933
-},
-{
-"title": "La FPNUL sigue... esperando que madure el gran acuerdo",
-"ts": 1796546933
-},
-{
-"title": "El mandato de la FPNUL expira en 2026",
-"ts": 1796546933
-},
-{
 "title": "Retirada de la FPNUL 2027",
 "ts": 1796578149
 },
@@ -83,44 +67,56 @@
 {
 "title": "Esto es lo que se está preparando en el Consejo de Seguridad para el futuro del sur tras la UNIFIL.",
 "ts": 1796617893
+},
+{
+"title": "Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”",
+"ts": 1796659441
+},
+{
+"title": "\"اليونيفيل\" ترحل وفرنسا تناور لإبقاء نفوذها في الجنوب",
+"ts": 1796659441
+},
+{
+"title": "La ONU prepara la retirada de FINUL del sur del Líbano",
+"ts": 1796659441
+},
+{
+"title": "خسائر تقارب 80% في مرجعيون.. الحرب تدمر قطاع تربية النحل جنوبي لبنان | التلفزيون العربي",
+"ts": 1796659441
+},
+{
+"title": "عدوان الاحتلال يدمر قطاع تربية النحل جنوبي لبنان وخسائر فادحة في مرجعيون",
+"ts": 1796659441
+},
+{
+"title": "اليونيفيل تحذر من فراغ أمني بعد انسحابها من جنوب لبنان | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات",
+"ts": 1796659441
+},
+{
+"title": "Liban : la FINUL vit son dernier mandat, la France face au retrait",
+"ts": 1796659441
+},
+{
+"title": "اليونيفيل تحذر.. الجنوب اللبناني أمام اختبار الفراغ الأمني",
+"ts": 1796659441
+},
+{
+"title": "آلاف الخروقات في لبنان… واليونيفيل توثّق التصعيد بالأرقام",
+"ts": 1796659441
 }
 ],
 "diag": {
 "fuentes_caidas": [
 "almarkazia",
-"gn_en",
 "nna_ar",
 "nna_en",
 "toi"
 ],
 "traductores": [
-"mymemory"
+"ninguno"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1796495106,
-"msg_id": "1578856562691416186",
-"places": [
-"Kfar Tebnit",
-"Nabatieh",
-"Zawtar"
-],
-"sig": "Kfar Tebnit|explosion",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/102101",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "Después de que a la gente de Nabatiyeh al-Fawqa se le permitió entrar a su ciudad, se abrió la carretera principal que une Kafr Tibnit con el cruce de Zawtar al-Gharbiyya. Kafr Tabnit se ha vuelto más cercano a su gente, cuyo anhelo y anhelo aumenta con los repetidos bombardeos y ataques israelíes. También renovó el regreso del pueblo",
-"ts": 1796495106
-}
-],
-"type": "explosion",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1796545482,
@@ -163,97 +159,52 @@
 ],
 "type": "disparos",
 "un": false
+},
+{
+"body": "",
+"first_ts": 1796655160,
+"msg_id": "1579528967608729612",
+"places": [],
+"sig": "UNIFIL|aereo",
+"sources": [
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFZEQ01tQlE5dW1FNm9vaGNRajdaMENNOXVCMzNFc3hfY2drWTRQVllwSDBaaURtQnVMbEhUaUZ4Q0puYmR3aFRSUDhXYTBKTFRzNnhJM3hzLTBoYXNMVms5QjMwWm5GTGNxY2RWWTJPaDNnQi1CTmRqcVdoazFOWDNiRnVUaXFtS1lQRldVMU9hQQ?oc=5",
+"name": "Libnanews (vía Google News)",
+"origin": "Vía Google News",
+"title": "Sud-Liban : la FINUL a observé 521 frappes aériennes en quatre mois",
+"ts": 1796655160
+},
+{
+"level": "C",
+"link": "https://t.me/alakhbar_news/102228",
+"name": "Al Akhbar (Telegram)",
+"origin": "Diario libanés afín a Hezbolá",
+"title": "«اليونيفيل»: رصدنا أكثر من 9000 مسار لمقذوفات وسجّلنا 521 غارة جوية وأكثر من 5200 انتهاك للمجال الجوي اللبناني بين حزيران وتشرين الأول",
+"ts": 1796655493
+},
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZLU1iVVgzRHo1T3R5M0dISmpTdjNKSkNiQ3FzdENTS3RpUlJrWDBqNEhLbDBKblhLMTdMTkxRaEpHRzZvZXl1WHBHODl5UQ?oc=5",
+"name": "Lebanon ON (vía Google News)",
+"origin": "Vía Google News",
+"title": "اليونيفيل: رصدنا أكثر من 9000 مسار لمقذوفات وسجلنا 521 غارة جوية وأكثر من 5200 انتهاك للمجال الجوي اللبناني",
+"ts": 1796656276
+},
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1salZhNEk0dHJJc2RDWDZteGsxM2NXVVY5R2Y0bzRUVzZqY1VYNWhoalJNUUNwNXRveFNiSFVfM2xTN0xKUGl4eHl0S29aUQ?oc=5",
+"name": "Lebanon ON (vía Google News)",
+"origin": "Vía Google News",
+"title": "بالآلاف.. \"اليونيفيل\" تكشف عدد المقذوفات الإسرائيلية والغارات!",
+"ts": 1796656591
+}
+],
+"type": "aereo",
+"un": true
 }
 ],
 "pending": [
-{
-"line": "• [Washington critica la actuación de la FPNUL. ¿Qué revelaron los enfrentamientos entre Gaza e Irán?](<https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yMWd3X2tjM0hiemFIdkhQeGdQREI2bnJ3QzZqZGtpVjB6WkxrbVpWb09JLTlPSG02TTl5UGJpaU9la3FjVGxnWVp1dG5XUQ?oc=5>)\n-# Lebanon ON (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Líbano: La retirada de las fuerzas de paz de la ONU pone en peligro a los civiles](<https://news.google.com/rss/articles/CBMikwFBVV95cUxQSW1pUWtoNGZaMVdoeUVPa19UQnNndFk3S1Y2OTQ4WGVqdDBkRmJxMjl2SVVJT1NiVDAzZU1Qb295R0FVdGc5Vkhpc2djQ21DTTkxMk1SeXRNc1ZvUzZKaHVRRExJQWhUdEhydWxUWGhrUDdWeVlYNTVKbzBQNmdGUk9Scl9zdTEtX21uT1diS2czR2M?oc=5>)\n-# Human Rights Watch (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Human Rights Watch advierte sobre las repercusiones del fin del mandato de FPNUL para los civiles](<https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xbU50emQ3YVBXanR0QzczSHZ5ZGdyQVhqaXR0SUl2Ty1aYXNyLTNHSGdVNTJ5aTdUVGJscC05bVI2TmQzODlBdWNUV1VIR2tiS1BNc3J3UG1uLXpacTBn?oc=5>)\n-# Alkalima Online (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [La retirada de las fuerzas de la FPNUL pone en riesgo a la población civil](<https://news.google.com/rss/articles/CBMi-AJBVV95cUxOZXdqNm54SEZWVUVKWkRPY3h2Um9DUzUwTlZ5ZHdpSnJ6Q1B3dEk0anFmcUhjUEd1U3QzS1F4eGV1ZlRTRENpSmMyZV9hUmFrR1h2Z1p1YkRpMnNuVFBoWkNmWTJsWEVlTGtER2R2Qm5MR1NpWG5KbWMyNElZeEFXT1VqTVAwLWk5OVY0ZElrWlM0RFNfeXBiTlh3LWs2NjYxZVNPa2NyQjBpd0RqeHV5UTVBcndidGcxaXQyTnVPR0tTaTZpbm9LNGJORzdqTGRvcEhWbEF4M2t6bGJieTdsTjg4ZmlvT2ZvMHcyOXRmYWxYMjhCNmkybm43bGJsMDExQTJzOThLcWFRSzMwb1JDRGFCaE1jOEpNT0FUek1Pb2l6b3FVNW9pVkpfZkJWTkhkeXRMRGNCQWtYTS1SemVHVDhWQkw4SGtSRXZYeF9XbTc5aHFfNmlGdENYVTdKVGsyRHJHYXhiVnFYNVI1VV9TSnB4TGJvQVAx?oc=5>)\n-# المركزية (vía Google News) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [La FPNUL en acción sobre el terreno: compromiso operacional, seguimiento y presentación de informes en apoyo de la paz y la estabilidad en el sur del ](<https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWjUyRjJTc0ZKSkRWS0N0cldfc2tCU0ZnU0xyS0VfM3BXZ0RNODdveGZWTldRNUJwVS1Za2o0dGxPbndFY0RvaWdrYlBuUE9PY2VUTGdHWkZ6Nmw4VTktVnM1SjRndUtWM2Vwd0RpdzdMSlJUYzFfZEgwbmxHX1pxNDA5c0ZkdTQxaHhhck1vTjBuMGF4YlhscklkWXZvZXdnbHBTR0ZJT2FPdDJzbEdhQzM3TXg3bEFySTh2UE9lZGhuNEU1d3Y1bGZBZ2dqVmJlX1dzbFppbWw1aGxVZnJha2ZMdzJUS0hwUjVvbDk0LXc1eHJSeWg5Y2FOMjIwN2s?oc=5>)\n-# unmissions.org (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Defensa Civil recibe como regalo dos vehículos todo terreno del batallón finlandés en UNIFIL](<https://news.google.com/rss/articles/CBMitwNBVV95cUxQOGR0NjVkd0VMV2ZwMnNNY01VUU1SdVZOSmZjaFpuTDhDY1Zzek5JQW1rcUVFY3ZCTXpZZ1p2eVh4LUk1WHBsTTJHSFRRRFhKMTBSdzc4amtZTFhFRUxQdVpHMzV3dVctT1VMcU5jbE1SUVpnVm9YSy1WdFQ3YVhna2JmQUhtTVJrUkNoTzYtTjF4Q2VsMzVCT29VdVhMX1BLc1B1NW1jd0VyYnlpdmJfWG5IeTgxc2RneEhzN04tbVhyYlA1SV9FV3Fya1kzaUQ0QmF2ODFNemxUdkxqel9iUDlkUHZabjZWUV9TaDZ6RnJiUjhvekRTQXlORmRVWlZWX2p3YS1GcDdyTTFzY0kySmZFa1ZnRzBKUzFla0RlZzhHTGh1a1FYRGZvVDRUSkg5NjF2TW9IbFU2bWdaRWNzd1BmVko1MDM0WFBUVGdwcDVDUndEMXpaNENCWmNsdFlvVkR2RzBVanZVUW1PMEliNnJFWTlxeml1NWhpX2Z6UDJCYkNYWUdvNTlNQnRFcndFYXp2dlFJSkxUbnF6VXNrTUFES2IwRV9oZGRlRW9yamFVcWVOYXVv?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [Una propuesta francesa para la retirada de la FPNUL del sur del Líbano coincidiendo con la visita del rey de Bélgica a Beirut](<https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2M3bExYam1ONEduTmtHYy1CYThBdGs5M2Njb3Y3SnM1T2ZoSEpoN1liM0lScm5QQWp5VVl2SThtM0VHZHFxNmhDTHp3YkF5bkx4NzhZWUpYRTNLcTJfS2NiQ212Q2szTXpMX1ZHZmRLaXlfQzAxUjZOMzR1YlZHYmJpNFNtTEd4cGlLRWJzdDhVeXQ3VW1EUUhWd011c2FibmFETDhUMA?oc=5>)\n-# ANF | Articles (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Consultas internacionales para la fase post-FPNUL. ¿Nos dirigimos hacia “1701 Plus” sin el Capítulo Siete?](<https://news.google.com/rss/articles/CBMi1AJBVV95cUxOOUF2M1ZGcDFaQTR3NXY4RGRGNWltQWJfR3dXbnVnQmVsa0x3RHhkZExxVUdHZzBCN3VwWGdfWkN0M2NkeG50cjhLUHpNdGhEckZrVHdETEhuTG96N18zNWszV0JtYzlTZ0pFeGtWSmZFR2Y5enVMTWR3NG42aDJwNzR2NTdTb1VuSUw4Ulh6YU56aHlPTE5FckJkSTZvWlJUOW5QdXB4YU55N093VFJ1TS1TRG9OWFgxT0gxMjJtay0tUEVfZk5WWHZCckVJem1RYW02QmZOS3Z2U25OemZsWGJLWFRLbk9YdHFYcGhzTXE5TzZqTHZIMTJBYl9UdzBCWm5nZHJrV29aYmFzWkc2UDNuUTV6UXlsd2xmeVlxdXpKZVVDZTNiejFEenZKc1NkQVUtNHhpRG1wRzFKYm1sMzJpZk1jRXVERmk0MGo3WFB1dTBj?oc=5>)\n-# صوت بيروت إنترناشونال (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Defensa Civil recibió dos vehículos con apoyo de FPNUL y el batallón finlandés](<https://news.google.com/rss/articles/CBMingRBVV95cUxQeXBuUFZsRm12RlJDd2hmaF9oT3Jydk5HRk16NC1CeUxpRUlTQWFtcXptekNzZjUtcUw2WWdyNXRiRFlOdmNZTXBIeENCdTkwcUtVQ2hReEhjT2U0Zng3bDU3OWs2QVEwa1F2MFFFQVQtWGlyQ05INmhlNXlxdm9SaWxJZzNHQl9yWFBqMEx2cXJIWk5MdnhrVlJBUWh1Y1k3anZ1ZGRUWlA0Um9ScVpXNGhacHp4dkJNOUxMMGEzT1JNMFdsU2s3bWk5emljSUtxa1U4cUZlTHo5dXE5eVppUXE0YWdpX0drcS1adUlqTGo2clVUS2NaMm9KalYxTnNkb25qWENFWF9DdVdSVTBRUEdranNDUmJNekFRbnR3VC15OUJReVVVdzdZbVlSR1ktVDl4MHltcG5jWHo0Z1JIMjB1bjJPLUdFQ0pINEM5MlVwd2VFa0JDSXZGS2hhc0hWQ2hEek9fYVZVclNVY2tNVmhVT3lXOUJ3TWZDMWcyWFVlNkFRMnJpUkZIazR4TUZ2MTNlTFhoQjY3MUVSOGNhTUs3TDJ1cXJ1VTd0eTVwQUg4SDRHS0JDTDhyeFBuWGtMMC15R2Z0TjAyZkxaZjhCUHJUdjZ2UFd5aHVDX1g0MVBpMHZobnRnTU5ITEtkX2thN2JCMWlvWDhoeHdvZUo4eG1ZQllfMlFUd1NGNHNQSXo1emNMb2tCd1N0VXlIQQ?oc=5>)\n-# LBCI Lebanon (vía Google News) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [Un proyecto de resolución francés para organizar la fase post-FPNUL: ¡una estancia parcial durante un año en medio de la objeción israelí y la apatía ](<https://news.google.com/rss/articles/CBMiygJBVV95cUxPZElZNExsX21CNUxGX2dLZzJ1RFg3Ymt0UWpRTEJhazRDSXNYTTU1YzVMbDJfVnV3YzVxNG8taGFUTTRTM2tDRFJTdzdCNTk1OWg5bUVsWkNCZDc3U2RwbWh5bzBLN3F6QUtPSEtZd1hpSmtHZGZZNHRGaktwWWFxdDlEa2dYVlhsblhTZlA1clBpbmsxUGliSWVhYlZMR2tFbDR4d2xVX1ltM0tTOHM3ZWdpNGlMVm1SQk1GSjNQR0pCUzJ3dlA2ZGNrU25Zd2hrU0JWdXdIVUg3OHRtYlBBcHdveFJnRkFJWWdaYVNTcHdleVZaRE5sdllHT0xhMy11MGtQdEVMZlZ0Wlk1bkFmcVp2TG9ISVVhYS14ZVpUNHd0UWpqTHJKUnJidkxQTXVWZTMyU0tsSVlnYjhJVk9tNzMtZVg5TThIYnc?oc=5>)\n-# جنوبية (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Propuesta francesa para el post-FPNUL: Beirut transmite sus enmiendas a París](<https://news.google.com/rss/articles/CBMivwFBVV95cUxQYllaVFF0Y3gzYjYwejNqRmlqTWNneE53RGVobnhoV09yQzJ2cXRNM2lLMGtWTUVodDE5cVBiQTFlbGJYZFVob2tKN0ZoYjU3ZDVCM0pLNUk3YzlpWWd1Rl82a3lQVGpFa3Z1LWJta3g0SzB1eGk0Z0xMYUhyVi16UER2LWVMMVZGMkpmdmczU1ZpMUVqSVZlN1lnY1I0SWxtV243QkZEdFdReU5PQTk2eXZsR1dzZlZmWHNqdlh3SQ?oc=5>)\n-# Ici Beyrouth (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [FPNUL: Tenemos relaciones personales con el sur... y llevaremos a cabo nuestra misión hasta el último día](<https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1blNaLVp6Nkp1ZHJHYm9nRmxfRDRjUjl6UTRXdnhKNFlQRVJaNmVZVnEwM1ZnY1J5X0hTb0lTWVhwXzJlQVhCUFR6SQ?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [Comandante de FPNUL Bertazzo reafirma misión hasta 2026](<https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGhyMnVzRnlQTGJFOG9mZTNPZGJvcDlwMV8zeUdUQW8yRmpQZ21BM3kwOFl4TlhkeUYteHRSRE4xRW5wSkp6YVZwd3NFa0lPN1RPLTJ5eGpIS1FkMllKanhNRV9zZnNpSkNCU01CMklBZTFJR0Nxdmc5MENpeHdTbEc0VFlfOE9YeXIydkFHS2oxa1ow?oc=5>)\n-# Daily Beirut (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Información para LBCI: El rey Felipe se dirige el sábado a la ciudad sureña de Tibnin, donde anteriormente estuvieron desplegados soldados belgas dent](<https://www.lbcgroup.tv/news/latest-news/971021/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss>)\n-# LBCI (árabe) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [Información para LBCI: El rey Felipe honra en Tibnin la memoria de los cuatro soldados belgas que perdieron la vida mientras participaban en las misio](<https://t.me/LBCI_NEWS/327229>)\n-# LBCI (Telegram) · fiabilidad B",
-"ts": 1796391307
-},
-{
-"line": "• [Líbano: por qué la salida de la FPNUL causa grave preocupación](<https://news.google.com/rss/articles/CBMiswFBVV95cUxPdE5QcHpZUHk3M0x1dDhabFhRUXpoZGt5U1BWN2RXdHI2bUhYR1RWZmlyczlSQXVhSk00YktrN1NrV0E3bHBSYWxWOFdoTjdnWnFDWmJNbEpMd3hob1VNRDRLNnBCcHUyaWRhNnVvUVpnVWZBNlVveGh0aHhCRE9DdFZGYzNpMlFmY1QwRXRPMzdpVzJQVnA1bG5aSEhKa2ZYZWJKRTRwSmkyV25PR2Q1UWVFYw?oc=5>)\n-# Le Figaro (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Sur del Líbano: después de la FPNUL, ¿quién escoltará a los civiles de Debel, Aïn Ebel y Rmeich?](<https://news.google.com/rss/articles/CBMiogFBVV95cUxQcHE4VTRYY21wY1UwcEF5Q3JJRXluUXRNSWxPcEY0SnBkWi1MQlZidDZ4Q1R1WkZBWVl0UnBNZXA1YXVoaGY2NFVJdElKTHZrX21uU0tDT0wxcHZ3dVZNRnBtV3hiNUpiRjNoR2F6QUY1alVfV185aWdidnpLRWs4REV1M0E4Ym56ejBkSjNrU3VtcEdfa21RNUJMa203SWZkcUE?oc=5>)\n-# Libnanews (vía Google News) · fiabilidad ?",
-"ts": 1796391307
-},
-{
-"line": "• [Boletín Matutino 2025 Opciones para el período post-FPNUL](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY3JZdkEtaXRKZS1tU2FEeTN5R0dJMl91U3I3OGNrbjE2c0VzNUtrRkh1c19NT3o1VVZIM3VfVmJWQlJGWURxSWhTQTcxVU9WQ0FxX01iNjZsbVUxMGJwcQ?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Diodato Abagnara, jefe de los cascos azules en Líbano, ante el final de la misión en la que participa España: «Es muy importante evitar un vacío de se](<https://news.google.com/rss/articles/CBMiowJBVV95cUxQWTRPbURlNU16ZWVkMTVPWm9CcHVXZnR4YjR4ZXJYem93WXMtZlpHSFBqZ1dGTWExZVpVWExhUzJ6Zm9zcVFqallCTXIzWm82VmdocVNXMktJNkRGb1VPQ1htdUJNOHA0bVMzYUVrVnlxeFpidDJkMzluRjF3OWVXWmpaY1luZ29jOFViajhNS2Zab1JSdXpBSXlBWXlzRk1FVDJZazQ5TVpBUl9CamJoWXB1UWVzclVJSnE5YXpqNTBtMXNmVlZUZmdNR3lfRFlDNy1rQzVtaFhudEJIQ3hGOTJxRk8xa2ViZTRiTVgtTHRCY2prS3gxRUtkRDVKNm9tRWRzRm9Mb1oyc2JFbEcwQW9aUUROOFNJbXR5dXgwUE5iWE0?oc=5>)\n-# La Razón (vía Google News) · fiabilidad ?",
-"ts": 1796420231
-},
-{
-"line": "• [En el sur del Líbano, un alcalde se prepara para el futuro pese a la salida de la FPNUL: “Vamos a plantar rosas y árboles”](<https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGszOUdFS3BJeXltVmZUXzdvVHhXQW9haU9nY2drWlJRMEV5elM1clU2ME1jdm5LNGhZMi1vUTkxanhKWEgwcWlFcXpzdjR0aTB0THpNQi1vSDRhTV9DNVB1Q1ZyZ2NzN3RBd3NGR0xKOU14N0trN25yaUV2cGQ0UHVhU3FMWGR2V0FydEN5NG0tazFEUFNXT3RXb3Fqc0dBcDZMdVFTZmNvVGpBczB4QTRvSjhDM1hlbUhZaUQ0TWtqVjNGbUd5bFdOZkg4bWd3OXNFbmtMZ19XUVRmbkNiR0NldXVQOXNMTjdfbi1JX29EOVRqQlFjYnIzaUk?oc=5>)\n-# La Vie.fr (vía Google News) · fiabilidad ?",
-"ts": 1796420231
-},
-{
-"line": "• [Presidente Aoun: Nuestro pueblo en Tebnine y en todo el sur del Líbano todavía recuerda con gratitud la contribución de más de 5.000 soldados belgas q](<https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYWWQ0TlBWS3FTOUJrZFIzY255aHVtUFN3RG85WkJVRm5zeW02TUFWak5TbkxsT3p1MnllaGdrN2JKZWdtR3Q2TXlQR3N4dlE?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [FPNUL: Continuaremos nuestras misiones hasta finales de diciembre, a la espera de resoluciones internacionales](<https://news.google.com/rss/articles/CBMiwgJBVV95cUxQRldIV2h0S0tPV3B3ODJZZ3JodDBsUlZiZVQxWXpBY2xhb3hMS0FJMkNaX2FJWERHajRlenQxSGhhSVFwSUFaVzJZbVFWV0E1Ri1sUVVYTmlSWEg4NzN3R2hOUUpTQjhoTkEzaHhmUVgwamxCelJOTzZQTVJISmpCd05qMEJSTWQwWlMyd2NLSnpraFY3SGdpejlTcHJfZVBQU2dPbFRlQUVCdFM2WFFHdXI0Yl80ZHQ0RXFRQkRTLTBaOVVtWkEtUWRHN1BKZTRDUnRyaTRJYWljLTNZNHc0LXNQOF9DZDBzRTBXOE9TMmMtNV82R2NnUnIwQnp3QzFqOVpBWDdoMndoLVNoal9SZFRRTlJ3VUFpQmxQdGpmaGlETEtnVGE3MG5hUWd0cktORmtkLU16SDBHNlNsMnVzV0pB?oc=5>)\n-# هلا اخبار (vía Google News) · fiabilidad ?",
-"ts": 1796420231
-},
 {
 "line": "• [Limitar las armas es una elección del Estado... Aoun describe las características de la era post-FPNUL](<https://news.google.com/rss/articles/CBMi_gNBVV95cUxNRXltdzQzUXdGU3RESWR0MnlyZXlNU3NaVm1CM3NxN05yV2FfUTVLSElXQ3ExdnBfQmRDenZoZnk0a2RfVGhMN1NjTGppTFI1TVVpV3NkaGVzZGhqY1UtdFp2b3VTU2xFcWZsZ3RTR0hDVEVlSXdXQWY1cXlhRktWcnFyWDdjRzlZWDFsSlltVlVNNEZTS1ZLVGZ1TGE2RUljZzVHSFZWc3VhZkwtckZScnZhc1M1Y0taSmVrWGNOVGEyeTZ0M3dnRzVnRHlxeXJvODlPaWthUWpxTUt4OWRITmM4aWp0Q0xEZ2hBdERsTU15U2FSQ2pQalZwNnJaNjdkRUJCS2tMem1fUWF5cXRwU0ZxaFNTUko1bzRXTVBsNDAwa2RCOW4zZUp0bFprYjFFMmdxQVdqaXNEQXA2SW1HU3lBem03SHJ1NlZjLWhsaGxGMUR0MW90aF9qMnVOTTlvTTlTdDZxNGc1MnNDQUxSMF9Ebm8xMWhidFJicHlqYVE4a21aMnFBdldDRURpVjN1N1NZVGhWLXdza0VaaXJvUWZ2cFdISERGREg5SFp1N2VnWHZqZS1yWl9RQ0M5OU9WTWlXcVhPbW1LVWQtdUZ3UVhWbDB1ZkJIbU0zbk14MVg5V0xfTG5GQlFOM0NpYnVUUmxXakt1bzJWeElQRnc?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
 "ts": 1796420231
@@ -529,14 +480,48 @@
 {
 "line": "• [Esto es lo que se está preparando en el Consejo de Seguridad para el futuro del sur tras la UNIFIL.](<https://news.google.com/rss/articles/CBMixwNBVV95cUxPVUlGeDlvRk5SZTB1SWc4M1F2Y1FJR1ZRaVV1cHRfRHphdy1Bc3VtWUpHTXlSYVhzazhVcURCSmQyZzE3M3BNaVo3TVhRUnVKZlZWaGl0MGhsNUJCc0tsbVFKZk4temVEbkJVYXVjNVlFMmhHbkxkcTk1dE92ZkNQSTlURHVLSDg2QXI3Q3ZLRzdoMkpzTl8yVDBLQVEtSkdyeU1pVTJSdTJJRE5tNzJvSUNwU05oRVlaSzJpbGt4LTRyNVhCQnFydUV0cUgtRnF6cU5NejllemhRQnJmSXlFTjlKazJ3dnpia3dpQUJWaXBVdEx4bFVMZFQtUHcxenRRNlllTkpmVUdsUHowaHRtU0h6WENKS1E5SnpiWnpLdC1tN3ptU0x0b0kzMVMwYklabGFnSVVCRG44X2F2Yk14eDNXTGxWbGhKeHlhS0pqNjlXY1VWMVJBRFJiOGJpOUFtWkhOMWVlS1VfdXV3QkFNZ3BQWXAxUDVZWWlRdGh1Q0l2SkJMUS1OVWlZMHhmUHhoTlY0aU1jMElXSGkzTFczZzVvdERtQlA4YmlJek81djE3a255VTJxcjJJc2otTFFvdms5dWk5MA?oc=5>)\n-# Lebanon 24 (vía Google News) · fiabilidad ?",
 "ts": 1796617893
+},
+{
+"line": "• [Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”](<https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVW4wSDBNa1VtQWtUTEhGQUpQMDM1WkJTRk1IdGhJbFNwNkNoS2s1Ykprazh2MFVRUUI1VE9WbVhQMjZsbU1ER1B5bXphdG5JZkRFMHlIUjZhQzh6WTJDdkEwd3VVR3h1ZTQyZDVJaUtFTGNmeTB1QTBLanQzTWVERDZ6V2hqeFpwcEtRWDA5Y2RITEllV2k2cFRSWVIzVmtpRm1zQm85OHNWZHQ1bDJubGo5Nmt6T3cydXhoT2VSQlI5RXNiSEF1Z2hmY1FWb1FibV9OdTFBSGkwR2JiNkpkLXRBcVPSAfgBQVVfeXFMUGpVSHBXSV95U2QtUThlSldOSkxwbGxTbTFqdGJ2OFh0anhfbklEeExic1NkNVMxWDRZd1k4eEZWQmpkWS11eE9BalM3MjZGR0RzeHI0U25UTm1iM0wtOEZMVmNNMFZUX1Jsc3VFR0J4bUEyTVFFWm8wQktGV25XVWxpZEhjMnlwU3NKWkV3eURSNGNFSTVTNU5VYkoza1A1NHlKenNIMXJVX3BESlB3MmJub0NZQjhnUU1HMUVjUllLcEs4NTdkQmptaHZvQ2R5T19WbE5NM1gyOXFWQXo4TjJRSnRXVV9FdmQ4U2stMlpMWDBpNDVhUEY?oc=5>)\n-# EL PAÍS (vía Google News) · fiabilidad B",
+"ts": 1796659441
+},
+{
+"line": "• [\"اليونيفيل\" ترحل وفرنسا تناور لإبقاء نفوذها في الجنوب](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE85aHN6UWprM1FhU1BsS1J0cWNVS2gwT29DU1Z5eDN2UFgzUEktZzJsNTRxVDlZTVFaeVYtYXRwUEVKTW1hSVBPcktBdw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"ts": 1796659441
+},
+{
+"line": "• [La ONU prepara la retirada de FINUL del sur del Líbano](<https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTV9CN1V2T3hfUVU2YVJuX0hicnVTMTY0SVJUckhaQmNlX1V2YmxOSWpDR3pOM25PeE9jUXppbTFrWldmQWdYclpLUXkxWUJpSjlZNFRxSFc2WWliQ0haTUZIYUJGMmJQQ2xoaXNB?oc=5>)\n-# BeritaJejaring.co.id (vía Google News) · fiabilidad ?",
+"ts": 1796659441
+},
+{
+"line": "• [خسائر تقارب 80% في مرجعيون.. الحرب تدمر قطاع تربية النحل جنوبي لبنان | التلفزيون العربي](<https://news.google.com/rss/articles/CBMi9ANBVV95cUxNLXdvd1FCVHlsYVZObFNlSXJSZW9FZmI2MTVNNkVwYV9UZVdEVU9CUEx3aHNLTmFvcm56aElwMUdobXBqUmRjalZGcTBsT2hSSkdMZ2lWRk5yRVRhZ3VJdWFnVlZGMXNsX2FFbUJ2cERUSUJJLUxNd21PUDdQY2ZaSW5Ub0swb2Y2WVhsdktqT2FjRVNmdmk3bFVMZWtqc2VVWFJLcTJ5d2dMdC15Wlh1QXBvbzJUbUNkdjQ4TEE0ekxYYlgxNUtqcXZ2UGlKTWg4eU55X3dzS3V3a0tlMUNGWVQ0NmgwcTBIS0xOclpxMTk5cDFCcHN4ZVZ5cXRSN3EyR1BPWkVEWXFwZkhva2hRNl9LMF9kSlhmRmh3NDJWOElTRmtZWWhQRk54WlBPdWtMLWlUcjRJbzJ0VW4zOGNQbFRUV2NoOVN3VVZ4REx5aHpBb1BQMWQza1AtMkZpbFA3M3I4VGl4dGkyLXhxVlB2cVBOQkdUTTd0aWsza2xUOWRsUWRiNVVSenRCT0Jsc1FzUEhZY05iWDV2Vm90ZW53Q09UU042R0FCRURsenN3V0FmOEpJV24xUGNPZ2d6SGlPUTNjLTd4VFBQeHVWQU51a3NhVzk5bXFmNTczLW9lZ2VodXpONVVhUG42a0x5aDFtN3kzONIB-gNBVV95cUxNbk44TEVEbWVuUm9pV0h3MlNGcEVPVEFZLU43QmFzUG9UQkpvczhIZzdSaHBXV0w5TXNlNVdBelBvajlWUGhJNW5SVjNRUTh3Y0ZxZ2FoR3d6QVdYTHgzc0FiN0QyMkE2X2t4WEFKYlV3S1VqdzJfU0hRbHI4X3RYNEtSVGNqT0ZpMjNOeWNpUjdaZkRJMFh6RWJtQTJpYjJUSVpjTnA2T3hZSHJGLWZiMU5YTE1ZNkRrUXAzYWlHNnFfLXd4cHlJQ3V4WVNZZ3JZMkE0YTNENU50cDNEQlZUX3lEaW94bzhwcFVoOTY1VmFzcVJuOTJ4NGxOM0lPc2xhV1owU3dYWkEzbHRGYnNNZkVpZExfRWdRMFVzQldLZUpDUTUtS1dHaG5nZ0VCZXpVdlNqb2xKVkhPVndVNkJLUTZEUFZ1aTNkR09fdW9GLVpnXzRkeUJPTFU0TFpvVURzeU4yYkFKVkFweElHNl9oTm1iZHJjSG8xaGw5MDRMOFJmcExuWHRxdHNxM2VuZXVVUzhHcEVJVVNhOVc3Z0s1bnhNMDlBUi05c2pjcW9pWU1vcHhBUWw1a3lFeGlNTi1rekViMGIyeXJHTHFxMmttOVJYRWMyazRqNEx4YlJDci1RMHpiNUZSSXBLdVlQck9mcXozc1lORjBDdw?oc=5>)\n-# التلفزيون العربي (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
+"ts": 1796659441
+},
+{
+"line": "• [عدوان الاحتلال يدمر قطاع تربية النحل جنوبي لبنان وخسائر فادحة في مرجعيون](<https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1c2SlktSm9QbFNQN1ZhQTdiSDJESWR1SEFYZGp3RnFheHJMMnBBUG5XOHRvUXZ2SHRyTG5WbmhVS2p6T2ZGSkZreGtOeGFNUGxJTmxZeE5MWFZyWjJEc09NUWtxTVphVkh6N25zRTdBdlRtMUpHMlp1X2FZM3dLNUZBb2drMGRxWHV5b1I2dy01ZUt0STd3UThn?oc=5>)\n-# جريدة القدس (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
+"ts": 1796659441
+},
+{
+"line": "• [اليونيفيل تحذر من فراغ أمني بعد انسحابها من جنوب لبنان | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات](<https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwSmJJZE1UajJ5a1ZRUzRQTzBoT0MyaXdKOE12NzZYSkplTzZObFN0UVFqRENxTFp2R3Q5YmE0a2JqQXdjZjZkOXNn?oc=5>)\n-# شفقنا العربي (vía Google News) · fiabilidad ?",
+"ts": 1796659441
+},
+{
+"line": "• [Liban : la FINUL vit son dernier mandat, la France face au retrait](<https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzRsQkpyN2hXZmJqTmFEU1JrZVVPSkwtM1l5Smg2dWo0Vk1pVjBId0ZNNDcwRUVxdEhjN1Zyd0o4WkhoN2lVQVNNcVJNSFpmUlE4WWtYMjB2WEhoMlJSU0F5SFJueFppVVE3elh3OXBqbUo0eTFseHFsaktKRXMtTWJvbzg5MDd1eEtrckVFOEpHa1d5b2NvYlNsczFHd011czhqdk9obGRVX3RYZkRZbU53?oc=5>)\n-# Le nouvel Économiste (vía Google News) · fiabilidad ?",
+"ts": 1796659441
+},
+{
+"line": "• [اليونيفيل تحذر.. الجنوب اللبناني أمام اختبار الفراغ الأمني](<https://news.google.com/rss/articles/CBMi6ANBVV95cUxPUWNFQ0tSUHpRYUhyeG91RVQ1NTlYMF9EZ3JKdU50UndGQ3J5dllWX1J2OTNDNUNsSzhDa2hXbkNUOFd2UVNCZkFVRXJPUnhhdGpBZWJLdm0xc0ZUaWZvSGlLN2RIdTBhUkZiaWpkZkJwdlh5M2V3U3NJSnZMREg3c1Rmc0I0TXJkVlRjSXVtZGM4ZXBHYXhPdmUyc0drYnN5QlZZMGdDZkl0SEQyeDdYYkc2TFhPSHdsSkhFOUZWNkcyQ09CNGdXdWJxZUlSNjhUNWh5N2xtTVJsdmt4QkJGTEVJSl9GQkxRYXFyR05pVU9fcXJneXZMcW8zTGd5N1hhMEJCUWI5bzZNeFdfYmdQSWdma1RCLUdzZFhValFqNVlWb3N4REVwYjdKZkJvMDQ5N0x1SG5FT1JoMFAxd3NlR0NNRXpmMGVwMmdYVnRiR2dzdEwyOFl2Nkc0amc0Z3FtWGNiQnRmb1NMWVFoUGhvSG53VlpFRTV6M29EVm45Z1NtTnFWWTg3S283N2V4clQxWkxIbGVRNEtUb0J2X0J3UnBCd0s0bGUwZlNiZjNkUU5Yc1pKVTg2Q0kxOHVNejFtNENTdjFRemFwdS1zTVBqeUpNUEpRNEF1VTVTbUp3dExmLXpBUmphcdIB7gNBVV95cUxQd2l3bndHLTZIbzhnbk5LcjB5MzJ3eW1iZGRlNmk2YWVjS19fcFNVQlJmWmpJR1RMNkJnMUlNLWJ3SkZ0cDktdkJxWmgwVW4wcWtaM0EwR294SUFOeE5kU0lZODRNRnVaUmlTLUFudXp6M0lRR185a3AtYmhsdTI5Y0JEWmthU3pqX2JDZUgyb3VndHgzbGJURWFJclUxa3luRmwtYkFQc2w1T0o4UTl6MXIzOVFpVFFha3lXTDF2YnAyNlZyRmFpMFpPdUUtTkp1MTFOeGYzS2w1dVVCMWhKUlNXV1QxUlp6UE1FZzR5aWRXaHdaOUxHOTZQb1RtX2prVF9KbjhJV3Zxb09lVk9XMzJjMlZJUV9BN3BkTmFodENWNUtwRFFxYndsb3ZSR0EtTkFDN2pfbm0zRzZrUkVDTmdTT0dQV21qeWV3bDI1OTF5MlFncG5NOVpBa1lwSE1UUHZiVndaVXpDV2RFSkFzX0l5b04wX3hIUUNpR0lfMG5QT0pVeFBYd1ZQbkNyazhpUFVuVmNxREpOTlNCV25Ub0pzT014ekphMkVYNDBYY1lLOUE2RE1WQXhMbjN3cmVqR1ZkdHA2Y3NSV2k4VDdTaEZuSEtyOHB4eXE5UDF3UVF6eGtzcWlJMV9KbjNCQQ?oc=5>)\n-# سكاي نيوز عربية (vía Google News) · fiabilidad ?",
+"ts": 1796659441
+},
+{
+"line": "• [آلاف الخروقات في لبنان… واليونيفيل توثّق التصعيد بالأرقام](<https://t.me/lebanondebate/305704>)\n-# Lebanon Debate (Telegram) · fiabilidad C",
+"ts": 1796659441
 }
 ],
 "seen": {
 "00ce247fd983e7d7": 1796177682,
 "00ec6d1dc0659f9e": 1796391307,
 "013a7514a92bacc1": 1796105429,
-"02b14c154d82fbbf": 1796053509,
-"0313426baf96af69": 1796053509,
 "037c5512df6218b9": 1796578149,
 "041dc4f8e9291b64": 1796599988,
 "04f355979c748f4f": 1796105429,
@@ -557,9 +542,6 @@
 "1112308243a94ec0": 1796258043,
 "118c43f449893197": 1796105429,
 "127c008c377532d4": 1796519371,
-"127cf77b37c3dc83": 1796053509,
-"14b55f5c1fedba23": 1796053509,
-"14f0481fedcf1fd9": 1796053509,
 "172b9449b9c95a66": 1796519371,
 "17b194ea04559045": 1796391307,
 "17ce70f3f03f3e93": 1796578149,
@@ -568,7 +550,6 @@
 "19ea9f14c4c9b9bf": 1796391307,
 "1bb8b75730292a24": 1796471111,
 "1c3926c37d7668af": 1796420231,
-"1dd1374eec2d0ebd": 1796053509,
 "1f0a04c877f426b9": 1796420231,
 "1f56f1715b365cc3": 1796391307,
 "20d3b658e78f3dea": 1796617893,
@@ -576,52 +557,42 @@
 "21a91c42baffe36b": 1796439811,
 "232bd02875c93b5d": 1796258043,
 "23b86ec125fc00d8": 1796105429,
-"245000599d8f37f3": 1796053509,
 "24b012412841fb24": 1796105429,
 "25a8268f10efced5": 1796105429,
 "2610d1de85b2a0a9": 1796499121,
-"26ebc13d1ff03226": 1796053509,
 "287c52ec88c3ce44": 1796105429,
-"287fa87aa43edfa4": 1796053509,
 "28f26735530503f3": 1796105429,
 "2ba547b2661d43e5": 1796599988,
 "2c5e1fc71a1d3bd2": 1796420231,
 "2c822f16b904b756": 1796177682,
 "2cdc1cc4d22fa65a": 1796105429,
+"2e63a68ab4dd2a54": 1796659441,
 "2ea7bb675d266dba": 1796439811,
 "2f0ce476a73649b6": 1796578149,
+"30404ee25883319c": 1796659441,
 "3301c37286ce5b28": 1796519371,
 "33a347330a09c49f": 1796420231,
 "33d5fb33f7e45a19": 1796391307,
 "34b2dfbb1efdd4d4": 1796578149,
 "3843ded8a6e63c09": 1796420231,
-"38896b095faf054e": 1796053509,
 "389c8cbf1f9d38dc": 1796519371,
 "3968ffad315ea296": 1796499121,
-"39ee9482701683dd": 1796053509,
 "3ba3dfebab9f0aa4": 1796578149,
 "3bbb6485db9aaec0": 1796391307,
 "3c8a3f781aa32175": 1796471111,
 "3cb87669bb55d0bd": 1796177682,
-"3d057040db062228": 1796053509,
 "3d7c7debcc872ca8": 1796519371,
 "3e0d4713ea2655a5": 1796439811,
 "3f748f47970a6ae3": 1796439811,
-"40702a081d980f9a": 1796053509,
 "40eb27667c0ae68e": 1796519371,
-"40f4f4c166586022": 1796053509,
 "4360d8cf7f07488f": 1796105429,
 "43a7c1281fd59d2e": 1796420231,
-"4494e21221e2c14d": 1796053509,
+"449b79fe3dbc9021": 1796659441,
 "45bdfaeb12fb7d0a": 1796177682,
-"46462a9c5d7d811d": 1796053509,
-"464f00f3e2bd03cb": 1796053509,
 "47ced07f89a44f83": 1796578149,
 "486b793277a408be": 1796420231,
 "48c3145ad9e88129": 1796258043,
 "494b6952c3a9f059": 1796105429,
-"497754542d7972ef": 1796053509,
-"49a1d05440047af6": 1796053509,
 "4a6d3e1a240bb2e0": 1796420231,
 "4adeffb44fa0f568": 1796177682,
 "4c7025192d48c71c": 1796519371,
@@ -634,23 +605,16 @@
 "4fd69dce47de2be7": 1796105429,
 "50ebdb6597551f7b": 1796105429,
 "5183ef586a18de63": 1796391307,
-"51bbac04ebe97d04": 1796053509,
-"51c670dd7909b250": 1796053509,
 "521a7d3fdc0efa37": 1796499121,
+"5416bded745811d3": 1796659441,
 "54ce72a3c7dd1c29": 1796471111,
 "557700fabf78358f": 1796258043,
 "569a01d9411fc639": 1796105429,
-"5734915622926110": 1796053509,
-"579303ef03552989": 1796053509,
-"587d6d4db601388c": 1796053509,
-"593578a6b646ecb5": 1796053509,
-"5a71f2bee168c7b7": 1796053509,
 "5a9eca5536cb82a9": 1796617893,
 "5aa7946389f69fca": 1796347524,
 "5ce4b4afd817b064": 1796177682,
 "5ed4273e00632ba6": 1796499121,
 "5ee27fa24e3ab35a": 1796420231,
-"5ee2832cee965b99": 1796053509,
 "5eeac8f76e0f84ce": 1796420231,
 "5f8b0a64d5b00765": 1796499121,
 "601d377ccbeba58a": 1796105429,
@@ -663,33 +627,27 @@
 "65f12104723e6291": 1796258043,
 "666d8eec07199b8a": 1796599988,
 "67e2987c415df415": 1796258043,
-"67eae5e89e432651": 1796053509,
-"68ea46ad4c071a99": 1796053509,
 "68ea56f1e54c1604": 1796471111,
 "697a0e888cd27f79": 1796258043,
 "69d7b3f2f5043f2a": 1796471111,
-"6b51492f2269a88a": 1796053509,
 "6b6ce3f81b0cd4b4": 1796105429,
-"6bd487a41c61237f": 1796053509,
-"6c973b42e16753bf": 1796053509,
 "6d8951acd902b5e3": 1796439811,
 "6dea870c5f984c07": 1796177682,
 "6e0d9396b509797c": 1796258043,
 "6e2fb19f0dcad035": 1796347524,
 "6ed79f2546d93907": 1796420231,
 "6f317bac6b5a3be9": 1796105429,
+"718800d1f1af50cc": 1796659441,
 "722f03c8324d42be": 1796105429,
 "72d7ba499dd40e37": 1796420231,
 "74a34352f0a00dbc": 1796439811,
 "74dab87830824c06": 1796519371,
+"751b8fd37c5cb7ab": 1796659441,
 "754b1580ade8e0d9": 1796420231,
 "757af7cc854f4134": 1796578149,
 "777a23a5bcba3b62": 1796420231,
 "7841ff1b5eb2fe99": 1796105429,
-"785df9a9f2dc53a3": 1796053509,
 "7881356514995980": 1796258043,
-"78e50d6052823c39": 1796053509,
-"790c6ddcb0482b59": 1796053509,
 "795300eb057b9d15": 1796471111,
 "7ad521e03e622d1e": 1796105429,
 "7be13665ea8b647e": 1796105429,
@@ -698,7 +656,6 @@
 "7dd650bc96e3b0f0": 1796499121,
 "7e30642b94de4198": 1796347524,
 "7ef5ab9ad705dbb1": 1796519371,
-"7f72ab2e01e2540f": 1796053509,
 "807004c4b2b7cf7e": 1796546933,
 "8136d2d20894adce": 1796391307,
 "81a097aaf0487af1": 1796519371,
@@ -736,49 +693,42 @@
 "957b60c05b641297": 1796617893,
 "95b3e8c73a064e2a": 1796258043,
 "9635ca64966dce00": 1796519371,
-"9771e5fa19184e70": 1796053509,
 "97de5d7127103147": 1796347524,
 "9806e35b8023d392": 1796177682,
 "992da4bb92d6a30b": 1796105429,
-"997cf5c5155785c2": 1796053509,
 "99c162bd15b949d7": 1796177682,
+"9a5bfeba922bd8de": 1796659441,
 "9be1c0c19e4480fd": 1796578149,
 "9c5ea03128b65c5a": 1796578149,
 "9d5fcf5e11f17a93": 1796519371,
 "9db1ee6943376be8": 1796471111,
 "9de23373d5f0e4f3": 1796258043,
-"9df2f71da71dd472": 1796053509,
 "9e684cac5d1f44b3": 1796105429,
 "9f360225f8c08abc": 1796105429,
 "9f3cbfe4b7242c8b": 1796546933,
 "a1a49c28e8e641a6": 1796391307,
-"a1b591064ad865bf": 1796053509,
 "a1e5f5985e65f3c5": 1796420231,
 "a250d747ac120818": 1796599988,
 "a2da6a352d0ee7bf": 1796471111,
 "a32ce19c52c75e17": 1796391307,
+"a3a7faf7c16a5d04": 1796659441,
 "a3b01ca90e976e29": 1796177682,
-"a3e95adf560d75ee": 1796053509,
 "a4f9c33e2a995dd9": 1796105429,
-"a51eccd516a5a47f": 1796053509,
-"a547b0fb1ea242a2": 1796053509,
 "a56419c5502063c8": 1796391307,
-"a5c12b3a6107cd2d": 1796053509,
 "a5c303e908b718f7": 1796420231,
 "a70a4ecc57cc5509": 1796258043,
 "a79f335353ba0f8d": 1796105429,
 "a7aac81e5f4e5f42": 1796519371,
 "a9b2f5d9deaf9a5a": 1796105429,
 "aa19147c7e99c974": 1796420231,
+"aacd3a6d85891706": 1796659441,
 "ab44fc4662ab2f68": 1796519371,
 "ab6fff775df8b9ab": 1796439811,
 "abb3db5f1b8f31b0": 1796177682,
-"acd9e2fcda436eae": 1796053509,
 "ad24bd1853b56751": 1796599988,
 "ad667ad269a216f8": 1796105429,
 "af075fd42c596280": 1796391307,
 "af188d74120bcf74": 1796391307,
-"b1b962bc92d8c6ef": 1796053509,
 "b1eae96c9e02d8ff": 1796519371,
 "b2103d05002cd7a5": 1796105429,
 "b3d1ab6ab88dffa3": 1796391307,
@@ -786,71 +736,56 @@
 "b5c002a9ec902a45": 1796471111,
 "b5cf04ee7fba1643": 1796391307,
 "b5ee0f75ae153533": 1796391307,
+"b6aa7fce66d86d0e": 1796659441,
 "b6f452b8eeb9b55a": 1796105429,
-"b7133b8a39b76aed": 1796053509,
 "b78a36759127de73": 1796471111,
-"b93597aaaf49466f": 1796053509,
 "b972da89fba55792": 1796347524,
-"ba8da22f00e41b8c": 1796053509,
+"bbd8a071a29db634": 1796659441,
 "bbff8ae691beb419": 1796391307,
 "bddd254556b9f0c2": 1796105429,
 "bfb1a84c404dc415": 1796177682,
-"c027b8ddf56ad0bc": 1796053509,
 "c1103420f03b86db": 1796471111,
-"c3049343bde8c466": 1796053509,
 "c327261e2e3517f2": 1796258043,
 "c37333271bf452e1": 1796546933,
 "c42d18f4a84d8c78": 1796391307,
 "c56381c5ae1bd75b": 1796177682,
+"c589191b75d4edc1": 1796659441,
 "c5c3cff21577a135": 1796258043,
 "c67238ea093439d4": 1796578149,
 "c6fe365f56108f49": 1796258043,
 "c753943a56f8be35": 1796499121,
 "c805f62fdb6a8a4b": 1796439811,
-"c8916fc6d37ff084": 1796053509,
 "c8aecd208bda61d4": 1796347524,
+"c9ceb5cf9aa62fb6": 1796659441,
 "ca68dadd697fa200": 1796578149,
-"cb43e51d4d061c81": 1796053509,
 "cbccef34f803027d": 1796546933,
 "cc579d6be5d76bb7": 1796391307,
-"ccd2c0841f900bdf": 1796053509,
-"ce3996276bebf45c": 1796053509,
+"cd355ec58aa4ea33": 1796659441,
 "cea56e8c2f409461": 1796105429,
-"cea804c119ef2c1d": 1796053509,
 "cf25c243e316ab0b": 1796177682,
 "d031f204eb239874": 1796258043,
 "d0634171004ff23f": 1796471111,
-"d07356239ab2a36f": 1796053509,
 "d1158641cc525d14": 1796471111,
 "d1535bf91e3a0d38": 1796519371,
 "d196eaeab4f187bd": 1796471111,
 "d2d267185b28a150": 1796499121,
 "d345adbc48e8f30c": 1796105429,
 "d345f996d107c58e": 1796391307,
-"d391b177173dd9c0": 1796053509,
 "d3a348f13296f93d": 1796471111,
 "d4ad840f024d68ae": 1796391307,
-"d4e1b74b1ec1764d": 1796053509,
-"d5348e724d8391be": 1796053509,
-"d63982d0386211f6": 1796053509,
 "d7072e1d5b51b534": 1796471111,
 "d7c22f234a86a051": 1796519371,
 "d836fd7d5735c883": 1796105429,
 "d8727b1424aca3b2": 1796177682,
-"d9afa875e17ff754": 1796053509,
 "da55d60b4ba1425c": 1796471111,
-"db9dd52e46f3669e": 1796053509,
-"de74132d78f90fbe": 1796053509,
 "debaafb604cbb471": 1796105429,
 "dec0963aa994cdcb": 1796471111,
 "df069dc76b165cd1": 1796420231,
 "df862a9e3b0538b2": 1796578149,
 "dfd2375aa9709333": 1796499121,
-"e0da4b449785eeda": 1796053509,
 "e1baf9ca5214f85a": 1796391307,
 "e252d011859dde91": 1796105429,
 "e33364bd57abe495": 1796471111,
-"e35f0b9ee8971f80": 1796053509,
 "e7bea1b822db0099": 1796105429,
 "e885f21a2810503a": 1796471111,
 "e918b37c0e2e5fe5": 1796546933,
@@ -858,10 +793,10 @@
 "e9b99bb38ae33284": 1796578149,
 "ea10ca0751348064": 1796105429,
 "ea66a1484401dfe3": 1796578149,
-"ec8a397da4c80f2f": 1796053509,
 "edf55915f6804f81": 1796499121,
 "ee5849ea203c8606": 1796258043,
 "f01ca8cd46404564": 1796599988,
+"f0bcd4a90dd46289": 1796659441,
 "f0d6683230543632": 1796546933,
 "f247760034b0c6cc": 1796599988,
 "f3141b9a41125985": 1796258043,
@@ -869,10 +804,8 @@
 "f49268db7b172f5c": 1796471111,
 "f4c01874716a08af": 1796105429,
 "f4e4a6294a237bb2": 1796258043,
-"f6d13ef61823aa89": 1796053509,
 "f77b06f32f4acc2b": 1796471111,
 "f85e4bda4861864b": 1796105429,
-"f8ed0995df868cf4": 1796053509,
 "f91880efdbe82163": 1796391307,
 "fbb01b775beb0073": 1796578149,
 "fc247325d7a63105": 1796391307,
