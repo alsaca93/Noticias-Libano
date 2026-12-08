@@ -1,74 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Retirada de la FPNUL 2027",
-"ts": 1796578149
-},
-{
-"title": "Una reunión con el comandante de la FPNUL. El Rey de Bélgica concluye su visita al Líbano con mensajes de apoyo a la estabilidad",
-"ts": 1796578149
-},
-{
-"title": "Líbano meridional: Bélgica pide un relevo internacional después de la FPNUL",
-"ts": 1796578149
-},
-{
-"title": "El desafío que enfrenta el ejército del Líbano mientras las fuerzas de paz de la ONU se preparan para partir",
-"ts": 1796578149
-},
-{
-"title": "Soberanía, retirada israelí y post-FPNUL: ATFL insta a Beirut y Washington a actuar",
-"ts": 1796578149
-},
-{
-"title": "Portavoz de FPNUL: La retirada de nuestras fuerzas del sur del Líbano se espera entre 6 y 9 meses",
-"ts": 1796578149
-},
-{
-"title": "Francia está trabajando para formar una coalición internacional para apoyar al ejército libanés.",
-"ts": 1796578149
-},
-{
-"title": "La portavoz de la FPNUL expresa su preocupación por la incapacidad del ejército libanés para mantener la seguridad en el sur y destaca la importancia del papel de las fuerzas internacionales",
-"ts": 1796578149
-},
-{
-"title": "FPNUL advierte de un vacío de seguridad tras su retirada del sur del Líbano",
-"ts": 1796578149
-},
-{
-"title": "La portavoz de la FPNUL destaca la importancia del papel de las fuerzas internacionales en el mantenimiento de la seguridad en el sur del Líbano en cooperación con todas las partes",
-"ts": 1796578149
-},
-{
-"title": "Negociaciones Líbano-Israel: ¿qué opciones se discuten para el futuro de la FPNUL?",
-"ts": 1796599988
-},
-{
-"title": "La FPNUL anuncia la fecha de retirada de sus fuerzas del sur del Líbano en un plazo que oscila entre 6 y 9 meses",
-"ts": 1796599988
-},
-{
-"title": "Preocupaciones de la ONU sobre la capacidad del ejército libanés para asegurar el sur tras la salida de la FPNUL",
-"ts": 1796599988
-},
-{
-"title": "¿Qué está cocinando el Consejo de Seguridad para el destino del Sur después de la FPNUL?",
-"ts": 1796599988
-},
-{
-"title": "Washington exige que el «Acuerdo Marco» se vincule a la resolución sobre la fuerza alternativa a la «FPNUL».",
-"ts": 1796617893
-},
-{
-"title": "El Líbano ante una nueva configuración: del patrocinio estadounidense al amparo de la ONU",
-"ts": 1796617893
-},
-{
-"title": "Esto es lo que se está preparando en el Consejo de Seguridad para el futuro del sur tras la UNIFIL.",
-"ts": 1796617893
-},
-{
 "title": "Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”",
 "ts": 1796659441
 },
@@ -103,6 +35,22 @@
 {
 "title": "آلاف الخروقات في لبنان… واليونيفيل توثّق التصعيد بالأرقام",
 "ts": 1796659441
+},
+{
+"title": "Especial desde Washington: Después de la FPNUL, ¿cómo está redefiniendo Estados Unidos las reglas del juego en el Líbano? Saïd El-Bustani",
+"ts": 1796705836
+},
+{
+"title": "¿Dónde reside el poder de Hezbolá?",
+"ts": 1796705836
+},
+{
+"title": "Una nueva resolución de la ONU «posterior a la FPNUL» y el proyecto de resolución francés cambian las reglas del juego",
+"ts": 1796705836
+},
+{
+"title": "¿Una prórroga técnica de la FPNUL allana el camino para el Capítulo VII?",
+"ts": 1796705836
 }
 ],
 "diag": {
@@ -113,53 +61,10 @@
 "toi"
 ],
 "traductores": [
-"ninguno"
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1796545482,
-"msg_id": "1579057082030760108",
-"places": [
-"Zawtar"
-],
-"sig": "Zawtar|disparos",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/102125",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: El enemigo lleva a cabo una operación de barrido con ametralladoras hacia Ain Al-Samahiya en las afueras de la ciudad oriental de Zawtar.",
-"ts": 1796545482
-}
-],
-"type": "disparos",
-"un": false
-},
-{
-"body": "Faten Kahil: La tierra ya no es una fuente de sustento para sus propietarios sino que se ha convertido en testigo de sus pérdidas y de su incapacidad para alcanzarla. Entre campos abandonados a su suerte, cosechas destruidas antes de ser cosechadas, árboles sedientos y ganado perdido en su cuidado, las repercusiones de la guerra se están ampliando para afectar a un sector al que la vida de familias y generaciones del sur ha heredado el cultivo de la tierra y la cría de animales. En las llanuras de Marjayoun y Ouazzani, el agricultor no necesita recorrer largas distancias para llegar a su tierra, pero es posible que no pueda acercarse a ella debido a riesgos de seguridad. Así, el campo cercano se convirtió en una zona prohibida y la pérdida de la temporada se convirtió en una amenaza para la fuente de sustento y estabilidad de las aldeas. Para Milad Saeed, un agricultor de sesenta años que pasó cuatro décadas cultivando su tierra en la llanura de Marjayoun, la pérdida no fue sólo una temporada sin cosechar, sino años de fatiga detrás de las líneas de peligro. Él dice: Plantamos trigo, papas y vegetales, y gastamos lo que teníamos en semillas y fertilizantes, pero nos vimos obligados a mudarnos y dejar los cultivos en el suelo. Hoy miramos nuestros campos desde las colinas opuestas con binoculares, después de que la cosecha se ha secado y podrido, y no podemos acercarnos.",
-"first_ts": 1796569560,
-"msg_id": "1579188002712723519",
-"places": [
-"Marjayoun",
-"Wazzani"
-],
-"sig": "Marjayoun|disparos",
-"sources": [
-{
-"level": "B",
-"link": "https://www.annahar.com/lebanon/372810/مزارعو-الجنوب-أرزاق-محاصرة-خلف-خطوط-النار",
-"name": "An-Nahar",
-"origin": "Diario libanés",
-"title": "Agricultores del sur del Líbano... medios de vida atrapados detrás de las líneas de fuego",
-"ts": 1796569560
-}
-],
-"type": "disparos",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1796655160,
@@ -180,7 +85,7 @@
 "link": "https://t.me/alakhbar_news/102228",
 "name": "Al Akhbar (Telegram)",
 "origin": "Diario libanés afín a Hezbolá",
-"title": "«اليونيفيل»: رصدنا أكثر من 9000 مسار لمقذوفات وسجّلنا 521 غارة جوية وأكثر من 5200 انتهاك للمجال الجوي اللبناني بين حزيران وتشرين الأول",
+"title": "«FPNUL»: Hemos detectado más de 9000 trayectorias de proyectiles y registrado 521 ataques aéreos y más de 5200 violaciones del espacio aéreo libanés entre junio y octubre.",
 "ts": 1796655493
 },
 {
@@ -188,7 +93,7 @@
 "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZLU1iVVgzRHo1T3R5M0dISmpTdjNKSkNiQ3FzdENTS3RpUlJrWDBqNEhLbDBKblhLMTdMTkxRaEpHRzZvZXl1WHBHODl5UQ?oc=5",
 "name": "Lebanon ON (vía Google News)",
 "origin": "Vía Google News",
-"title": "اليونيفيل: رصدنا أكثر من 9000 مسار لمقذوفات وسجلنا 521 غارة جوية وأكثر من 5200 انتهاك للمجال الجوي اللبناني",
+"title": "FPNUL: Hemos detectado más de 9000 trayectorias de proyectiles y registrado 521 ataques aéreos y más de 5200 violaciones del espacio aéreo libanés.",
 "ts": 1796656276
 },
 {
@@ -196,95 +101,82 @@
 "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1salZhNEk0dHJJc2RDWDZteGsxM2NXVVY5R2Y0bzRUVzZqY1VYNWhoalJNUUNwNXRveFNiSFVfM2xTN0xKUGl4eHl0S29aUQ?oc=5",
 "name": "Lebanon ON (vía Google News)",
 "origin": "Vía Google News",
-"title": "بالآلاف.. \"اليونيفيل\" تكشف عدد المقذوفات الإسرائيلية والغارات!",
+"title": "Por millares... ¡La FPNUL revela el número de proyectiles y ataques aéreos israelíes!",
 "ts": 1796656591
 }
 ],
 "type": "aereo",
 "un": true
+},
+{
+"body": "",
+"first_ts": 1796670480,
+"msg_id": "1579723646828806156",
+"places": [],
+"sig": "UNIFIL|disparos",
+"sources": [
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oMnN1X1htTGREbWx3aV93eFFSUV9KRUEwa010UFg1aXRySnhFX3BCMkV5NTVrcWJSSHJDWTNtY1hUVEN0SmZVOUI4eVN2YzY2QXNVRkJRa3pWU3ZPNmxrbE1Jbw?oc=5",
+"name": "Irish Examiner (vía Google News)",
+"origin": "Vía Google News",
+"title": "Investigación sobre Seán Rooney: el sospechoso afirmó que disparó contra el vehículo de la FPNUL porque había atropellado a sus amigos",
+"ts": 1796670480
+}
+],
+"type": "disparos",
+"un": true
+},
+{
+"body": "Corresponsal de «Lebanon Debate»: Una marcha de simpatizantes de Hezbolá pasa frente al edificio gubernamental de Nabatiye\n https://lbdb.co/909514",
+"first_ts": 1796675744,
+"msg_id": "1579723653120000012",
+"places": [
+"Nabatieh"
+],
+"sig": "Nabatieh|aereo",
+"sources": [
+{
+"level": "C",
+"link": "https://t.me/lebanondebate/305814",
+"name": "Lebanon Debate (Telegram)",
+"origin": "Web libanesa de última hora",
+"title": "Corresponsal de «Lebanon Debate»: Una marcha de simpatizantes de Hezbolá pasa frente al edificio gubernamental de Nabatieh.",
+"ts": 1796675744
+},
+{
+"level": "C",
+"link": "https://t.me/lebanondebate/305815",
+"name": "Lebanon Debate (Telegram)",
+"origin": "Web libanesa de última hora",
+"title": "Una marcha de simpatizantes de Hezbolá pasa frente al edificio gubernamental de Nabatieh.",
+"ts": 1796675767
+}
+],
+"type": "aereo",
+"un": false
+},
+{
+"body": "",
+"first_ts": 1796684820,
+"msg_id": "1579723659067662449",
+"places": [],
+"sig": "UNIFIL|explosion",
+"sources": [
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMi_gVBVV95cUxQOVdicGZlMGRIZjg4MTF0Qy1wMm5VX0hpQ0VyUkZxT3lOLTF6WVdFT0daYkRJVmxfMFg2M3RIRjFiRGlQUFB5YjlqQ2VYbzZQQ1BHZ1FZVl90bG92S05XTkx2T2hIOERfSTJYSEdNdHl1dEVBSXpXdVFhV3puMGVSVExrSDhTMmVLSXZ4eTZPWkFodmhxZ0hyaHplX1Q0QzAwTlBLdVdwVnl2d0Y4eFpoTHJKSlQzbmhPc24xNTVRRWJYS3QzVkc4cmc3TUplSUtCVkQ1TWkzRndjcmc0YW0yUUtHVmd1S1Z5QzZHQ2g1aDZvMVQzakpjR2N4dWJoYmRYRU8wQmtJcW5mdnJBWXczZnBOY2R0YmdnWGtiVmZKeXh0eU9TRHBUYm96TzBZc250NDVhNERyeFZ0em54dlRnb3kyWEU5MDFiSFM2d3huUklEd1daNmlDMnowdUZmQkZjSlhBcGdtNjc0Y1d0aWp5QVhQZENjLVNka0oyckxYamVLWkZ3b0VmNUpUREVienNzeklGbUpESXJzaU12LXJhYTdteFhnYXI0dGJ2YUJRajZRX2FqRGc3YzRlcllabkFtdGh4RHBuejhqN3pxUGlQWV9QOTY2dE9Sa01CS2FPeDEtTHlZYzRPZHBTMXdReThFWHBNb2ZXTzhrcmRlcDEyMlg4ZXd1TWRYUm9kYV85NDdDMFFaZGhaejBzN2FxQjByUVN1aGItdEZHNnRxeTUwY0NONjA4d1lDNGlLN0g5S0lJQmNodGpPRWktVG5OOUMwcFRDQ1BPVzQ4WFV3SXNTRFhJeWg2OTZyeHVLVy01d1BOQjl6UUdOeWlfa1FWT1dHcUk1cTVhYnl4QUM5Z2JwbEhHdWQxblctaHI2bFFmdl9mUjRINWsxcDVpMDhPZWRfVm1LV3dTOTNNV3RZZzQ5d1hCdkhtX0FWRUcyNjZsZlFtQ3U1ZnVxLXFLUTNZWVNKWXNGZm10c3hGSVF5RFUwWFZ0MFBRRG94TWFXYVp3?oc=5",
+"name": "جريدة اللواء (vía Google News)",
+"origin": "Vía Google News",
+"title": "Ataques y atentados hostiles en el sur y UNIFIL advierte del vacío de seguridad tras la finalización de su misión.",
+"ts": 1796684820
+}
+],
+"type": "explosion",
+"un": true
 }
 ],
 "pending": [
-{
-"line": "• [Limitar las armas es una elección del Estado... Aoun describe las características de la era post-FPNUL](<https://news.google.com/rss/articles/CBMi_gNBVV95cUxNRXltdzQzUXdGU3RESWR0MnlyZXlNU3NaVm1CM3NxN05yV2FfUTVLSElXQ3ExdnBfQmRDenZoZnk0a2RfVGhMN1NjTGppTFI1TVVpV3NkaGVzZGhqY1UtdFp2b3VTU2xFcWZsZ3RTR0hDVEVlSXdXQWY1cXlhRktWcnFyWDdjRzlZWDFsSlltVlVNNEZTS1ZLVGZ1TGE2RUljZzVHSFZWc3VhZkwtckZScnZhc1M1Y0taSmVrWGNOVGEyeTZ0M3dnRzVnRHlxeXJvODlPaWthUWpxTUt4OWRITmM4aWp0Q0xEZ2hBdERsTU15U2FSQ2pQalZwNnJaNjdkRUJCS2tMem1fUWF5cXRwU0ZxaFNTUko1bzRXTVBsNDAwa2RCOW4zZUp0bFprYjFFMmdxQVdqaXNEQXA2SW1HU3lBem03SHJ1NlZjLWhsaGxGMUR0MW90aF9qMnVOTTlvTTlTdDZxNGc1MnNDQUxSMF9Ebm8xMWhidFJicHlqYVE4a21aMnFBdldDRURpVjN1N1NZVGhWLXdza0VaaXJvUWZ2cFdISERGREg5SFp1N2VnWHZqZS1yWl9RQ0M5OU9WTWlXcVhPbW1LVWQtdUZ3UVhWbDB1ZkJIbU0zbk14MVg5V0xfTG5GQlFOM0NpYnVUUmxXakt1bzJWeElQRnc?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
-"ts": 1796420231
-},
-{
-"line": "• [Solicitó una presentación de su homólogo belga sobre los acuerdos posteriores a la FPNUL.](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hS2ZaYUUyQUYwbDJCX0FNNWdEZUJYQklDN2R6LTRHREhJVUoxYVFkYlJKZkZFZ3EtWWtzSlBOSXd2OGNtenZROTNtcw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Francia propone un plan para mantener fuerzas de paz en el Líbano, días antes de que expire el mandato de Unifil](<https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeU45dUtWWkt3aEoyNmFGX2EzQU1xM2wxc2picUVkcmtpTXpueTZyR2s4RDRHVzRIWUFpMDd4RnZaS3ZrV3Noc29IS2xxOU1XbHNpc0c2M0FKdTNhYzR4QWlRejdmZEJ5dDBrRkE2Nk1RQ2RjUUhVWGpDU3dFSDZsczc4UnBNZTRLaVpYNmJWWUhydG1meXF3QkNZVC1iaW16bjlYc250VGZJQjBRM282aDlzeG5ib25UUWFXblluTENhY0pWVlVkMW9XVEkxY25Fakhnanl1SlhLUQ?oc=5>)\n-# The National (vía Google News) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Raji habla de la etapa post-FPNUL... y de varias opciones en discusión](<https://news.google.com/rss/articles/CBMi3gNBVV95cUxQZ0J4c0pTNnNfdzFkd1dkQS02M2dEOFFtcV9XZ05tYkxJTTZWS05Md3NDbi1JcUVXeDl4TnJjZTZ5WXlpbklDMmVEc2FvWEt0eHlIWWRqRUxlLUZCNHRzRE9uSTlBNVo4WEFLUXptOWpZaENxZ2VpSlFENk9PVk5uZFlhZ0Jyb25UOWxUbjRFRi1JT09aNGgxQ1d3dzFUTUJfNjc5eTE3RkRYU3lFMk5SRVN2MXp1eWg1bnFuby1NRVVVb29SQUJub3VCbjY3emh3WEV0RnhHS0w2U2xrakZaWk1zZ0ZXd2JNc0dfQUtoNGZYZjRlTElTanlYdEtHQVhGb05kd1dQczlxTDhHNnJLb2hzbzNzVDJqbWhoZF9UNzdBZldRcDJOalJUTUpvdkdvME8tUUJBVkh3MlM3M0JVcF8yWE1pOUdQdVNMVm1MRWNGYXlMWEQyXzQtbk5OazltVjNEdHlUQXJlakJGMjJ6LTl0ek5TOWNaVUV1VDZYWTRyeThJNUtyY1Nnc1g4T3RFYzhFeVVFdVAtQVo5MU5NUkdncm9IWDgxcEhrVWZybWlBWDl5dmhoTl9xckRTVWJJY2pQYU9fTjVZSm9zN2tEWVlUeXVmOXRkcE5OVi13?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
-"ts": 1796420231
-},
-{
-"line": "• [La Falange Libanesa celebra el Día de Bárbara en Marjayoun en medio de difíciles condiciones de seguridad](<https://news.google.com/rss/articles/CBMixARBVV95cUxPVzY2WWk2N3lfeXpfdjdEMVkzdVZtQzF1aG90TzVmeGlYWm5QZlI5cDUzWUtUUjZ1em9CZmZfQU5qdk1HcGNvTm5wejZWeWRIUkRFejNPa2VzU0FHLWkxb1B3VGlYNVRvWlpUM2pselpsb0JzNTlCNU1NaU9uMEpERmJXYjJCcFJPbEVyWDZjOHU3b0hmaEZKZ0NuTjBzUkpYMTdaR1ptN1BId3dMaXBCekk5cmpIaTVocUVzTGFIS1RWV0VaZEIyTkVqZ2hVQVZmX2tOQ0dDSWRMX3dnRFZmd0RwUGUxT01ZemlBOGpzNWtrcndsZGdvdFhxSTBrTllTaV90WFpPTzY0Y2c1Vmd4cEpnbnY2empjRVZBeVlLRjA4VHJYYzg5bk9KYmp3Uzg0YmhMd3QydnpQQnI0aUJHUmptR3lXSGpaQnl6V1JUanhsUlZMZVVPMUpaQlJYWFlYaHJTM01EU3llTmh0RXdpeXN6Nk9lT0Njbmg4X1RwY25QS0FoRUpvajZyckt3b3dsbkh0RmVWMkVIbjFObGVjSm5NaWNEWllOeGJzWTducXg5X2JmT1FVSHp1UkdKYjdQRjZqX0pEYUM4aGpwWmxzNWFpSFkyMmFvcVpHYmw5VzRqMmh3X2NSMGEydTVNU1FrZC1WbThwYnMybU1QVGVOSjdOY2hOYXNZZnFCdVRicURkLVUtb2dZTnFzVXBzSElJYjJKY21reVZCZ053ZFc2UHZZdzdOZFVoZEVIZnRiZDJTaFJY?oc=5>)\n-# الكتائب (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
-"ts": 1796420231
-},
-{
-"line": "• [Raji y Brivo discutieron las relaciones bilaterales y los acontecimientos en el Líbano, la región y la era posterior a la FPNUL.](<https://news.google.com/rss/articles/CBMitwNBVV95cUxQRzZuQm80QkZBcEc4Ul9jbEYxb0Rfc2hVYlgxNFAwSkI4SDBpcnJXQ0lhY0NITmU0WXBZNjJBLTMwSENtSm40emRkT2ZIeWhvQlNOdkJvRG8wTllCUnNRWHAxc3BJMmFBUGY5X1U3Z3FVWll6VkNUWjloVFQwZGtxa2J6VzJqX0JZcW1NZlZmUU90bXB6Z1hCdHpfeWY1SzBBQmR1R082QmRDSkUxNk5OaFNrMHJtOGN5SWRLOXhESjVkbG9RVGFTeGFSQ0pPQ09SY2VIenYxQlY2WExtdE5UenI4QzAtOHRfYTVnODhoemhtb1E1WnlwUmREZWQtbDFxSXVwZUNQR0FWV0ZJTVJ0ZllGVW9nS19qWXVwdUtSX25jdFBsZ2VHVzk0dnZEaE5nV2xLZTEteWx4U3JOQ1JDMFdNV1hEOTYzSERhMXZuTTF1OU1keFFsQUJPR3Z6V3dpenYxLTZtMlJ5WEt3elRUNVRYQWk5OEtZUVB3MFRUSExuODFOM3NQeVl3X1d2d1lYUC1HbEdOMmlDSHV4emh6QWxwdlNXYjF4NG83N1RfUHd1aXVzd3pN?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [A pesar de las condiciones de seguridad... El Rey de Bélgica está en Beirut llevando un mensaje de apoyo al Líbano y un debate posterior FPNUL #LBCINe](<https://t.me/LBCI_NEWS/327316>)\n-# LBCI (Telegram) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Corresponsal de MTV en Washington: La iniciativa relativa al Líbano de la próxima semana es un proyecto de resolución francés distribuido por París a ](<https://t.me/MTVLebanonNews/353296>)\n-# MTV Lebanon (Telegram) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Fuentes estadounidenses dijeron a MTV: Washington aprobó el proyecto de resolución francés sobre el fin de las misiones de las fuerzas de UNIFIL, pero](<https://t.me/MTVLebanonNews/353300>)\n-# MTV Lebanon (Telegram) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Información de la LBCI: Hoy, Francia, titular de la pluma en el Consejo de Seguridad, presentó un nuevo borrador sobre el futuro de la FPNUL y pidió a](<https://t.me/LBCI_NEWS/327327>)\n-# LBCI (Telegram) · fiabilidad B",
-"ts": 1796420231
-},
-{
-"line": "• [Muerte de Seán Rooney: el forense examina los controles de los vehículos de la FPNUL](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXY0bTh5ZWhVNzRLcUhzQ2NvQjJ4YlNhZkJ6NnJoMjRuR3YxenU2cnV1VHp5eC1vZkhSY2w1NWd6VTFmR1dBX1Jqb3Q3TFdCOVc3aUpHeC1kbFpoVlZZYV9uSGw4VklPTE1yX09MVlBKYjVPX3dTRGxrcGFoc0k0eWhPYWk0WXB5RVBfYnV1bWw4SXRUNy0tLWFWMnQ2Ykc2eDFN?oc=5>)\n-# Libnanews (vía Google News) · fiabilidad ?",
-"ts": 1796420231
-},
-{
-"line": "• [\"LBCI\": Francia presenta un nuevo borrador sobre el futuro de la FPNUL y solicita comentarios de los Estados miembros la próxima semana](<https://news.google.com/rss/articles/CBMilgNBVV95cUxQcWVrcU5aaHBWUkN4OXlORjFNbC1oWjExem04dTNmY3htSmJLYjEzRm1sdUw4eHVidTlsbjQ3dWU5YnpvdGhtcG4tSGFRT3NoalFUM3NST0xBbmZTcDAyN29PZW1oOWRERldsc0gzczhMaThhbV9DWXlFM1o5T1hZUmtxNGE4eXJOS0NmUWhtalQyZFhlaHJzcEhfQ05BaFVJMURkODlfekxYSmtfbVRzVkRZc25pY2hiUzYzaUlZUFg3akQ4V1ExcG5uT0o1RGtvU1RrYmV4alJkZld5UEZkcW9La1Vscm5QbkNVckxhLXNGYVhGaWM0V1BFbjA3c1hYWHFGSmNiVVY1REdCYU1oUXZhdDJkR1c3RmpRWno2QnlZa3ZpbTVEWnkyNERfWGRjeVpTanBrUmpzUW4wN1d0SUpJYWdHNm5xVDJEcG1Yb0lxUC1TcFhHSE5ZMW5PQnlVSFZIeXhYa2VaVVlGX0E3RjljZkJKc2VKMjFLMUp3eklOMl85THhKVHdHTUg3Mlo4MlVkempB?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B",
-"ts": 1796439811
-},
-{
-"line": "• [Heba Nasr publica un borrador preliminar francés de un proyecto de resolución en el Consejo de Seguridad que propone cuatro tareas adicionales para la](<https://www.lbcgroup.tv/news/breaking-news/971136/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss>)\n-# LBCI (árabe) · fiabilidad B",
-"ts": 1796439811
-},
-{
-"line": "• [Líbano: la ONU anticipa el fin de la FPNUL para 2027 0 fotos](<https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yUFVrU2RWTWFvcjJNVzZnMnFWYmxBVkVlNnc0WS12V1NqaXZHZXc3ZzZoV0V2NzJEdHBWOWN3Sk1rZ0w1WjFhUkNEaG00b1k3Q05j?oc=5>)\n-# opentroc.com (vía Google News) · fiabilidad ?",
-"ts": 1796439811
-},
-{
-"line": "• [Al-Sharq revela un proyecto de resolución francés para la fase post-FPNUL en el Líbano](<https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BdThfa3ZlZ0RHa2tiZFlXTEMzNWgzc2VqMHhRUUpiRGYydGdDMld6TmVBOW9WTFc3alB1TzNUcV92RkRqaXNLRjhObHdScEVwTE1N?oc=5>)\n-# شبكة تواصل الإخبارية (vía Google News) · fiabilidad ?",
-"ts": 1796439811
-},
-{
-"line": "• [Sur del Líbano: La FPNUL pide a las empresas libanesas que se preparen para su retirada](<https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXpSTWVHLWNIRDcxdEFWckliQ0xTZnV2eUdNamo1WEdnTXpZUUpxRzdnUXZyNzdqMHZ1VlM1dExvMmx1WDBtbi0tNWJ2TTY4Rjd2Z2puY0tIWmJxMzhaUHpQX2NoaXdXTmMtZmd4X2FBeC1WTHkyZ29KRUFRLVo5dHQxWER6ZVM3NzdhTU9YR2pfOXlUcjVNTFE3MjVXNGlHRmZxbWRrUQ?oc=5>)\n-# Libnanews (vía Google News) · fiabilidad ?",
-"ts": 1796439811
-},
-{
-"line": "• [Aoun advierte contra dejar la FPNUL sin alternativa](<https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbDhDOGZQVm9OZmZoSlRhN0c4V0FoTHlBd2gzOE50LWhmN3RBZEttV2NnV2xMbW9JRkhSaUtFQTVPX21YWS1FRHNVTUxDUWZ2WGtNMkdFWE4tVzg5LTV3VHhseWpnOTdSZERpQkp4SzhPTWJ4WVV3anVCc1VvaVEweV9HYmw5RkxsejUyaE1hVFMwV0x4OEJyUGlxR1ZHMlVPcm4tdjE1UktJVUIwSHdwTzJOX0RHYW5zLXIzMUVrVWVfMEFuazk5cGN0Z0lXNjhnREZ6THlZcHVoU1J2b0xVVDBreHZ3UDgzNmpBNTNoVEFqOElVbnFMcXZGZ2hxeGVleC1IVU9Xb2Fnd2psSUZYVjAtU0F4Tk1qcHVvQTdRb1pFSGxBMFdzNFo1YXhKejhWaU9CN0pGN3BkVHg3UzZBMDg0bkxiZ3liXzZmYXlObzliUS1kWm9rcjNBeWpHczQ?oc=5>)\n-# وكالة الانباء الاردنية (vía Google News) · fiabilidad ?",
-"ts": 1796439811
-},
-{
-"line": "• [El vacío que deja la FPNUL](<https://news.google.com/rss/articles/CBMiQkFVX3lxTE9JY29ld3Vsd1NFbmFiS2Y3MDQ0ZVNEQ0NNRUdOR1VaMG1VeVlNbUdNUHMteW1GVXZ6enI1c3lVRklSdw?oc=5>)\n-# الحرة (vía Google News) · fiabilidad ?",
-"ts": 1796471111
-},
-{
-"line": "• [Después de la FPNUL... Raji define la posición del Líbano y Bélgica confirma su apoyo](<https://news.google.com/rss/articles/CBMi1ANBVV95cUxPYjBNN0J6cTlRUGJTQjY1LUlaRW1lSk9sd1F6ZlJXRTVYanRJd3ppWkhHRG9Sa0NmYjVuNkVpbTNrZk9ET2tuaGl3TlpZcW1YZHR2UlBNSjV1OVhMalhzQV8wdHkwa3ZTcXdSRFhidDlvRlM1cE5jTENYU0JWVl9HQjRJaWdjSTRmOW44Z1k3VVJ0MXFaam9Laks0ODNxN2pQa1gyWG9KUTRTbDVNZWMtUnlUd1hUTGZxNnM1TWIyX2k0RWRCMTFuZWlrb1FfdVJjUS1BYlliVm9nUzFjYVNaVC0tSDBNV1hjUGV3bkhBNkdCYVl1ZXBlYmpqU2tQNFlTYlJKR2RqNURBd1BLOVdkc1VjTFdlWEROazBVaGYxdzJVVG5GNnJuMTBFcWF3MmJ5WUJDYXV3Nmh1SFBWS0I0NkYyazlTWGtNUjJIYk11MDYxYzhkT0U2OFlxaFFhVlFsSEYzOVlaNUhlbDh4NjEyUnYzUlByclFUanp5VUpEYXVGSWhfY1h0R0pqekFBcWpWcFBOc0xBR2xaNTFuTksxcmw2LUgyYk05SnF5WXBjTDRmRzRwdGlZLXpzSzNUZ1NKZHJjZzZtV1I1TVAwT3dWbWZsU0Q?oc=5>)\n-# Lebanon Debate (vía Google News) · fiabilidad D",
-"ts": 1796471111
-},
-{
-"line": "• [Ministro de Asuntos Exteriores Youssef Raji: Durante mi reunión con mi homólogo belga, subrayé la necesidad de evitar cualquier vacío de seguridad en ](<https://news.google.com/rss/articles/CBMiqAhBVV95cUxPeTZqQ2R4YmFJYzF5T0tiNlBweEhhNWNxRW5vUWlkeVJ0blp4Q25VQ3RtRFFXWW9BN3dZWU1mdVhsQ0tiaFJBQ3dMa3JJZGRQU1h1bFVzdEFtV2wxOGZqemMzWDAtYkx1LWNiWEt1RDRFamQ5WlpFbkNkcnhfYUVPSmZWcnZPV3JidkZkSUFsYXNGRmV0MEZxMEZjb1d6X1ZtM3h6MHB1YWNJNkRsWkdqUnc2MTRUZWMxWUlhWm9uQUpvZlNGcG1McVVtWWFNWUVxc19jWFFUcTNzV1hfT2haUlY4TnJDcU9EamtlY25LRnRNODBRdEpkdEVpdVdGaUkyVkk2T0VaYlhWSXZBYTl3WmF2bGl5X3dPU0JLVS1rTm5nRzlSTFg1X3JmMFRKbXVBVm9VNGtHU2ZQcVNKVUFzMko3c3ZVWmdaUU9Ob08tLUlNUWlGeTZjMWRKN0lPSzFwbmxVWTd2LXpxbnhyR2pXTFQ5U3plNF8zSXJ5UDdZMDVNRGZWaE9NQmVabURBLWVudlo0MHc4NURyNFliV19qSS1xbzJzMjNXcWlIU184ZXdvaWlqRUFMcTQ5aWxDUnlhLUJpcjJLUmN3UHRsTGdEYm8wRVd0SVZpZ1dIaHdPY1pOMFNnVWhRd25ITmlzUkViZjZLVWtld2ZDWjNtV0VOWjdJTC1DS1BfOW1sdzd2bXVJUm94aERYTFVFWlZ4UWJpNDVTbUk1OHlIdHdJaWZmQXg0VC1rZDdFeERLR3I4VGpycmYyT3NYTjFtUVVwMS1qOW5WRTRIUGZlWFZSVzNaQzBBbkZPQUFWUVlOSUhyM3JjNEFUUHB1bzdBQnAzOGtzclJSX0dWU08yeEpoa0tTbE12eGppQ1B6U2M1bUJhVzlKWGw3R2QyeEpXV1pWX25laC0zVEh4bk14b3RDZnkwbjlId2Q4Ung1cFRWNndDd3hBVjdBSVJZT002cTlTdFpKR3ZMbV9mSkxTcHJ1NVBuZU9QRkQ0WTNzU1ByeHBJbTNRYV9zVWZHU0dLOUxON3MxajViWXhQWmZTbWl0ZXlyMWxoeXpORklyRVZHZkVwUHlDZFdzRU44UTNNTFJaN3E5YkM1QmlJOFdKUGN2U0xyNjhXcU1YWXJoZ09UM3BmQ09aM3VscERZczZpaXZwZmRYdVU1cV80dk4zRUJaSkNndGxGcjB4NnB6cGlkWkxmM3dvaTZtWkxTUWUxb2p4UkJGbFMtNGFMd0JCZVhmZmpwYzdQcm53TmJDT0JSSFRsVUVMOVBaOW5BTWxLaF92c1FpZG9Cc1ZpREtnNzgzS09PdlZreU9HeXJBNThNcTB4SFQzMHFBSUxMMU1qZXJHZnpjQi0wWUZZdS0zTkN4OGlKV0JRTERpMUlHZjJrTXpuY2kzcVgwOUNjLQ?oc=5>)\n-# https://www.akhbaralyawm.com/ (vía Google News) · fiabilidad B",
-"ts": 1796471111
-},
 {
 "line": "• [Francia y Estados Unidos tienen visiones contrapuestas para el Líbano post-FPNUL: lo que necesita saber](<https://news.google.com/rss/articles/CBMixgFBVV95cUxNRU5uVkdmYUdXdm5zZXZBWmtMek1QZl9VS1hueDk2SHE3Wnd0VjZ2TFI4Z2NDdXBmU2wtSl96MXU4eFgyQVplQm1kaVQzWnVjaWJtN19ZMGViS2VCVUh1RDh2NUt5NDNWd1Fqc3RrUldJTXNVa1owNHJsc1FCWEJ0RVV3NW9xbk5ZT2Qyd002c3VkeGFjQ0U0QTlPSXViT0VRU0czd1dQYkhhdGFyRDJtU1Z6czlRdlFuRG1ZcldxS2ZTSS14S2c?oc=5>)\n-# Al-Monitor (vía Google News) · fiabilidad ?",
 "ts": 1796471111
@@ -486,7 +378,7 @@
 "ts": 1796659441
 },
 {
-"line": "• [\"اليونيفيل\" ترحل وفرنسا تناور لإبقاء نفوذها في الجنوب](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE85aHN6UWprM1FhU1BsS1J0cWNVS2gwT29DU1Z5eDN2UFgzUEktZzJsNTRxVDlZTVFaeVYtYXRwUEVKTW1hSVBPcktBdw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"line": "• [La FPNUL se retira y Francia maniobra para mantener su influencia en el sur](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE85aHN6UWprM1FhU1BsS1J0cWNVS2gwT29DU1Z5eDN2UFgzUEktZzJsNTRxVDlZTVFaeVYtYXRwUEVKTW1hSVBPcktBdw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
 "ts": 1796659441
 },
 {
@@ -494,15 +386,15 @@
 "ts": 1796659441
 },
 {
-"line": "• [خسائر تقارب 80% في مرجعيون.. الحرب تدمر قطاع تربية النحل جنوبي لبنان | التلفزيون العربي](<https://news.google.com/rss/articles/CBMi9ANBVV95cUxNLXdvd1FCVHlsYVZObFNlSXJSZW9FZmI2MTVNNkVwYV9UZVdEVU9CUEx3aHNLTmFvcm56aElwMUdobXBqUmRjalZGcTBsT2hSSkdMZ2lWRk5yRVRhZ3VJdWFnVlZGMXNsX2FFbUJ2cERUSUJJLUxNd21PUDdQY2ZaSW5Ub0swb2Y2WVhsdktqT2FjRVNmdmk3bFVMZWtqc2VVWFJLcTJ5d2dMdC15Wlh1QXBvbzJUbUNkdjQ4TEE0ekxYYlgxNUtqcXZ2UGlKTWg4eU55X3dzS3V3a0tlMUNGWVQ0NmgwcTBIS0xOclpxMTk5cDFCcHN4ZVZ5cXRSN3EyR1BPWkVEWXFwZkhva2hRNl9LMF9kSlhmRmh3NDJWOElTRmtZWWhQRk54WlBPdWtMLWlUcjRJbzJ0VW4zOGNQbFRUV2NoOVN3VVZ4REx5aHpBb1BQMWQza1AtMkZpbFA3M3I4VGl4dGkyLXhxVlB2cVBOQkdUTTd0aWsza2xUOWRsUWRiNVVSenRCT0Jsc1FzUEhZY05iWDV2Vm90ZW53Q09UU042R0FCRURsenN3V0FmOEpJV24xUGNPZ2d6SGlPUTNjLTd4VFBQeHVWQU51a3NhVzk5bXFmNTczLW9lZ2VodXpONVVhUG42a0x5aDFtN3kzONIB-gNBVV95cUxNbk44TEVEbWVuUm9pV0h3MlNGcEVPVEFZLU43QmFzUG9UQkpvczhIZzdSaHBXV0w5TXNlNVdBelBvajlWUGhJNW5SVjNRUTh3Y0ZxZ2FoR3d6QVdYTHgzc0FiN0QyMkE2X2t4WEFKYlV3S1VqdzJfU0hRbHI4X3RYNEtSVGNqT0ZpMjNOeWNpUjdaZkRJMFh6RWJtQTJpYjJUSVpjTnA2T3hZSHJGLWZiMU5YTE1ZNkRrUXAzYWlHNnFfLXd4cHlJQ3V4WVNZZ3JZMkE0YTNENU50cDNEQlZUX3lEaW94bzhwcFVoOTY1VmFzcVJuOTJ4NGxOM0lPc2xhV1owU3dYWkEzbHRGYnNNZkVpZExfRWdRMFVzQldLZUpDUTUtS1dHaG5nZ0VCZXpVdlNqb2xKVkhPVndVNkJLUTZEUFZ1aTNkR09fdW9GLVpnXzRkeUJPTFU0TFpvVURzeU4yYkFKVkFweElHNl9oTm1iZHJjSG8xaGw5MDRMOFJmcExuWHRxdHNxM2VuZXVVUzhHcEVJVVNhOVc3Z0s1bnhNMDlBUi05c2pjcW9pWU1vcHhBUWw1a3lFeGlNTi1rekViMGIyeXJHTHFxMmttOVJYRWMyazRqNEx4YlJDci1RMHpiNUZSSXBLdVlQck9mcXozc1lORjBDdw?oc=5>)\n-# التلفزيون العربي (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
+"line": "• [Pérdidas de casi el 80 % en Marjayoun... La guerra está devastando el sector de la apicultura en el sur del Líbano | Al-Telefzioun Al-Arabi (Televisió](<https://news.google.com/rss/articles/CBMi9ANBVV95cUxNLXdvd1FCVHlsYVZObFNlSXJSZW9FZmI2MTVNNkVwYV9UZVdEVU9CUEx3aHNLTmFvcm56aElwMUdobXBqUmRjalZGcTBsT2hSSkdMZ2lWRk5yRVRhZ3VJdWFnVlZGMXNsX2FFbUJ2cERUSUJJLUxNd21PUDdQY2ZaSW5Ub0swb2Y2WVhsdktqT2FjRVNmdmk3bFVMZWtqc2VVWFJLcTJ5d2dMdC15Wlh1QXBvbzJUbUNkdjQ4TEE0ekxYYlgxNUtqcXZ2UGlKTWg4eU55X3dzS3V3a0tlMUNGWVQ0NmgwcTBIS0xOclpxMTk5cDFCcHN4ZVZ5cXRSN3EyR1BPWkVEWXFwZkhva2hRNl9LMF9kSlhmRmh3NDJWOElTRmtZWWhQRk54WlBPdWtMLWlUcjRJbzJ0VW4zOGNQbFRUV2NoOVN3VVZ4REx5aHpBb1BQMWQza1AtMkZpbFA3M3I4VGl4dGkyLXhxVlB2cVBOQkdUTTd0aWsza2xUOWRsUWRiNVVSenRCT0Jsc1FzUEhZY05iWDV2Vm90ZW53Q09UU042R0FCRURsenN3V0FmOEpJV24xUGNPZ2d6SGlPUTNjLTd4VFBQeHVWQU51a3NhVzk5bXFmNTczLW9lZ2VodXpONVVhUG42a0x5aDFtN3kzONIB-gNBVV95cUxNbk44TEVEbWVuUm9pV0h3MlNGcEVPVEFZLU43QmFzUG9UQkpvczhIZzdSaHBXV0w5TXNlNVdBelBvajlWUGhJNW5SVjNRUTh3Y0ZxZ2FoR3d6QVdYTHgzc0FiN0QyMkE2X2t4WEFKYlV3S1VqdzJfU0hRbHI4X3RYNEtSVGNqT0ZpMjNOeWNpUjdaZkRJMFh6RWJtQTJpYjJUSVpjTnA2T3hZSHJGLWZiMU5YTE1ZNkRrUXAzYWlHNnFfLXd4cHlJQ3V4WVNZZ3JZMkE0YTNENU50cDNEQlZUX3lEaW94bzhwcFVoOTY1VmFzcVJuOTJ4NGxOM0lPc2xhV1owU3dYWkEzbHRGYnNNZkVpZExfRWdRMFVzQldLZUpDUTUtS1dHaG5nZ0VCZXpVdlNqb2xKVkhPVndVNkJLUTZEUFZ1aTNkR09fdW9GLVpnXzRkeUJPTFU0TFpvVURzeU4yYkFKVkFweElHNl9oTm1iZHJjSG8xaGw5MDRMOFJmcExuWHRxdHNxM2VuZXVVUzhHcEVJVVNhOVc3Z0s1bnhNMDlBUi05c2pjcW9pWU1vcHhBUWw1a3lFeGlNTi1rekViMGIyeXJHTHFxMmttOVJYRWMyazRqNEx4YlJDci1RMHpiNUZSSXBLdVlQck9mcXozc1lORjBDdw?oc=5>)\n-# التلفزيون العربي (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
 "ts": 1796659441
 },
 {
-"line": "• [عدوان الاحتلال يدمر قطاع تربية النحل جنوبي لبنان وخسائر فادحة في مرجعيون](<https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1c2SlktSm9QbFNQN1ZhQTdiSDJESWR1SEFYZGp3RnFheHJMMnBBUG5XOHRvUXZ2SHRyTG5WbmhVS2p6T2ZGSkZreGtOeGFNUGxJTmxZeE5MWFZyWjJEc09NUWtxTVphVkh6N25zRTdBdlRtMUpHMlp1X2FZM3dLNUZBb2drMGRxWHV5b1I2dy01ZUt0STd3UThn?oc=5>)\n-# جريدة القدس (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
+"line": "• [La agresión de la ocupación está devastando el sector de la apicultura en el sur del Líbano, con pérdidas considerables en Marjayoun.](<https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1c2SlktSm9QbFNQN1ZhQTdiSDJESWR1SEFYZGp3RnFheHJMMnBBUG5XOHRvUXZ2SHRyTG5WbmhVS2p6T2ZGSkZreGtOeGFNUGxJTmxZeE5MWFZyWjJEc09NUWtxTVphVkh6N25zRTdBdlRtMUpHMlp1X2FZM3dLNUZBb2drMGRxWHV5b1I2dy01ZUt0STd3UThn?oc=5>)\n-# جريدة القدس (vía Google News) · fiabilidad ? · Marjayoun, 2,9 km al SO",
 "ts": 1796659441
 },
 {
-"line": "• [اليونيفيل تحذر من فراغ أمني بعد انسحابها من جنوب لبنان | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات](<https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwSmJJZE1UajJ5a1ZRUzRQTzBoT0MyaXdKOE12NzZYSkplTzZObFN0UVFqRENxTFp2R3Q5YmE0a2JqQXdjZjZkOXNn?oc=5>)\n-# شفقنا العربي (vía Google News) · fiabilidad ?",
+"line": "• [La FPNUL advierte de un vacío de seguridad tras su retirada del sur del Líbano | Shafaqna Arabic | Agencia Internacional Chiita de Noticias y Análisis](<https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwSmJJZE1UajJ5a1ZRUzRQTzBoT0MyaXdKOE12NzZYSkplTzZObFN0UVFqRENxTFp2R3Q5YmE0a2JqQXdjZjZkOXNn?oc=5>)\n-# شفقنا العربي (vía Google News) · fiabilidad ?",
 "ts": 1796659441
 },
 {
@@ -510,12 +402,28 @@
 "ts": 1796659441
 },
 {
-"line": "• [اليونيفيل تحذر.. الجنوب اللبناني أمام اختبار الفراغ الأمني](<https://news.google.com/rss/articles/CBMi6ANBVV95cUxPUWNFQ0tSUHpRYUhyeG91RVQ1NTlYMF9EZ3JKdU50UndGQ3J5dllWX1J2OTNDNUNsSzhDa2hXbkNUOFd2UVNCZkFVRXJPUnhhdGpBZWJLdm0xc0ZUaWZvSGlLN2RIdTBhUkZiaWpkZkJwdlh5M2V3U3NJSnZMREg3c1Rmc0I0TXJkVlRjSXVtZGM4ZXBHYXhPdmUyc0drYnN5QlZZMGdDZkl0SEQyeDdYYkc2TFhPSHdsSkhFOUZWNkcyQ09CNGdXdWJxZUlSNjhUNWh5N2xtTVJsdmt4QkJGTEVJSl9GQkxRYXFyR05pVU9fcXJneXZMcW8zTGd5N1hhMEJCUWI5bzZNeFdfYmdQSWdma1RCLUdzZFhValFqNVlWb3N4REVwYjdKZkJvMDQ5N0x1SG5FT1JoMFAxd3NlR0NNRXpmMGVwMmdYVnRiR2dzdEwyOFl2Nkc0amc0Z3FtWGNiQnRmb1NMWVFoUGhvSG53VlpFRTV6M29EVm45Z1NtTnFWWTg3S283N2V4clQxWkxIbGVRNEtUb0J2X0J3UnBCd0s0bGUwZlNiZjNkUU5Yc1pKVTg2Q0kxOHVNejFtNENTdjFRemFwdS1zTVBqeUpNUEpRNEF1VTVTbUp3dExmLXpBUmphcdIB7gNBVV95cUxQd2l3bndHLTZIbzhnbk5LcjB5MzJ3eW1iZGRlNmk2YWVjS19fcFNVQlJmWmpJR1RMNkJnMUlNLWJ3SkZ0cDktdkJxWmgwVW4wcWtaM0EwR294SUFOeE5kU0lZODRNRnVaUmlTLUFudXp6M0lRR185a3AtYmhsdTI5Y0JEWmthU3pqX2JDZUgyb3VndHgzbGJURWFJclUxa3luRmwtYkFQc2w1T0o4UTl6MXIzOVFpVFFha3lXTDF2YnAyNlZyRmFpMFpPdUUtTkp1MTFOeGYzS2w1dVVCMWhKUlNXV1QxUlp6UE1FZzR5aWRXaHdaOUxHOTZQb1RtX2prVF9KbjhJV3Zxb09lVk9XMzJjMlZJUV9BN3BkTmFodENWNUtwRFFxYndsb3ZSR0EtTkFDN2pfbm0zRzZrUkVDTmdTT0dQV21qeWV3bDI1OTF5MlFncG5NOVpBa1lwSE1UUHZiVndaVXpDV2RFSkFzX0l5b04wX3hIUUNpR0lfMG5QT0pVeFBYd1ZQbkNyazhpUFVuVmNxREpOTlNCV25Ub0pzT014ekphMkVYNDBYY1lLOUE2RE1WQXhMbjN3cmVqR1ZkdHA2Y3NSV2k4VDdTaEZuSEtyOHB4eXE5UDF3UVF6eGtzcWlJMV9KbjNCQQ?oc=5>)\n-# سكاي نيوز عربية (vía Google News) · fiabilidad ?",
+"line": "• [La FPNUL advierte: El sur del Líbano se enfrenta a la prueba del vacío de seguridad](<https://news.google.com/rss/articles/CBMi6ANBVV95cUxPUWNFQ0tSUHpRYUhyeG91RVQ1NTlYMF9EZ3JKdU50UndGQ3J5dllWX1J2OTNDNUNsSzhDa2hXbkNUOFd2UVNCZkFVRXJPUnhhdGpBZWJLdm0xc0ZUaWZvSGlLN2RIdTBhUkZiaWpkZkJwdlh5M2V3U3NJSnZMREg3c1Rmc0I0TXJkVlRjSXVtZGM4ZXBHYXhPdmUyc0drYnN5QlZZMGdDZkl0SEQyeDdYYkc2TFhPSHdsSkhFOUZWNkcyQ09CNGdXdWJxZUlSNjhUNWh5N2xtTVJsdmt4QkJGTEVJSl9GQkxRYXFyR05pVU9fcXJneXZMcW8zTGd5N1hhMEJCUWI5bzZNeFdfYmdQSWdma1RCLUdzZFhValFqNVlWb3N4REVwYjdKZkJvMDQ5N0x1SG5FT1JoMFAxd3NlR0NNRXpmMGVwMmdYVnRiR2dzdEwyOFl2Nkc0amc0Z3FtWGNiQnRmb1NMWVFoUGhvSG53VlpFRTV6M29EVm45Z1NtTnFWWTg3S283N2V4clQxWkxIbGVRNEtUb0J2X0J3UnBCd0s0bGUwZlNiZjNkUU5Yc1pKVTg2Q0kxOHVNejFtNENTdjFRemFwdS1zTVBqeUpNUEpRNEF1VTVTbUp3dExmLXpBUmphcdIB7gNBVV95cUxQd2l3bndHLTZIbzhnbk5LcjB5MzJ3eW1iZGRlNmk2YWVjS19fcFNVQlJmWmpJR1RMNkJnMUlNLWJ3SkZ0cDktdkJxWmgwVW4wcWtaM0EwR294SUFOeE5kU0lZODRNRnVaUmlTLUFudXp6M0lRR185a3AtYmhsdTI5Y0JEWmthU3pqX2JDZUgyb3VndHgzbGJURWFJclUxa3luRmwtYkFQc2w1T0o4UTl6MXIzOVFpVFFha3lXTDF2YnAyNlZyRmFpMFpPdUUtTkp1MTFOeGYzS2w1dVVCMWhKUlNXV1QxUlp6UE1FZzR5aWRXaHdaOUxHOTZQb1RtX2prVF9KbjhJV3Zxb09lVk9XMzJjMlZJUV9BN3BkTmFodENWNUtwRFFxYndsb3ZSR0EtTkFDN2pfbm0zRzZrUkVDTmdTT0dQV21qeWV3bDI1OTF5MlFncG5NOVpBa1lwSE1UUHZiVndaVXpDV2RFSkFzX0l5b04wX3hIUUNpR0lfMG5QT0pVeFBYd1ZQbkNyazhpUFVuVmNxREpOTlNCV25Ub0pzT014ekphMkVYNDBYY1lLOUE2RE1WQXhMbjN3cmVqR1ZkdHA2Y3NSV2k4VDdTaEZuSEtyOHB4eXE5UDF3UVF6eGtzcWlJMV9KbjNCQQ?oc=5>)\n-# سكاي نيوز عربية (vía Google News) · fiabilidad ?",
 "ts": 1796659441
 },
 {
-"line": "• [آلاف الخروقات في لبنان… واليونيفيل توثّق التصعيد بالأرقام](<https://t.me/lebanondebate/305704>)\n-# Lebanon Debate (Telegram) · fiabilidad C",
+"line": "• [Miles de violaciones en el Líbano... y la FPNUL documenta la escalada con cifras](<https://t.me/lebanondebate/305704>)\n-# Lebanon Debate (Telegram) · fiabilidad C",
 "ts": 1796659441
+},
+{
+"line": "• [Especial desde Washington: Después de la FPNUL, ¿cómo está redefiniendo Estados Unidos las reglas del juego en el Líbano? Saïd El-Bustani](<https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGeHNXWkxMTm5VMWdPcmtUc0hoWjhZSHB0ZjBGNl9fdEZNSmctbXlJM0JPazFOQW9ja3NzU0hUcHZMdlQtT2hDVlBhVUVaaVNUZ3YtOEo4TVhSdWNDRUs0?oc=5>)\n-# Alkalima Online (vía Google News) · fiabilidad ?",
+"ts": 1796705836
+},
+{
+"line": "• [¿Dónde reside el poder de Hezbolá?](<https://www.annahar.com/articles/annahar-writers/373046/أين-تكمن-قوة-حزب-الله>)\n-# An-Nahar · fiabilidad B · Arnoun, 9,7 km al SO",
+"ts": 1796705836
+},
+{
+"line": "• [Una nueva resolución de la ONU «posterior a la FPNUL» y el proyecto de resolución francés cambian las reglas del juego](<https://news.google.com/rss/articles/CBMiuARBVV95cUxNcThnNzh0R0JUMnowcUlGNnQyUFNzRnVnUWRKeXZxNnE1RmxjR2JqTjB4Rk53Ty1EM1FEaDhTd0h1M2ZnX1liaVZDOWhrbWpacXRxUmlRNDB2aG5tbThEamFXanh4VWd0XzVGY1BJNWw2eFRweVUzUklCeDh5ZUczSVQ0eWV2LUR1WFRCRG0zTFZEci1kdHBvdGdoTEJDZHZuTXh3VnVVRFpvVDU1WHhsRkMtUklnWnNuUDBCLWRVUEVBSHFKX185Sl9IVERaR0pzQVBUVDlCLW1lbXQ3UWpkdWx5MzdaYTVPY0xoeFBtMjZULXU4UUh6N1U1MnpVV3Z3NVl5VzNlMFI0OExHeFBxMnI4ZzNSeXYtdDhCWUVhVy1RT2NTVTBkSjR0dDg1cHpfeEZTejhOQzI3Vlc5MUdFaWZEYmQ3S0R3bFVLdHlfNGhjZklfMTFCUFRpN2I3Z1JnQ1BSVV9vRDU3ZjdsbHZDMUxDdWxhZnJTblZ4Z3Fud08zNF9sZ1U0cGw3UHNXOENzRkozWklmUGdZYzNrVE9ZOFQtUUk5bFBTYUdGRWhXOWNNZU1ENmNnakFNa0FVSnlKN2tRanNkTkJmMUhTcVFQWWJhejJaMmxCdFc4dHlPY3RiemgxRDZaXzVzSHhXcXBmUEtSV0NYVTlTWGJwUjVHVUdDVXVveEFsS3pvSGh2Y0JqSkVFSnFtUXRwTHJ0aTI3WnVlTzlYVFRlT1A2SXBjM2JLU09CS29N?oc=5>)\n-# Lebanon 24 (vía Google News) · fiabilidad ?",
+"ts": 1796705836
+},
+{
+"line": "• [¿Una prórroga técnica de la FPNUL allana el camino para el Capítulo VII?](<https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2QlQ2X1RERkhycjMtOEI4WXFZVEYzX1ViRWRrbGNHODhHYnVZWlAxWkh6VzJKSmZKTGlyNUlvMV9ERkFhcFFiVE1uZw?oc=5>)\n-# MTV Lebanon (vía Google News) · fiabilidad B",
+"ts": 1796705836
 }
 ],
 "seen": {
@@ -566,6 +474,7 @@
 "2c5e1fc71a1d3bd2": 1796420231,
 "2c822f16b904b756": 1796177682,
 "2cdc1cc4d22fa65a": 1796105429,
+"2de99c34187f6a05": 1796705836,
 "2e63a68ab4dd2a54": 1796659441,
 "2ea7bb675d266dba": 1796439811,
 "2f0ce476a73649b6": 1796578149,
@@ -589,7 +498,9 @@
 "43a7c1281fd59d2e": 1796420231,
 "449b79fe3dbc9021": 1796659441,
 "45bdfaeb12fb7d0a": 1796177682,
+"470139e7a59abe8c": 1796705836,
 "47ced07f89a44f83": 1796578149,
+"47f64481a95b5803": 1796705836,
 "486b793277a408be": 1796420231,
 "48c3145ad9e88129": 1796258043,
 "494b6952c3a9f059": 1796105429,
@@ -610,6 +521,8 @@
 "54ce72a3c7dd1c29": 1796471111,
 "557700fabf78358f": 1796258043,
 "569a01d9411fc639": 1796105429,
+"5844310cd4efe5c6": 1796705836,
+"5a64e2154b21ebc6": 1796705836,
 "5a9eca5536cb82a9": 1796617893,
 "5aa7946389f69fca": 1796347524,
 "5ce4b4afd817b064": 1796177682,
@@ -627,6 +540,7 @@
 "65f12104723e6291": 1796258043,
 "666d8eec07199b8a": 1796599988,
 "67e2987c415df415": 1796258043,
+"681ce6bd288181e6": 1796705836,
 "68ea56f1e54c1604": 1796471111,
 "697a0e888cd27f79": 1796258043,
 "69d7b3f2f5043f2a": 1796471111,
@@ -768,12 +682,14 @@
 "d1158641cc525d14": 1796471111,
 "d1535bf91e3a0d38": 1796519371,
 "d196eaeab4f187bd": 1796471111,
+"d1b9d3a090bffa91": 1796705836,
 "d2d267185b28a150": 1796499121,
 "d345adbc48e8f30c": 1796105429,
 "d345f996d107c58e": 1796391307,
 "d3a348f13296f93d": 1796471111,
 "d4ad840f024d68ae": 1796391307,
 "d7072e1d5b51b534": 1796471111,
+"d707d49c3b8c86fd": 1796705836,
 "d7c22f234a86a051": 1796519371,
 "d836fd7d5735c883": 1796105429,
 "d8727b1424aca3b2": 1796177682,
@@ -786,6 +702,7 @@
 "e1baf9ca5214f85a": 1796391307,
 "e252d011859dde91": 1796105429,
 "e33364bd57abe495": 1796471111,
+"e4ee29756d684317": 1796705836,
 "e7bea1b822db0099": 1796105429,
 "e885f21a2810503a": 1796471111,
 "e918b37c0e2e5fe5": 1796546933,
@@ -796,6 +713,7 @@
 "edf55915f6804f81": 1796499121,
 "ee5849ea203c8606": 1796258043,
 "f01ca8cd46404564": 1796599988,
+"f047fac3a0b34c2d": 1796705836,
 "f0bcd4a90dd46289": 1796659441,
 "f0d6683230543632": 1796546933,
 "f247760034b0c6cc": 1796599988,
@@ -807,6 +725,7 @@
 "f77b06f32f4acc2b": 1796471111,
 "f85e4bda4861864b": 1796105429,
 "f91880efdbe82163": 1796391307,
+"fb9206cb750f884e": 1796705836,
 "fbb01b775beb0073": 1796578149,
 "fc247325d7a63105": 1796391307,
 "fe6942f9b5e5c69b": 1796519371,
