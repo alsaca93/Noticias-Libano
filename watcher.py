@@ -556,17 +556,27 @@ def discord(payload, url, message_id=None):
 
 
 def build_digest(pending):
-    lines = []
+    """Resumen silencioso. Discord admite 6.000 caracteres por mensaje repartidos en
+    varios bloques de hasta 4.096; los enlaces de Google News ocupan unos 400."""
+    blocks, cur, total = [], [], 0
     for p in pending:
-        if sum(len(x) + 1 for x in lines) + len(p["line"]) > 3900:
+        line = p["line"]
+        if total + len(line) + 1 > 5700:
             break
-        lines.append(p["line"])
+        if sum(len(x) + 1 for x in cur) + len(line) > 3900:
+            blocks.append(cur)
+            cur = []
+        cur.append(line)
+        total += len(line) + 1
+    if cur:
+        blocks.append(cur)
+    n = sum(len(b) for b in blocks)
     return {
-        "content": f"🏛️ **Política, comunicados y otras noticias** · {len(lines)} sin suceso sobre el terreno",
-        "embeds": [{"description": "\n".join(lines), "color": 0x607D8B}],
+        "content": f"🏛️ **Política, comunicados y otras noticias** · {n} sin suceso sobre el terreno",
+        "embeds": [{"description": "\n".join(b), "color": 0x607D8B} for b in blocks[:10]],
         "flags": 4096,  # mensaje silencioso: no hace sonar el móvil
         "allowed_mentions": {"parse": []},
-    }, len(lines)
+    }, n
 
 
 # --- Principal ----------------------------------------------------------------
@@ -684,7 +694,7 @@ def main():
             break
         del pending[:n]
         digest += 1
-        due = len(pending) >= DIGEST_MIN_ITEMS and digest < 3
+        due = bool(pending) and digest < 12  # vaciar la cola: no dejar noticias atrasadas
 
     print(f"Sucesos nuevos: {posted} · avisos ampliados con otra fuente: {edited} · "
           f"resúmenes: {digest} · política repetida descartada: {dups} · en espera: {len(pending)}")
