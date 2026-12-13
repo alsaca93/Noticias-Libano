@@ -1,46 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "La FPNUL está haciendo las maletas, pero los problemas que la llevaron al sur del Líbano aún no se han resuelto",
-"ts": 1797045976
-},
-{
-"title": "Siniora: las armas de Hezbolá ya no funcionan y pedimos que se extienda la misión de la FPNUL",
-"ts": 1797045976
-},
-{
-"title": "Apoyo médico: una conexión de larga data entre las fuerzas de paz de la FPNUL y las comunidades del sur del Líbano",
-"ts": 1797045976
-},
-{
-"title": "Francia vuelve a la vanguardia libanesa... y el futuro de la FPNUL está en discusión",
-"ts": 1797045976
-},
-{
-"title": "Nueva información: El Consejo de Seguridad acordó mantener el trabajo de ingeniería y remoción de minas entre las misiones de la FPNUL",
-"ts": 1797045976
-},
-{
-"title": "\"Paz sin guardias\"... El Líbano se enfrenta a los escenarios tras el fin del mandato de la FPNUL",
-"ts": 1797045976
-},
-{
-"title": "Información para LBCI: Francia distribuyó recientemente a los miembros del Consejo de Seguridad una versión revisada del proyecto de resolución del Consejo de Seguridad sobre la fase posterior a la FPNUL.",
-"ts": 1797045976
-},
-{
-"title": "Francia hace circular un proyecto de resolución revisado de la ONU sobre la fase posterior a la FINUL, dicen fuentes de la LBCI",
-"ts": 1797045976
-},
-{
-"title": "“El Sur sin paraguas internacional”... El Líbano enfrenta escenarios post-FPNUL",
-"ts": 1797045976
-},
-{
-"title": "Washington se prepara para lanzar la “Iniciativa de Soberanía del Líbano”",
-"ts": 1797045976
-},
-{
 "title": "Dans le sud du Liban avec des casques bleus français, au cœur de la « ligne jaune » israélienne",
 "ts": 1797100978
 },
@@ -83,6 +43,22 @@
 {
 "title": "معلومات الجديد: الإدارة الأميركية تولي اهتماماً بأوضاع القرى الحدودية وسكانها في مرحلة ما بعد انتهاء مهمة اليونيفيل",
 "ts": 1797100978
+},
+{
+"title": "El nuevo Marjayoun brilla con luces navideñas https://t.co/DYOk8jBzJ3",
+"ts": 1797147898
+},
+{
+"title": "Inauguración del pueblo navideño en el bulevar de la nueva ciudad de Marjayoun",
+"ts": 1797147898
+},
+{
+"title": "Taoiseach culpa a Estados Unidos e Israel por el fin de la misión de paz de Unifil",
+"ts": 1797147898
+},
+{
+"title": "Una fuente ministerial a Asharq Al-Awsat: La iniciativa “Soberanía del Líbano” garantizará un acuerdo sobre la fuerza internacional, bajo la cobertura de las Naciones Unidas, que sustituirá a las fuerzas internacionales de emergencia FPNUL una vez que finalicen sus misiones en el sur a finales de este año, teniendo en cuenta que su retirada se produce de forma gradual para evitar un vacío que le impida completar la misión.",
+"ts": 1797147898
 }
 ],
 "diag": {
@@ -93,63 +69,10 @@
 "toi"
 ],
 "traductores": [
-"ninguno"
+"google"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1797015718,
-"msg_id": "1581150245377810525",
-"places": [
-"Kfar Tebnit"
-],
-"sig": "Kfar Tebnit|aereo",
-"sources": [
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203243",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 Incursión en Kafr Tibnit",
-"ts": 1797015718
-},
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203247",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 Redada en las proximidades de Kafr Tibnit",
-"ts": 1797016291
-},
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/102740",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: El enemigo llevó a cabo una incursión en dos tandas en la ciudad de Kafr Tibnit y siguió con una incursión en la ciudad de Baraashit en el distrito de Bint Jbeil.",
-"ts": 1797022405
-},
-{
-"level": "B",
-"link": "https://t.me/LBCI_NEWS/328193",
-"name": "LBCI (Telegram)",
-"origin": "TV libanesa",
-"title": "Agencia Nacional de Noticias: una incursión en dos tandas en Kafr Tibnit, una incursión en Baraashit, bombardeos de artillería en las afueras de Baraashit y Hadada, y una redada con ametralladoras en Bayyada.",
-"ts": 1797022715
-},
-{
-"level": "B",
-"link": "https://t.me/NNA_Leb/225014",
-"name": "NNA (Telegram, canal no verificado)",
-"origin": "Agencia estatal libanesa",
-"title": "Una incursión enemiga en dos tandas en Kafr Tibnit, una incursión en Baraashit, bombardeos de artillería en las afueras de Baraashit y Hadada y una redada con ametralladoras en Bayyada https://t.co/vfbyQOrYBg",
-"ts": 1797022945
-}
-],
-"type": "aereo",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1797030000,
@@ -184,7 +107,7 @@
 "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPQWtYMW9EQ0I0enZzUjE2QTdRdndKa1RkalNtNmRONVlEb2JFbXFQT1JsYjZZRk96bDBRV1gtLUtfSi15WS05Zl9MZkR6T1loeWoyRHZjZDhLVzNGRXdJaVdsb3ZoTFBIUU14c3J0QWV4dkhfSGp0RldUQjl3UExYSXFwWjU0c2swVDIyVDlXelNCaGp1bERjSTAxZVNaWXdOV2kwWlA3Zm1KaVBIbngyeUdNdURRWmZGcTVURjdqWHdBM2JBeVZtN3VqdlRZY21tb3BwRmlCVVFXeExGUGdfYmlUUDctQkJDQTJmQy1ueVREOExGVWVtSUEtRlFMaFlLMFRwOG50SkVRWVhHR0M4MFNxN2xucGdmSkdrbF9kY2N2TTk5VF9zOC1Cc2UxeGlyNmtrcVVXV3ktQ1RLVExuLUZBZXRyZ1o4NTZTbUJDTXpVa2VhbzcwQkxNQ3VNdnJQUENpM00yZFc3UFpfYmtxTVFGVWZwRjRBTjQ4bkJ2Rk5WUjdEWXhwUDVfM0VnQmUwUGZnUW45RTFEcmpSaXZlR1A0My0yYm90blVLNVNFNnZxRHlqQVl6U0N5MFpQa19uUWxZUkc5b1lSVmY0WGRCcUY4UlBGcUo2ekRpM01qb0d5NG5iUDJnWHA1UnVqQWdwdkxFdWxrdmZKR1BtVS1qTDZCaGFxY2d0ci1PeEZNRnlsTlVtMmF4LUhzSUd3LTBGbmpzcThJR3BJbmx5bzlzcjRjd2ZfVnNMRVRFM2trY3llc3luZlUxd1l4Wjh1dw?oc=5",
 "name": "LBCI Lebanon (vía Google News)",
 "origin": "Medio libanés o árabe",
-"title": "الوكالة الوطنية للإعلام: عملية نسف كبيرة بين الخيام وخراج جديدة مرجعيون",
+"title": "Agencia Nacional de Noticias: Gran operación de bombardeo entre Khiam y las afueras de Jdeidet Marjayoun",
 "ts": 1797059586
 },
 {
@@ -192,7 +115,7 @@
 "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQeHFITTBOdUxJaHFsZGx3N1lMV3RnSnRKZVdsQXZOc1U5c3FubXAwbWVlb3FlZ1gtWnJYMEc1RmU1WV9wNGNMbzdwRjdpZkJEenY3NHBQNTVoTkNsWThyRXUydFRoT1ZjendtOV9nTUdrQ1JaXzhOWE9pdHE1YU9yUmI2NExDSlNhQWx0QzgyRlpYNDk3MmU1NzRFN3dtV0NtYnVqT3FkZ19ic2lyNGMwNTRVNHByVlc3SF9ucUJxdDVBT2VGbG53T1Q4RnZqcEQ3c0JxUkF5MWY5Z2VKODhLNW11ZjZZekw5NGxNVVMzTm9QcnVWbGIzWXE4M21xZHdQaHZIUUZfYlJ3dUR3NDdBUE9YSHJ2M3h1SEpROWFPX3ZZMVk3c0FqNXd0eUpLb0FjbkVWSHZBZmpKclRMUGJCV3Rmd3JiV1k2U1RtekVtWFZ6SFdCRjJHYXVuYTRrZ0RIOXBVV0JsSjF1bmg1bU1JR2lYX19ZNWo1cENuQXp6djNUZTNzOGdENm5WZllscFo0VnBEU3dFQV9hRGtUUGlVZ0xhX0lBZE5FZzd4ZExXcGhiUldLajl6S1pVQ2M0S2haeWIxZG1EWHlzMmw4VjRZUHpmM2t5V0pyNmtWT3Q4a0VxNGtIQzFmQ0swOTI1d9IB6ANBVV95cUxPWFdwWVFFbjZLZl9OYTdLdXVfZ3d4cjRDbzZ5VXU5eXc0dlBIaW1tWG82QkFWLXZtQ2tndktlQjhGWlJDNTJBYmZfSl8tWi1VTE03R19QemM1Wk44ckU3WE1YcWQ1OHlsbkZraDJ0MjB1Ym1GMXo5alNadDJLc0l0VHVhZExyRVhhMUc3QTRJWk1MR1ZoOG9vaTZrNV9FNzNZM0xFNlRBMVprbmFHSGxsOHdsVVhFX0prOWhjYXFmVWtyM2wtX2RiU2JrcmRBdjJoRlNnTmpySXhseW5GZElmU0I2djZpZDBoRGVYa0l5UGRvNlFla3FnbmpoMVRPajVwLXZodWlrWV8yMVZzRGk2SnFLdGdtenhVaG01S21vQzBzTHg3R2NOWXJON0hxWGtXUWQtMUlHY0V0ZHEwbmxCdlRFZTM5Y1RtSlJGU2NHQ2tQbjk2SU5DT0RVdzhfTDlEeUFKYWUzWGQ4Sm80a2N4VXdJM3JCTThGTFVuR3ljREE0YjJKa0tjWFdxWG5NVTRqVFNuVE5va0p5TXZmWGpkU3M1UWNPVC1heE84aGp6amdsUUFMR2ZIZHNHSW5meEp2aERrNG1BQXpsUDRYVDEySFduU3dMdkpycDNTdDFGX2Z6YmRtRnMtNg?oc=5",
 "name": "اليوم السابع (vía Google News)",
 "origin": "Vía Google News",
-"title": "قوات الاحتلال تنفذ عملية نسف ضخمة بين «الخيام» و«مرجعيون»",
+"title": "Las fuerzas de ocupación llevan a cabo una operación de bombardeo masivo entre “Khiyam” y “Marjayoun”",
 "ts": 1797060720
 },
 {
@@ -200,7 +123,7 @@
 "link": "https://news.google.com/rss/articles/CBMilwhBVV95cUxOMEREbFBJdGZXTEFXSm1hUmdkRkIzeHFCbDVkaWpRWXpUV0k0azBGVmVldmxwT0xBelE5NnJXNVFEcVdnNmdoaWFaX2R6S21rMnRDTnl5djZTODRlTEJlSGEwcDBXU1JFcS1hQl9uZkF2aFZfQUhoaTdHRVRsdVFLTGNmNGdiRWhRWTJVN0puLW5YWUJJNHBVS3BWbTVTZVlKUWVpZkR1LWJYX1lFU3pGNzFoaDlCWmhGa2RRWFI5eS11QkJ0S2s2Z09GM2ZkRGk3TmtNdW9uNDdWSXdxNXdHbUlGV0hxSDZwekZTbXRhZHdvcWtZN1FkQjdqREllSHBZNlp1X2hTcjRKQlFsNkM1RmVxV2c1cFM1Ym1WeGFWUzVJZzEtbnV5Q2R4TXB2ZlpPN2VoQjFGQ1pQeWhkbDVtS01SYWJ3MjFMQkNtWXp4VkJ6R1FrQm8yeWgycm1oTlZVemlWWjZ4N3RKX3doYzN0QlUxMFhaVWtMRjU5bXpIbUI3Q1hfMTQ4OHFhWF9KQi1ScmZoMWc1ZWFZblJpVjhJTk9MTE1iQmd6T0RJbExHa0V1bUNzOWNyQlZWZnpKRFR1NTYyNFhaN25HZFpfclZPY3pMc3ZHbDBEUDFJZGhiYzVxSnRrYnlZdU5uTU16MXItNVFieFBOYWlXa1FZMmtDbG94TS0tVFNFdDhSa1Y1MDR6a0VRSEJpNmRySUx4Ui04SXBTNGVFNFBUYVdMLUZlX0FqOHV1TlFzUDAzUDhrMTQ0cl82VjBoRS1TVlVSU1BzSmEtQVdOWDE0T2h0RU5IMEpuYzUtOGtWdFVBMDRGZmE1MlNjVVlsQ0RsaG1XcXp0elAwNUdJOTJLNzN5Wmo5MFk0XzZFbkFUT3VlUXdmT05nOEtwakZpT05mLXFFQW85Yl8xNXlvWGttbUJZdmdjM2RjbjVyeGFsMmpsd0FaMDZMLU5rWnlHZzBOMmF0c2xSNzBmemxDSndYNTd2NXJrNXhxV29HYzItY2xDN0ZGcDR2cXFVOHU5SXBjbkFyaG0xcUdiRVYwN1pyZ1plT2lYS3VkaWZyM1JXMGZFaFBDdXFLTmNwaTFRYnN3U1hPYmVzdGRXcWdnUlFkYWNtU0hBR1hCenJ5VC1tRWxTWU1zODVkTDFBcDB4MlNHdUlOSzlqUmhMaUhKSlUxOV9oQkpZTDhmd08wZV8tZXhKa0tvRTJLdE1OelpSMDB4bUtCZmRPRm1MYUtNNmtHanVRWjE0Y0RQbUN2NktBM3lEaG9MMzlELU5yRDFRTllJa09YQmxBM3JrVUhTZDBUMjRfcndKLXJNMUFWcFBWRm1GZlFtejRQaGZhUGlYTm84djg4M0tEeFpTY1d5aEczbWRJcnhEVGFfdWFJNjQ?oc=5",
 "name": "https://www.akhbaralyawm.com/ (vía Google News)",
 "origin": "Medio libanés o árabe",
-"title": "عملية نسف إسرائيلية كبيرة في محيط بركة الحمام بين الخيام وخراج بلدة جديدة مرجعيون عقب عملية تمشيط واسعة بالأسلحة الرشاشة الثقيلة والمتوسطة",
+"title": "Importante operación de bombardeo israelí en las proximidades de Birkat al-Hamam, entre las tiendas de campaña y las afueras de la ciudad de Jdeidet Marjayoun, tras una extensa operación de barrido con ametralladoras pesadas y medianas.",
 "ts": 1797080747
 },
 {
@@ -208,8 +131,16 @@
 "link": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxOREU0bzNLWl9tQlJTdGJFR21tU2x2M1MySWs0dHNEMlZyemNBNVFRdFFvVVJabXF2clAzMTR5ZG1RYTBXeWxqUUhVV0o1eXM5eU9CYnZuQkFOVGxzaEdTTDFOWmJYNC1RYlNjM2hvM3lpY1RoeXJyY2xwQVI2ZTd6cE5xbWtFU01QWHVCOXRvSDFVS1p2Ti1SZTF3SFc4Sl9EZm9PNUUtR3hZdzVncVlYcVhtQ0dlSzZaSkFhTWU5N3VyY3gxYUwxWHN5Y2FZaHlTRjFTRi10T3BrVmtxYnhQLUpJdDI1VUFEN0NlNXhBc2k4bWU2LWN1WURvRC14MHlFX2N3MTdmQTNPbGxkVTdHZ3daWU5DV1lKWmJIel9GVEZ5SGtKZnVjWElZbGNLU1JMTVY1OWdtSjBrdWUxZVhtTFlrNXNGVEJsdGh1LVdRTmhjLWlzcFRFNjZHY2xaQTRDV3A4V3ZCTkl0SUFOU0drUThIT1ZRelotaWI4Z0E4bE1CZWZOM1NNVUtrR1FpZjFvNnFRMUp5RTlIc3NITlliS1hIMkQxODdQRjRtNUFUSjIyX21zVTBFM2FET0JZclkzRHNjR0RkcW9GVkJrU2ZHWkNfYU1sYWVXcER2X2hib01jV2daQjJJMmRqRkUybE1Td2lySXlNaWYwRDlGN1JqRmlIYkl0eGh6UndmX1dTVlJGRUpfRUlsR0pQMnJ5YTJ2QzhGcDdGZXFuV2lFUGM3RUJPeW9kSVhrbEFsWVFYTmFlcGt0YnNXdGFNem1TMlBuS2EwRXRyRnR6b1MxSHFJMTRUclVGZTM3dkJMMldYQWFCenlacWdrZjhIUDRYaVNsS0l1VDAwc1V0amM5dzZVeUgzRmFYT0xlTE5RQTYxVEtHcWVkZ0VSWWFvMUVad1FxU2lVRFFYa3NfNjRTdmRnQk9aUW1kNVpTc3hvRHlncWppZGEweWV2T0p4UWRDb2_SAeQFQVVfeXFMTmtETEJRRTl1eGFMdzNuZFgtRm5vZWg3QlFVd05sX1BLN0VzUW5UeHVPWUxkbHN1SEZQQ0ZBY3AxSnFFeWE5RGlSU1U2WlNzdmZzdHl2dDJYVV9pbDNKdWlhVWNud3gzVW83cndlSHJPMGwtOHlLTUFFc1FUREJxMy1Ha2ZxZ2RnMXNON2U2ODc0QTRQVktETUtSbFJXNVplek5zQWVPUEczaFVmeXk3LW53a0JtOUdjbjBlZzZEc25Kdm1lS0NPcy1WRjRneXVHTHhpSmdCdXNzV3Y4R2h5dk5zR0F4ZjFNOW5XZVQ1VmQ0eTIzX19NcXhoRm1GM204WklRdDVzR2tGNHJVZHpTYmVTWHN6Ri1OYUttWC1ncFliV2hLblUtd1dETjBfWkRQbDh6Y3ItUzBDMS1ZUDhaQlBhdFRaeU5NVVJXS2NDeWk3OVNGNjd0RFMtYVk5YkdJcG1WZklvSG40X19xYWd3Y29rRzMyajNtOXdlZkhBUUNCRjJpRktReUZhdXZGcEtNQVA1SjdfWjZfTENaYkdJYkx6b2lXX29SeEtRZWFWMk1IeUdvMFZ2OWpGM21KV2hQZDNMSVl0R2xoclJkdEs5RG1kWUJpNGxyQU1aUGNCc2VUUVZqdkZxOUp1aEk0STdFRTUzbHlRVDdoQVRjZ0ZqSi1iakhuVGNwUmhpYzFDaW1lSkMxMzkzVkwxYVNGblhlQVBKdF9keTNSRkU4Q0ctUGtmWUc5aVhOZldoeXFTNXlNWElERk9tRVRiU3JkUGx3eTBVaWtJc3V0NUFPVWtKa2FFMjg1TUZVLU5qRFVfR1ZBUmx2MERCOEhDTXlLeGhkZ2tmU3ZNV3NEdVJac1ZBNkxSXzZwT3BMVkljdlB6RGtia042dWhIVFBEQk1fSG9neXJxMEtUZC1laWs5OHlUcmJKeFpUYU9WTDNhdnpUR3hVVmEwRFU4VGo0Z2FVZUttWFJ6eS0?oc=5",
 "name": "عرب 48 (vía Google News)",
 "origin": "Vía Google News",
-"title": "لبنان: إصابة في شبعا وعمليات نسف وتفجير بمرجعيون وبنت جبيل",
+"title": "Líbano: un herido en Shebaa y bombardeos y explosiones en Marjayoun y Bint Jbeil",
 "ts": 1797083280
+},
+{
+"level": "?",
+"link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOc0gwd3JKSG9wdTliZU1rbVBjNy1FVjVpUkw0SHFuSlQ5Qm1UQjhHOWJCdnRLX0M5UE92enN5TS0xZ0tZa29FdHM4RjhUNVFrWkJiZWpPTmtQVThCOHROaGgtRGc0c0stWWFTalZyRm00U3JJdy02WVVlTVJyclBDV01qQktQSXJ0Q2FWbGYwRzRDek5QelBPUW1JUjcxUEk5Y2ZxREJnSGVFV0Raa2VPXzhQSm16cVFJVjBYT2MzWDJrUDlKVFJKMWlZSHBRR3Nvc25HbGRXN0kwY3RnWUdFaE0xR05GYUNOOW5OLXBlQUNkanp1UkJrRk54MGMtU3I0aXJQcmN0OUotWmpIUlRtdl9KSkt6eDBDTkZnTlZfS0oweGhxN1FRODZDNWFzTlkzazhQSDZuZThhQ0cxNm5jNHJmMmJrU1A2RGpfdFAwTmVLaVFsLVNuY1VrYWUzZWk4WmQ4MTdhem1rUHpZQ2psOTdBRWJFbVJVUU1VRk5YVXdCTTVWTnVsa2ZSYWdCOU5VTlVtTmJPWXgzMnJGcEdsMU0yZDhVUFpYZUYwQzZ5MXU5a3B3MmhmMDZfMmhmMGFHSEQwMS16aGFtdzRsMzQtU0xubXVUdW1wNmQ0dW1haW9ia2lnWTlVRnBkOHM4RnQ4a2lPS3gzVldfM2hrNFZJT2taWjVpcjhjX2tWNTd0Yk9CQ1V0MGt0Mg?oc=5",
+"name": "Anadolu Ajansı (vía Google News)",
+"origin": "Vía Google News",
+"title": "Líbano: Un bombardeo israelí en Marjayoun, un bombardeo en Bint Jbeil y un herido en Shebaa",
+"ts": 1797121410
 }
 ],
 "type": "explosion",
@@ -252,7 +183,7 @@
 "link": "https://t.me/alakhbar_news/102788",
 "name": "Al Akhbar (Telegram)",
 "origin": "Diario libanés afín a Hezbolá",
-"title": "«الوكالة الوطنية»: تعرض أطراف بلدة ميفدون وزوطر الشرقية بقضاء النبطية لقصف بالقذائف الثقيلة",
+"title": "“Agencia Nacional”: Las afueras de las ciudades de Mifdoun y Zawtar Sharqiya, en el distrito de Nabatieh, fueron bombardeadas con obuses pesados.",
 "ts": 1797085828
 }
 ],
@@ -274,7 +205,7 @@
 "link": "https://t.me/alakhbar_news/102792",
 "name": "Al Akhbar (Telegram)",
 "origin": "Diario libanés afín a Hezbolá",
-"title": "«الوكالة الوطنية»: العدو الإسرائيلي ينفذ تفجيراً عنيفاً جداً في بلدة كفرتبنيت بقضاء النبطية",
+"title": "“Agencia Nacional”: El enemigo israelí llevó a cabo un bombardeo muy violento en la ciudad de Kafr Tibnit en el distrito de Nabatieh",
 "ts": 1797092274
 }
 ],
@@ -295,7 +226,7 @@
 "link": "https://www.annahar.com/lebanon/374858/مناصرو-حزب-الله-يواصلون-احتجاجاتهم-وقطع-طرقات-في-مناطق-لبنانية",
 "name": "An-Nahar",
 "origin": "Diario libanés",
-"title": "مناصرو \"حزب الله\" يواصلون احتجاجاتهم... وقطع طرقات في مناطق لبنانية",
+"title": "Los partidarios de Hezbollah continúan sus protestas... y bloquean carreteras en regiones libanesas",
 "ts": 1797097860
 }
 ],
@@ -303,7 +234,24 @@
 "un": false
 }
 ],
-"pending": [],
+"pending": [
+{
+"line": "• [El nuevo Marjayoun brilla con luces navideñas https://t.co/DYOk8jBzJ3](<https://t.me/NNA_Leb/225042>)\n-# NNA (Telegram, canal no verificado) · fiabilidad B · Marjayoun, 2,9 km al SO",
+"ts": 1797147898
+},
+{
+"line": "• [Inauguración del pueblo navideño en el bulevar de la nueva ciudad de Marjayoun](<https://news.google.com/rss/articles/CBMitwNBVV95cUxNYlFiZG8xa0xBd3Q0b2tLX2dSVThZTTJYNHNEVTNMclhidDFZVzlfZ1hWdzlfcGRxS2ZnVE01UkwzUzNHTFp4R2tfcGxVTXV1aFZEWk85LVlXMUJFQkpqVUt4a09jTkdUWm1OVmhDckJqQ09fSEJDcHhvVHN6NjlKYVp2WWNBMUI3a0Z1LU04aWFlbHhIQkoyZjlJWlMzYzJmSXZkSFNJbEdDQnE4dW9zSjFqYXZ5RGZWMTVvdVVFajNaS0lFblZZaHNYcWNnQUZoNDR0WTk2bTNMVm9jYzNxNF83X1RzZnBHbFVaLVUwbkJBajZZYWRja1JmVmtVVmJzamQyNFdUbWJYQ19SNzlXb0JIN2V4MzZSdWNUSlBtN0h1aHZ1Nmh1Qkl2TWxSdGxNYjJxOHNKSU82NDl2eDZ6NXNsUWF5ZnRqalZ1VTM3NFFzOHNDMFU0NUlSRWVud1hwUnNkM2Rmdng0VGFDTGk3S3FHUjd1dnltR296bWJ2U01abTcxTEtHZDNPd1VIUDM5bS1EeVlvcS1RR29RRVdLOEZ6UHdEVUFOV282c01obDB4bFgzcDVj?oc=5>)\n-# Elnashra (vía Google News) · fiabilidad B · Marjayoun, 2,9 km al SO",
+"ts": 1797147898
+},
+{
+"line": "• [Taoiseach culpa a Estados Unidos e Israel por el fin de la misión de paz de Unifil](<https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVV4OFd2QmR2UzlCTFBFaDg0bXVmT3M3WEJzNURtcU4xSDgtal9EZkRIcEtUdDF2YUlybnZkdm9BcDhYbDMwTERwYzIyTnhIYUR4NEkxbk55U0FqaWN4UVVabVlQUjV0OEVQanE2b3dnUWZwbTVJX3ZWcC1vSzZEOUpJSkVLbHc5R1JHaEFkYzB2WmRzc0o0QUdfUnkwYjFVMXF0d0tYeEYyQWtWU2JRdXZwWG5nSjEx?oc=5>)\n-# The Irish Times (vía Google News) · fiabilidad ?",
+"ts": 1797147898
+},
+{
+"line": "• [Una fuente ministerial a Asharq Al-Awsat: La iniciativa “Soberanía del Líbano” garantizará un acuerdo sobre la fuerza internacional, bajo la cobertura](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EYjZIV0hKVGJ0MjJNaFEzdktUenZVM0NLUFVBZ1R6b1UtV0tvT0RVQjkyZm5nVVRFSGxLSFlma0dmN3ZidlEyNE1DQQ?oc=5>)\n-# VDL NEWS (vía Google News) · fiabilidad ?",
+"ts": 1797147898
+}
+],
 "seen": {
 "0006441a48124556": 1797100978,
 "00d6714168ce7ac3": 1796746378,
@@ -314,12 +262,10 @@
 "05acd3dceeb536ea": 1796578149,
 "06023eebddb6e110": 1797045976,
 "069de08f3bb83534": 1796823951,
-"06cdb31be79e90ab": 1796519371,
 "0788014e458d8d9f": 1796546933,
 "07e38051ab475aeb": 1796781085,
 "08293a023e533aa6": 1796823951,
 "096fb5cca0323fc4": 1796933590,
-"0b38296fcf103e3f": 1796519371,
 "0b7a2586a8cdf22d": 1796823951,
 "0bbba978afccc273": 1796823951,
 "0c0f060883526998": 1796746378,
@@ -330,12 +276,10 @@
 "0fbc79595fecb40b": 1796877597,
 "0fecf350863bd980": 1796877597,
 "119e19e4032fae05": 1796933590,
-"127c008c377532d4": 1796519371,
 "12f59c4d559bbafe": 1797100978,
 "1302fb6f9c8a9e36": 1796823951,
 "145a2464139f2aab": 1796781085,
 "145d668d11621037": 1796933590,
-"172b9449b9c95a66": 1796519371,
 "17ce70f3f03f3e93": 1796578149,
 "1995eee4b75ed7d5": 1796746378,
 "1a30223e62d555b9": 1797100978,
@@ -350,7 +294,6 @@
 "23279d78c079b0a6": 1796933590,
 "24b1c9df1c7bb7bc": 1797045976,
 "24f9a73d8ca93d4c": 1796823951,
-"2610d1de85b2a0a9": 1796499121,
 "262a7ab1a6005165": 1796933590,
 "265cbe1d55ecb9d6": 1797045976,
 "266278a8c7851611": 1796933590,
@@ -369,7 +312,6 @@
 "2fcd358338d91424": 1796877597,
 "3024e455e072adea": 1796746378,
 "30404ee25883319c": 1796659441,
-"3301c37286ce5b28": 1796519371,
 "338f5a6c767a4e01": 1796933590,
 "34b2dfbb1efdd4d4": 1796578149,
 "34d59abfc3817bbc": 1797100978,
@@ -379,22 +321,19 @@
 "3634e5505173f101": 1796984135,
 "37ae2ff56c8d0a3d": 1796823951,
 "37d3ec451361b160": 1796933590,
-"389c8cbf1f9d38dc": 1796519371,
 "3956eb68b08ba00b": 1796933590,
-"3968ffad315ea296": 1796499121,
 "3af501047e0d5350": 1797100978,
 "3b4292de1e6bf62e": 1796746378,
 "3b8cf94bbf051b4f": 1796823951,
 "3ba3dfebab9f0aa4": 1796578149,
 "3cb7cf7e11a8631f": 1797100978,
-"3d7c7debcc872ca8": 1796519371,
 "3de745bf066bcf94": 1796746378,
 "3e41e0de8ef6d0b7": 1796823951,
 "3eff08ed4a1ca485": 1797100978,
+"3f2ea6a97bf5252f": 1797147898,
 "3fd874b673e3ecfe": 1796933590,
 "400d5a713e606e6c": 1796933590,
 "402f02eb70fedc11": 1796933590,
-"40eb27667c0ae68e": 1796519371,
 "419c6a019d723508": 1796823951,
 "41fa8b44f9fbf50e": 1796933590,
 "4261bbed5bf22a60": 1796877597,
@@ -402,6 +341,7 @@
 "4494d7a777673cab": 1797045976,
 "449b79fe3dbc9021": 1796659441,
 "4519b8dafbaba9fa": 1796984135,
+"460b259f4bd65fa6": 1797147898,
 "468fd26a0b421144": 1796933590,
 "470139e7a59abe8c": 1796705836,
 "47a784d3d394b56b": 1797045976,
@@ -411,14 +351,12 @@
 "4a9b57279c08952d": 1796823951,
 "4ae525bbed9d918b": 1796984135,
 "4be637a990c1d101": 1797100978,
-"4c7025192d48c71c": 1796519371,
 "4e570db1567d5a26": 1796823951,
 "4eada58dce6db800": 1796823951,
-"4ebab7093445aacf": 1796499121,
 "4f1eec95c1498ede": 1796823951,
 "517a7665f036f592": 1796933590,
 "5187068c8c12434d": 1797045976,
-"521a7d3fdc0efa37": 1796499121,
+"51f19651e5ed9701": 1797147898,
 "521c5d1b056e7581": 1797100978,
 "522ed891c9baeb9c": 1796746378,
 "536ecb2ce29db687": 1796933590,
@@ -442,12 +380,11 @@
 "5cdfe502a129a27e": 1796823951,
 "5d28721cc2607250": 1796933590,
 "5e7ae85fccc118e4": 1796746378,
-"5ed4273e00632ba6": 1796499121,
-"5f8b0a64d5b00765": 1796499121,
 "617154b99af0b6a5": 1797100978,
 "6196c0e12322d666": 1797045976,
 "61dfbfcac49d2221": 1796546933,
 "6283e76b5693ff11": 1796877597,
+"6571f58aca3c9e1a": 1797147898,
 "666d8eec07199b8a": 1796599988,
 "66eda646395d89d0": 1797100978,
 "679a17f2f477f820": 1797100978,
@@ -465,9 +402,9 @@
 "718800d1f1af50cc": 1796659441,
 "71e9fc176f9f9db6": 1796781085,
 "74d1b5de06421428": 1796933590,
-"74dab87830824c06": 1796519371,
 "751b8fd37c5cb7ab": 1796659441,
 "757af7cc854f4134": 1796578149,
+"76139e13e2b3f27d": 1797147898,
 "76794fba0e4c6676": 1797100978,
 "76f38cae16bcf8be": 1796984135,
 "77df0f4615d79a98": 1797100978,
@@ -477,17 +414,13 @@
 "7bcd45af6574b627": 1797045976,
 "7cf62e709561bf11": 1796823951,
 "7dad0ce8723affbc": 1796984135,
-"7dd650bc96e3b0f0": 1796499121,
 "7e26458329ef2736": 1796823951,
 "7e2b6185dc86c22f": 1796877597,
-"7ef5ab9ad705dbb1": 1796519371,
 "807004c4b2b7cf7e": 1796546933,
 "80ec2b1a84176a71": 1796746378,
-"81a097aaf0487af1": 1796519371,
 "84b9932a0556996d": 1796823951,
 "852859283c3b3422": 1796877597,
 "855d75103a5e5678": 1796823951,
-"85859426c0fb7430": 1796519371,
 "85c96e99602c28dc": 1796746378,
 "8648bf1e7d4199c0": 1796933590,
 "873b144b65208074": 1796746378,
@@ -495,23 +428,18 @@
 "886246c356aa5554": 1796933590,
 "8a5ba7e57269f4d2": 1796746378,
 "8b494968f26d4227": 1796984135,
-"8bf5c5ad658478b9": 1796499121,
-"8bf689c1298ee08e": 1796499121,
 "8c2a9164f7daf2a4": 1797100978,
 "8c86f7cc4165dc61": 1797045976,
 "8d4bc853be1e3a4d": 1796933590,
 "8e34217965d899f1": 1796933590,
 "92487732e1cc914b": 1796781085,
 "93096ffe4746accd": 1796933590,
-"93fe3a38fc1626fb": 1796499121,
 "957b60c05b641297": 1796617893,
-"9635ca64966dce00": 1796519371,
 "99de0886f9156c6e": 1796933590,
 "9a5bfeba922bd8de": 1796659441,
 "9be1c0c19e4480fd": 1796578149,
 "9c5ea03128b65c5a": 1796578149,
 "9c94196c43865d95": 1797045976,
-"9d5fcf5e11f17a93": 1796519371,
 "9d780fd91ec8e9ca": 1797045976,
 "9dcebf42623dd8d6": 1797100978,
 "9f3cbfe4b7242c8b": 1796546933,
@@ -524,14 +452,12 @@
 "a571539c22aefa2d": 1796933590,
 "a5bb4dc77e348696": 1796823951,
 "a6b56287a0ea1a6c": 1796984135,
-"a7aac81e5f4e5f42": 1796519371,
 "a906baa3dd2865a1": 1796877597,
 "a94b5a47994c350c": 1796933590,
 "a9588422c41cd0bf": 1797045976,
 "a96deea15ec76900": 1796984135,
 "aa4454d003081013": 1797100978,
 "aacd3a6d85891706": 1796659441,
-"ab44fc4662ab2f68": 1796519371,
 "ab8d6244c00beebc": 1796746378,
 "abda536872e2ff42": 1796746378,
 "abf69c64f3db5c47": 1796746378,
@@ -545,7 +471,6 @@
 "b001f47deb1b5000": 1796933590,
 "b06101dced64b784": 1796823951,
 "b1843777f3e3b26e": 1796933590,
-"b1eae96c9e02d8ff": 1796519371,
 "b2145d29e535e4c3": 1796984135,
 "b3bc1d520ade533e": 1796746378,
 "b58dc86f4f545c0e": 1797045976,
@@ -573,7 +498,6 @@
 "c589191b75d4edc1": 1796659441,
 "c67238ea093439d4": 1796578149,
 "c67c0001dbf6948a": 1796877597,
-"c753943a56f8be35": 1796499121,
 "c8d98b4d7671fed5": 1797045976,
 "c9ceb5cf9aa62fb6": 1796659441,
 "c9fbcffb7c161051": 1796781085,
@@ -587,11 +511,9 @@
 "ce0f82de553639ba": 1796823951,
 "cf3b3323e83f562b": 1796877597,
 "cfdc16894af38c4a": 1796877597,
-"d1535bf91e3a0d38": 1796519371,
 "d1538234b587b0f6": 1796746378,
 "d1b9d3a090bffa91": 1796705836,
 "d285daea4d825acb": 1796823951,
-"d2d267185b28a150": 1796499121,
 "d3456a64d2cad6fa": 1796984135,
 "d3a71ef659ab92c2": 1796746378,
 "d3a9b2277aaeb93b": 1797045976,
@@ -599,10 +521,10 @@
 "d6743f8272a6f857": 1797045976,
 "d707d49c3b8c86fd": 1796705836,
 "d7bc88582d266cec": 1796877597,
-"d7c22f234a86a051": 1796519371,
 "d8b3c42431dd47d9": 1796823951,
 "d90f987e7e11836f": 1796746378,
 "d9d777e9b6289070": 1796933590,
+"db34fa5f91781063": 1797147898,
 "dc278f201a4eef63": 1796823951,
 "dda77ac8fa27be3f": 1796933590,
 "de0cde7a7e2b1b54": 1796933590,
@@ -610,7 +532,6 @@
 "de89be5591695920": 1796877597,
 "def060c7e8583e11": 1797100978,
 "df862a9e3b0538b2": 1796578149,
-"dfd2375aa9709333": 1796499121,
 "e0c8dc5d20c2b295": 1796933590,
 "e2390eff4417a2ac": 1796933590,
 "e4ee29756d684317": 1796705836,
@@ -625,7 +546,6 @@
 "e9dbccb0330610e9": 1796933590,
 "ea66a1484401dfe3": 1796578149,
 "ea9659a7feb12671": 1796823951,
-"edf55915f6804f81": 1796499121,
 "eef8b3d841a41fd2": 1796746378,
 "f01ca8cd46404564": 1796599988,
 "f022ada8bb158d95": 1796984135,
@@ -646,9 +566,7 @@
 "fc62d4dd9240aeae": 1796877597,
 "fcf4b5c7db1746d5": 1797045976,
 "fe1df24cccd2f2a7": 1797100978,
-"fe6942f9b5e5c69b": 1796519371,
 "fe6ba3e238fb7653": 1797100978,
-"fe79ee2895ebf42f": 1796499121,
 "ff56c6743f2e4f30": 1796877597
 }
 }
