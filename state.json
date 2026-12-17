@@ -403,11 +403,52 @@
 {
 "title": "El Consejo de Seguridad prorroga el mandato de la FNUOS en Siria hasta junio de 2027",
 "ts": 1797521169
+},
+{
+"title": "Geagea insta a la fuerza posterior a la FPNUL a ayudar al Líbano a hacer valer su autoridad: comparación de 5 medios de comunicación",
+"ts": 1797537114
+},
+{
+"title": "El Comandante del Ejército recibió al Embajador de Corea del Sur y al Vicepresidente de la FPNUL https://co/url/1/",
+"ts": 1797537114
+},
+{
+"title": "Israel continúa con los trabajos de explanación en el valle de Al-Salouqi... y una valla electrificada aísla las localidades del sur",
+"ts": 1797537114
+},
+{
+"title": "El balance de Líbano más allá de la FPNUL",
+"ts": 1797537114
+},
+{
+"title": "Francia hará circular el borrador final de la resolución sobre la retirada de la FPNUL ante el Consejo de Seguridad de la ONU",
+"ts": 1797537114
+},
+{
+"title": "Después de la FPNUL, el llamamiento de los melquitas",
+"ts": 1797537114
+},
+{
+"title": "Reunión ministerial para hacer un seguimiento de los esfuerzos de recuperación del sur... y de la paz: es nuestra responsabilidad garantizar los elementos de la resiliencia.",
+"ts": 1797537114
+},
+{
+"title": "FPNUL: ¿Por qué termina la misión de mantenimiento de la paz de la ONU en el Líbano?",
+"ts": 1797537114
+},
+{
+"title": "Líbano: tras 47 años, los cascos azules se marchan",
+"ts": 1797537114
+},
+{
+"title": "Una nueva oportunidad tras la FPNUL... ¿Se está preparando un nuevo marco de seguridad para que Líbano evite un «año perdido»?",
+"ts": 1797537114
 }
 ],
 "diag": {
 "fuentes_caidas": [
 "almarkazia",
+"gn_ar",
 "lbci_ar",
 "lbci_en",
 "nna_ar",
@@ -415,63 +456,10 @@
 "toi"
 ],
 "traductores": [
-"google"
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1797406982,
-"msg_id": "1582771139313147967",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|explosion",
-"sources": [
-{
-"level": "B",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SVFNzLTVGcjlNa05RMlVfVXJrTzdQUW85SktvMjUySWF5Ul9KdFlkalEwZ2VFRkp4Z0NSbDJSd2p3Y2laUHVDV3J3UQ?oc=5",
-"name": "MTV Lebanon (vía Google News)",
-"origin": "Medio libanés o árabe",
-"title": "El ejército israelí llevó a cabo una gran explosión en el barrio sur de la localidad de Jiam, en el distrito de Marjayoun.",
-"ts": 1797406982
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LbWpzWTJRWUEtVHNndXlfYnFmeDhwNEtLUUpjVF9qNzJDSjVXTlFPZUNPQXc0WUNKajRLYmhEM0VNTFZCNXNxYWFmVQ?oc=5",
-"name": "VDL NEWS (vía Google News)",
-"origin": "Vía Google News",
-"title": "Corresponsal de “La Voz de Todo el Líbano”: Un bombardeo en la ciudad de Jiam",
-"ts": 1797412413
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ2szSEN2SXZ3dVZSVGpaamlZSVAzLTY5SnlzazFXYV9VQ3BZN0ZQU2pnbVUxVU5GTXUtQ2FENkRuUU05eGxtTDBSODN3RU04UWRvWHh1TTEyLURrMjVJR29QREdyRDVSR2hhak1ESl9tV3lMWmN0QU5Oc3EtUDNOZDhjeS1NMk80SnFDQUNBZUxwMHJHdzlzeVBLQmgwZlBSSGlWeXB5VDNzRlBYN01Td25oVmgzUlFwMFlIVVdBSXo1Ung1NHIzZVpDa005Y0NOemRQOTJtTUdydGdlV3FIUjRZU05hNHlqajdkTWdpaVV5WDAzT3VzZFhtcw?oc=5",
-"name": "صوت الإمارات (vía Google News)",
-"origin": "Vía Google News",
-"title": "Los bombardeos y disparos de artillería israelíes apuntan a varias zonas del sur del Líbano; Se produce una nueva explosión en Jiam.",
-"ts": 1797412678
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1RlhfNENiV3JvMDAyLV9sRHR6b3prcU1wQ0t6QXpBUk41RlZIdFpfYjNyZG9TTmozeHVLTklmVDY4RmdQUzdYOTBSNFFxX1dpUGFBdngtSnU?oc=5",
-"name": "وكالة سبأ (vía Google News)",
-"origin": "Vía Google News",
-"title": "El enemigo israelí realiza explosiones en Jiam y Adchit, acompañadas de fuego de artillería y ráfagas de armas automáticas",
-"ts": 1797426990
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZmRiWW9fNk5XOXFDQlpvczB2UTZYY3lvS3lkQkc3a1VrTTZydE9XLUNyNy1LYk1RR3g3bUsxUGE5eTljUVNtX3RJTF80bGFCSkFYLXZuc3g0RnNaU0pEU2xJeC1acUF1dFZoQVVxc0JmczIyZElZa2dDclZrd3VOSmRZX3RPdmdGSFFTZU4wTTd6RTlCbWppdDJaYWJnaG1DalNzTENNODk3azBVb2F2MTNMV3l0SlplbTlEMTU0cmVVLU04LXJRY0xXY1BaV3NlNy1iWTQtTm9yU0ZkdHU4eEQ2ZHdIT3ZDQ0hjSElXYUQ0R1AtVEw2b01uYThOalZzalpaTFF2dGE2R1FSWjNuOVZWclZzT0MxSWJVMmhJNG5KQkdkbU45RlNhdjg0aWFtZ0ljZzdnSUV0a2NacGMzSERLY2d5SXF6S0twTzNn?oc=5",
-"name": "www.alestad.com (vía Google News)",
-"origin": "Vía Google News",
-"title": "El ejército israelí realiza bombardeos en la localidad de Khiam, al sur del Líbano",
-"ts": 1797450517
-}
-],
-"type": "explosion",
-"un": false
-},
 {
 "body": "Una fuerza enemiga incursiona hacia las afueras del este de Zawtar y un dron cae en Mifidoun https://t.co/07PIyraKUv \n https://x.com/NNALeb/status/2133150629128253870 \n16 de diciembre de 2026 a las 11:41",
 "first_ts": 1797417732,
@@ -712,6 +700,25 @@
 ],
 "type": "artilleria",
 "un": true
+},
+{
+"body": "Ministerio de Asuntos Exteriores de Rusia: La muerte de miembros de las fuerzas de mantenimiento de la paz en Siria se debió al incumplimiento por parte de Israel de las normas del Derecho internacional https://t.co/UtTMF2IpWT \n https://x.com/NNALeb/status/2133628930200379659 \n17 de diciembre de 2023 a las 19:22",
+"first_ts": 1797532354,
+"msg_id": "1583210223563448503",
+"places": [],
+"sig": "UNIFIL|otro",
+"sources": [
+{
+"level": "B",
+"link": "https://t.me/NNA_Leb/225247",
+"name": "NNA (Telegram, canal no verificado)",
+"origin": "Agencia estatal libanesa",
+"title": "Ministerio de Asuntos Exteriores de Rusia: La muerte de miembros de las fuerzas de paz en Siria se debió a que Israel ignoró las normas del Derecho internacional https://co/url/1/",
+"ts": 1797532354
+}
+],
+"type": "otro",
+"un": true
 }
 ],
 "pending": [],
@@ -744,6 +751,7 @@
 "09cb1c22c5cbd833": 1797521169,
 "0a0600ab48b2da9e": 1797245049,
 "0c78fe326fddddc1": 1797391960,
+"0dc14b0e6a76510b": 1797537114,
 "0de622dba71ca6aa": 1797100978,
 "0e19b5d42a4e711c": 1797321537,
 "0e2998d1ba0427ea": 1797497394,
@@ -756,6 +764,7 @@
 "145d668d11621037": 1796933590,
 "1493f410ec070046": 1797521169,
 "16779e0c75c52488": 1797497394,
+"17b3c133bf55ed42": 1797537114,
 "184b51f1af056d4a": 1797497394,
 "186edd42ebed5fa1": 1797459840,
 "188750b7930d204f": 1797459840,
@@ -803,6 +812,7 @@
 "2bcfa7db57c5f782": 1796984135,
 "2c0d0162bb600e7f": 1797521169,
 "2c29d76e5696aff9": 1797391960,
+"2c48d8f816789ff1": 1797537114,
 "2c57832ff93e96bf": 1796984135,
 "2d0bd94e9116b322": 1797391960,
 "2d1507e7bbd0c82b": 1797391960,
@@ -813,6 +823,7 @@
 "30b5bceb8eb2ce12": 1797497394,
 "310e256b9e3dffc4": 1797459840,
 "316d1dd4f227cb8f": 1797459840,
+"31b65d4306dd46da": 1797537114,
 "31fa22ba200e489a": 1797459840,
 "329c36c04aa1e095": 1797321537,
 "32c1aa3a44c99d52": 1797391960,
@@ -841,6 +852,7 @@
 "3cb7cf7e11a8631f": 1797100978,
 "3cbf9d82e1d60820": 1797497394,
 "3cc9eb30ac551362": 1797432421,
+"3d07860ff2535287": 1797537114,
 "3d495c183e1d266d": 1797459840,
 "3dd696db498a1f76": 1797521169,
 "3eff08ed4a1ca485": 1797100978,
@@ -854,6 +866,7 @@
 "402f02eb70fedc11": 1796933590,
 "41fa8b44f9fbf50e": 1796933590,
 "421af21f81e669ea": 1797497394,
+"421d4340070bc923": 1797537114,
 "43317ea581e19dae": 1797432421,
 "439832b92e371a77": 1797459840,
 "43ca6cceebff4de9": 1797432421,
@@ -861,6 +874,7 @@
 "4494d7a777673cab": 1797045976,
 "4519b8dafbaba9fa": 1796984135,
 "45302219708afa36": 1797432421,
+"455f0767b9f10682": 1797537114,
 "456b8495ee28974a": 1797474999,
 "460b18167b2b5733": 1797391960,
 "460b259f4bd65fa6": 1797147898,
@@ -869,11 +883,13 @@
 "47a784d3d394b56b": 1797045976,
 "47ecb54b929f6084": 1797391960,
 "49109334a10073a1": 1797497394,
+"4937a06af3569035": 1797537114,
 "49e72eeffe2e704a": 1796984135,
 "4a17b9936ddeb2cb": 1797432421,
 "4a908988837d5b02": 1797459840,
 "4ae525bbed9d918b": 1796984135,
 "4be637a990c1d101": 1797100978,
+"4d1497fe103fc024": 1797537114,
 "4de0dc431a4f7b76": 1797432421,
 "4df04cd14e07e75b": 1797391960,
 "4fa776304e7177e7": 1797391960,
@@ -894,6 +910,7 @@
 "574cb8301c1d62e9": 1797497394,
 "5768a669cc52014f": 1797497394,
 "58c8a711a6bb2658": 1797391960,
+"58d8bf31e7cfd6b9": 1797537114,
 "58f40f306744b352": 1797497394,
 "5950ff8248871453": 1797100978,
 "599329b1cf90d159": 1797521169,
@@ -905,6 +922,8 @@
 "5bb6342331573906": 1797391960,
 "5bc882b4ee9a01c4": 1796984135,
 "5d28721cc2607250": 1796933590,
+"5df18ec7cec6438a": 1797537114,
+"5f9a3f14b0a70a35": 1797537114,
 "5ff0b62c33f81096": 1797521169,
 "604ba8849e26f792": 1797459840,
 "617154b99af0b6a5": 1797100978,
@@ -915,6 +934,7 @@
 "63ccd41e0fb5a9b4": 1797521169,
 "63eb9bf129de9c45": 1797497394,
 "649493a620c191e8": 1797521169,
+"649df614404262a0": 1797537114,
 "64c643ace6d767c2": 1797321537,
 "6571f58aca3c9e1a": 1797147898,
 "657e75befe1d228e": 1797474999,
@@ -960,6 +980,7 @@
 "7b0c7d6b353b9110": 1797474999,
 "7b17d08ad49c4298": 1796984135,
 "7b2f7526582b3844": 1797497394,
+"7b8ecf02f1234957": 1797537114,
 "7bcd45af6574b627": 1797045976,
 "7bdb1918736a1200": 1797245049,
 "7c1e4b38a976c633": 1797459840,
@@ -1000,6 +1021,7 @@
 "93096ffe4746accd": 1796933590,
 "9385d06248829c37": 1797432421,
 "93ae00384579a0a5": 1797245049,
+"946ec8751f42b8f4": 1797537114,
 "9507688203ff557a": 1797459840,
 "9714fee0ff12f549": 1797459840,
 "9787529bd47eca6b": 1797497394,
@@ -1088,6 +1110,7 @@
 "bc6aed9eaac48d0b": 1797497394,
 "bd08c0a368914e51": 1797521169,
 "bd0d76a30f237b0c": 1797521169,
+"bde4c14a651bab41": 1797537114,
 "bdeff87bbf16a1a3": 1797391960,
 "bedf667806b0e6e5": 1797100978,
 "bef7ca3f185767b8": 1797497394,
@@ -1101,6 +1124,7 @@
 "c34f98b3de6b3724": 1797245049,
 "c35753cdf22f1790": 1797459840,
 "c3a3f7111cb9f43c": 1797321537,
+"c7137443b301f95e": 1797537114,
 "c73886451539908d": 1797245049,
 "c8d98b4d7671fed5": 1797045976,
 "c99cb6fcb497dcec": 1797245049,
@@ -1166,6 +1190,7 @@
 "e52cf5da11ba3bfb": 1797321537,
 "e58bda7000a08b8a": 1797432421,
 "e5a6bef9d3433de1": 1797245049,
+"e5d68dcead5b026f": 1797537114,
 "e60f10b063e6cda0": 1797497394,
 "e6a9697ffbec63b5": 1796984135,
 "e6b0de3986e529cf": 1797474999,
@@ -1182,6 +1207,7 @@
 "ebaaeb0c272e75e0": 1797432421,
 "ecb733dd7908e46f": 1797459840,
 "ed97033f91027416": 1797521169,
+"ee8d57f3d3f9c40e": 1797537114,
 "eeb566dd54f0ff11": 1797321537,
 "ef39b3caf0b7c6fb": 1797391960,
 "f022ada8bb158d95": 1796984135,
@@ -1190,6 +1216,7 @@
 "f3c04f4e299b82bd": 1797321537,
 "f40a2c0fd0f120f8": 1797459840,
 "f487a540d99b8309": 1797203498,
+"f50f7a27eed14e12": 1797537114,
 "f5c5169c10184b39": 1797521169,
 "f8c78142011768ab": 1797521169,
 "fa50856ba43ecd39": 1797203498,
