@@ -423,6 +423,30 @@
 {
 "title": "El borrador francés de la ONU busca prolongar la presencia de FPNUL en el Líbano a pesar de la oposición de Estados Unidos",
 "ts": 1797549027
+},
+{
+"title": "Salir de la FPNUL",
+"ts": 1797560135
+},
+{
+"title": "Comandante del Sector Occidental de la FPNUL",
+"ts": 1797560135
+},
+{
+"title": "Francia revela tres vías diplomáticas para la seguridad en el sur del Líbano tras el fin de la misión de la FPNUL",
+"ts": 1797560135
+},
+{
+"title": "El presidente del Parlamento libanés recibe un memorando exigiendo la adhesión a la FPNUL",
+"ts": 1797560135
+},
+{
+"title": "El plan de Estados Unidos post-FPNUL: empresas de coordinación y seguridad",
+"ts": 1797560135
+},
+{
+"title": "Se espera votación de la ONU sobre la propuesta de mantenimiento de la paz en el Líbano el viernes, según un informe",
+"ts": 1797560135
 }
 ],
 "diag": {
@@ -435,48 +459,11 @@
 "toi"
 ],
 "traductores": [
-"google"
+"google",
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "🚨 Bombardeo en la zona de Ain Al-Samahiya, en las afueras de la ciudad oriental de Zawtar\n——\nCanal del sitio web de Bint Jbeil en WhatsApp\n https://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
-"first_ts": 1797428560,
-"msg_id": "1582771152831520790",
-"places": [
-"Zawtar",
-"Bint Jbeil"
-],
-"sig": "Zawtar|explosion",
-"sources": [
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203722",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 Bombardeo en la zona de Ain Al-Samahiya, en las afueras de la ciudad oriental de Zawtar",
-"ts": 1797428560
-},
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203723",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 Bombardeo en la zona de Ain Al-Samahiya, en las afueras de la ciudad oriental de Zawtar —— Canal del sitio web de Bint Jbeil en WhatsApp https://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
-"ts": 1797428617
-},
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203724",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 El bombardeo en la zona de Ain Al-Samahiya, en las afueras de la ciudad oriental de Zawtar",
-"ts": 1797428637
-}
-],
-"type": "explosion",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1797431931,
@@ -693,6 +680,7 @@
 "03da5177a3aab109": 1797521169,
 "047f945d94237667": 1797521169,
 "04890e07e6e5eb03": 1797391960,
+"059a2d3316412d43": 1797560135,
 "05aa93cf52e2d60c": 1797521169,
 "06023eebddb6e110": 1797045976,
 "068581e49125cd42": 1797521169,
@@ -926,6 +914,7 @@
 "749c2753dd956175": 1797521169,
 "750601b78b145161": 1797245049,
 "76139e13e2b3f27d": 1797147898,
+"762ebab7be7e576d": 1797560135,
 "76794fba0e4c6676": 1797100978,
 "769ae39e53fdefaf": 1797549027,
 "76d44d2b67a74648": 1797391960,
@@ -988,9 +977,11 @@
 "9787529bd47eca6b": 1797497394,
 "97d5ae74202aa901": 1797432421,
 "985827d1cb1c4d23": 1797432421,
+"9875fa08a5f7a249": 1797560135,
 "98ed3326720ea295": 1797459840,
 "990ee8bcc52fa2f2": 1797391960,
 "998380dc41b4991c": 1797549027,
+"998e6e79237da036": 1797560135,
 "9a23fe1ec20aa48b": 1797321537,
 "9b0409ef4c90999a": 1797549027,
 "9c0c1a04bed032cc": 1797321537,
@@ -999,6 +990,7 @@
 "9cbb3978f7ca90bf": 1797432421,
 "9d18091115b2877f": 1797521169,
 "9d780fd91ec8e9ca": 1797045976,
+"9d79a071a3acb110": 1797560135,
 "9dcebf42623dd8d6": 1797100978,
 "9df3fefed5a44f71": 1797321537,
 "9fc5f170af0f6222": 1797459840,
@@ -1009,6 +1001,7 @@
 "a25bcc5895e924bb": 1797391960,
 "a38602c9480b8cf7": 1797391960,
 "a3df877c97d9f65f": 1797391960,
+"a3f4c330a6a51c8b": 1797560135,
 "a44f435125af0c34": 1797459840,
 "a46a55d4d84a20be": 1797549027,
 "a4a57d4a363aa360": 1797100978,
@@ -1129,6 +1122,7 @@
 "daf1563ff25b6bc7": 1797497394,
 "db34fa5f91781063": 1797147898,
 "dbd54c8d26b06841": 1797391960,
+"dc76c19a6830e1b5": 1797560135,
 "de0c54171b4ddcb6": 1797497394,
 "de63f3f3cdfa20cb": 1797100978,
 "dea9e691fae7a6b1": 1797391960,
@@ -1161,6 +1155,7 @@
 "e7d508acf4b06031": 1797459840,
 "e7d728092d87798b": 1797459840,
 "e7f6d0d80d3bb429": 1796984135,
+"e8739114cba8c548": 1797560135,
 "e8ffc8fd765b2a10": 1797391960,
 "ea063a4285e4323b": 1797321537,
 "eafe8f52fd76d9d4": 1797391960,
@@ -1179,6 +1174,7 @@
 "f50f7a27eed14e12": 1797537114,
 "f5c5169c10184b39": 1797521169,
 "f8c78142011768ab": 1797521169,
+"f9ac538af1451e75": 1797560135,
 "fa49716c50006eed": 1797549027,
 "fa50856ba43ecd39": 1797203498,
 "fa8ff69ad38e9afa": 1797549027,
