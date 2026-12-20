@@ -1,126 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Political Scene | The UNIFIL decision is settled... and all eyes are on Beirut! | News Reports, Newscasts",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن الدولي يعتمد قرارا بتنظيم انسحاب اليونيفيل من لبنان",
-"ts": 1797645946
-},
-{
-"title": "Blocking Iran’s Reach Into Lebanon Requires Keeping UNIFIL Out, Too",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن اعتمد قرارا ينظم انسحاب اليونيفيل من لبنان بأكثرية 13 دولة وامتناع روسيا والصين ودعا إلى وقف دائم لإطلاق النار",
-"ts": 1797645946
-},
-{
-"title": "FINUL : le Conseil de sécurité adopte le texte français par 13 voix",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن يتبنّى قرارًا بشأن الانسحاب التدريجي لـ\"اليونيفيل\" من لبنان.. ما تفاصيله؟",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن يؤكد انتهاء ولاية \"اليونيفيل\" ويحدّد مهامها خلال انسحابها من لبنان",
-"ts": 1797645946
-},
-{
-"title": "FILE PHOTO: United Nations Interim Force in Lebanon (UNIFIL) base, near Mansouri",
-"ts": 1797645946
-},
-{
-"title": "إنهاء اليونيفيل وبقاء الاحتلال… ما التداعيات على لبنان؟",
-"ts": 1797645946
-},
-{
-"title": "Liban : Le Conseil de sécurité autorise la Finul à poursuivre certaines missions en 2027 - Monde",
-"ts": 1797645946
-},
-{
-"title": "Hezbollah rejects UNIFIL withdrawal and vows to keep fighting",
-"ts": 1797645946
-},
-{
-"title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-"ts": 1797645946
-},
-{
-"title": "UN backs UNIFIL Lebanon withdrawal; Iran steps up tanker attacks",
-"ts": 1797645946
-},
-{
-"title": "مندوب لبنان لدى مجلس الأمن: اليونيفيل قامت بدور مهم وعملت على الحد من التوترات",
-"ts": 1797645946
-},
-{
-"title": "المندوب اللبناني: تم تحميل اليونيفيل مسؤولية كل شيء تقريباً بما في ذلك ما لم يدخل أصلاً ضمن ولايتها",
-"ts": 1797645946
-},
-{
-"title": "Lebanese leader welcomes UN resolution on UNIFIL withdrawal as Hezbollah warns of risks",
-"ts": 1797645946
-},
-{
-"title": "UN Security Council Narrows UNIFIL Role During Lebanon Pullout",
-"ts": 1797645946
-},
-{
-"title": "UN Security Council Sets One-Year Lebanon Peacekeeper Withdrawal",
-"ts": 1797645946
-},
-{
-"title": "أبرز مهام قوة اليونيفيل بعد إنهاء ولايتها في جنوب لبنان",
-"ts": 1797645946
-},
-{
-"title": "Misión FINUL se retirará de Líbano: el papel de los cascos azules en la región",
-"ts": 1797645946
-},
-{
-"title": "«اليونيفيل»:عام الرحيل مع مهام الدعم.. والسؤال مَنْ يملأ الفراغ عند الخط الأزرق؟",
-"ts": 1797645946
-},
-{
-"title": "UN Approves Phased UNIFIL Withdrawal From Lebanon Through 2027",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن يعتمد الورقة الفرنسية حول قرار انسحاب اليونيفيل من جنوب لبنان بأكثرية ثلاث عشرة دولة وامتناع دولتين عن التصويت هما روسيا والصين.",
-"ts": 1797645946
-},
-{
-"title": "La ONU aprueba retirada de cascos azules del Líbano, Dron impacta un petrolero en aguas rumanas y más",
-"ts": 1797645946
-},
-{
-"title": "وزير الخارجية الفرنسي: قرار مجلس الأمن بشأن الانسحاب التدريجي لقوات اليونيفيل من لبنان ينبغي أن يتيح إجراء انسحاب منظم دون التسبب في حدوث فراغ أمني",
-"ts": 1797645946
-},
-{
-"title": "مجلس الأمن يطوي مرحلة اليونيفيل ويفتح الباب أمام الإطار الثلاثي.. الجنوب من المظلة الأممية إلى منظومة أمنية أميركية الرعاية",
-"ts": 1797645946
-},
-{
-"title": "عون وسلام يرحبان بقرار مجلس الأمن بشأن \"يونيفيل\" ويرفضان إقامة منطقة عازلة",
-"ts": 1797645946
-},
-{
-"title": "L’ONU organise le retrait progressif de la FINUL du Liban",
-"ts": 1797645946
-},
-{
-"title": "UN Security Council ends UNIFIL peacekeeping mission in southern Lebanon after 48 years",
-"ts": 1797645946
-},
-{
-"title": "لبنان يدعم إبقاء وجود دولي مؤقت في الجنوب بعد انتهاء مهمة اليونيفيل",
-"ts": 1797645946
-},
-{
 "title": "Consejo de Seguridad aprueba plan de Francia para retiro paulatino de la FINUL en Líbano",
 "ts": 1797666013
 },
@@ -643,6 +523,34 @@
 {
 "title": "La ONU fija un calendario para la retirada de la FPNUL del Líbano",
 "ts": 1797722901
+},
+{
+"title": "Amnesty International : Le départ de la FINUL, sans entité de remplacement, créerait un dangereux vide dans le sud du Liban",
+"ts": 1797732602
+},
+{
+"title": "خارج معركة \"ما بعد اليونيفيل\".. كواليس المبادرة الأميريكية الخاصة بسيادة لبنان",
+"ts": 1797732602
+},
+{
+"title": "Roundup: UNIFIL says Security Council authorizes residual tasks after mandate ends",
+"ts": 1797732602
+},
+{
+"title": "ماذا حذفت فرنسا من مشروع قرار إنهاء مهمة اليونيفيل؟ ولماذا؟",
+"ts": 1797732602
+},
+{
+"title": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
+"ts": 1797732602
+},
+{
+"title": "لبنان بعد اليونيفيل.. من يملأ الفراغ؟",
+"ts": 1797732602
+},
+{
+"title": "بيروت تتمسك بوجود دولي مؤقت في الجنوب بعد رحيل اليونيفيل: ما الذي يخشاه لبنان؟",
+"ts": 1797732602
 }
 ],
 "diag": {
@@ -655,39 +563,10 @@
 "toi"
 ],
 "traductores": [
-"google"
+"ninguno"
 ]
 },
 "events": [
-{
-"body": "Una masiva operación israelí de barrido con ametralladoras en la ciudad de Jiam\n https://x.com/MTVLebanonNews/status/2133916062521458888 \n18 de diciembre de 2026 a las 14:23",
-"first_ts": 1797600446,
-"msg_id": "1583501368633860298",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|disparos",
-"sources": [
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/355157",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "Una masiva operación israelí de barrido con ametralladoras en la ciudad de Jiam",
-"ts": 1797600446
-},
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/103427",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: El ejército de ocupación israelí llevó a cabo una operación de barrido masivo con ametralladoras en la ciudad de Khiam.",
-"ts": 1797601490
-}
-],
-"type": "disparos",
-"un": false
-},
 {
 "body": "La relativa calma de la que fue testigo Beirut el jueves por la noche no duró mucho, ya que la capital volvió a ser escenario de enfrentamientos el viernes por la noche, a un ritmo que puede haber sido el más violento desde el inicio de los movimientos de los partidarios de Hezbollah a principios de este mes, con los alrededores del palacio de gobierno, hacia Zoqaq al-Blat, convirtiéndose en un escenario de enfrentamientos, salpicado por el lanzamiento masivo de petardos de gran calibre, el sonido de disparos y el estallido de incendios, mientras nubes de humo y gases lacrimógenos cubrían la zona y sus alrededores. La escalada sobre el terreno tiene un significado adicional en su momento, ya que se produjo aproximadamente una hora después de que el Consejo de Seguridad de la ONU aprobara la Resolución 2844 que regula la retirada de las fuerzas de la FPNUL del Líbano, que fue recibida con una fuerte objeción por parte de Hezbolá, y horas después de una conferencia de prensa de los representantes de la capital, durante la cual dirigieron severas críticas al partido en el contexto de la crisis de residuos. Entre la escalada política y la expansión de los movimientos en la calle surgieron advertencias de que los enfrentamientos del viernes serían el preludio de una escalada de seguridad más amplia, con el partido preparándose. Celebrar una gran concentración el próximo domingo en la plaza Riad Al-Solh. Explotaron fuegos artificiales de gran calibre",
 "first_ts": 1797620520,
@@ -987,6 +866,7 @@
 "06b02284c4bf3924": 1797459840,
 "06ec9042e55e8b32": 1797391960,
 "0727117f65c2aa4d": 1797497394,
+"073451c721575506": 1797732602,
 "073e8bf7047ec3f9": 1797582146,
 "075519489c1b9f9e": 1797606512,
 "075c80261ca85bc9": 1797635217,
@@ -1102,6 +982,7 @@
 "2139eb81d24c2a34": 1797432421,
 "2142142b4134a698": 1797635217,
 "2148e0cced38cb47": 1797606512,
+"2162f4c197826ea9": 1797732602,
 "217da99475ad2a8f": 1797623012,
 "21ce607bc0ca7ad6": 1797645946,
 "222c6d91e5e75a1b": 1797623012,
@@ -1358,6 +1239,7 @@
 "50a13d9c47794c89": 1797606512,
 "50af70d31e8242c2": 1797582146,
 "50c0fd7612713cf0": 1797687309,
+"50c82b3207781afa": 1797732602,
 "51f19651e5ed9701": 1797147898,
 "522e770a88eb0702": 1797391960,
 "524c8637a316ed98": 1797497394,
@@ -1417,6 +1299,7 @@
 "5e99f6aa8fc3280d": 1797687309,
 "5edc4fa108c7bce5": 1797635217,
 "5eebec513bab6d29": 1797635217,
+"5f13bfdeb89abd1b": 1797732602,
 "5f371cb8788c6f80": 1797722901,
 "5f46dcca45bb9bec": 1797635217,
 "5f4dff0468f147cd": 1797687309,
@@ -1442,6 +1325,7 @@
 "649493a620c191e8": 1797521169,
 "649df614404262a0": 1797537114,
 "64c643ace6d767c2": 1797321537,
+"655fadeef24fa626": 1797732602,
 "6571f58aca3c9e1a": 1797147898,
 "657e75befe1d228e": 1797474999,
 "65c82b65c9114e72": 1797606512,
@@ -1461,6 +1345,7 @@
 "68026a4d7fd1cc74": 1797623012,
 "681cc463d32d18b4": 1797432421,
 "683cd2ba5bd87867": 1797666013,
+"6864d83f9851978f": 1797732602,
 "688dfda51ade4bbc": 1797606512,
 "68a11690efc1d359": 1797497394,
 "68d64bca9598f5b5": 1797521169,
@@ -1668,6 +1553,7 @@
 "95fdab1814a69f55": 1797635217,
 "963c9b4846edb399": 1797702663,
 "96525b2f2bd1f506": 1797635217,
+"969218f42e88b07a": 1797732602,
 "96b0ae244ad70c81": 1797687309,
 "96d23e2b8a0de0e0": 1797635217,
 "96e2e053b036fc26": 1797606512,
@@ -1700,6 +1586,7 @@
 "9b6aebbf602f5aa9": 1797623012,
 "9b78aeeaca02ffc9": 1797687309,
 "9bec8c30b8d15881": 1797606512,
+"9c02ce4b8e619b76": 1797732602,
 "9c0c1a04bed032cc": 1797321537,
 "9c3bb8173592069b": 1797606512,
 "9c7435e4db605e8e": 1797582146,
