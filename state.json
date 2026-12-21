@@ -1,50 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Salam a Guterres: El Líbano necesita una fuerza internacional tras el fin de la misión de la FPNUL",
-"ts": 1797722901
-},
-{
-"title": "Jefe de la misión FPNUL: La ayuda humanitaria y la protección de los civiles son la prioridad para la próxima etapa",
-"ts": 1797722901
-},
-{
-"title": "El sur del Líbano se enfrenta a una nueva ecuación de seguridad tras finalizar la misión de la FPNUL",
-"ts": 1797722901
-},
-{
-"title": "Qubaisi advierte sobre la fase posterior a la FINUL... ¿acuerdos directos con Israel?",
-"ts": 1797722901
-},
-{
-"title": "La Armada alemana pone fin a su papel de 20 años en la FPNUL cuando la última fragata regresa a casa",
-"ts": 1797722901
-},
-{
-"title": "Candice Ardell a \"An-Nahar\": La situación en el sur del Líbano es muy tensa... y una escalada es posible en cualquier momento",
-"ts": 1797722901
-},
-{
-"title": "En el contexto de los bombardeos sionistas en el sur del Líbano: el Consejo de Seguridad toma nota de la retirada definitiva de la FPNUL",
-"ts": 1797722901
-},
-{
-"title": "Ministro del Líbano enfatiza la estabilidad en medio de la transición y las protestas de la FPNUL",
-"ts": 1797722901
-},
-{
-"title": "¿Qué escenario está más cerca de implementarse para el período posterior a la FPNUL?",
-"ts": 1797722901
-},
-{
-"title": "El partido está organizando una movilización hoy para sacar a flote la “legitimidad” faltante... Macron se dirige a Beirut tras un importante logro diplomático.",
-"ts": 1797722901
-},
-{
-"title": "La ONU fija un calendario para la retirada de la FPNUL del Líbano",
-"ts": 1797722901
-},
-{
 "title": "Amnesty International : Le départ de la FINUL, sans entité de remplacement, créerait un dangereux vide dans le sud du Liban",
 "ts": 1797732602
 },
@@ -359,6 +315,22 @@
 {
 "title": "Análisis de noticias... La salida de la FPNUL... ¿Se enfrenta el sur del Líbano a un vacío de seguridad?",
 "ts": 1797803354
+},
+{
+"title": "El ministro de Información, Paul Morcos, dijo a Al-Hadath: La reciente resolución del Consejo de Seguridad regula el estatus de la FPNUL.",
+"ts": 1797813975
+},
+{
+"title": "Macron se dirige al Líbano para una visita de campo a las fuerzas de la FPNUL",
+"ts": 1797813975
+},
+{
+"title": "Consejo de Seguridad aprueba retirada de 7,500 cascos azules en Líbano tras casi 50 años",
+"ts": 1797813975
+},
+{
+"title": "Retirada de la FPNUL: en el sur del Líbano ocupado, las fuerzas de paz suspendidas entre la salida y la misión",
+"ts": 1797813975
 }
 ],
 "diag": {
@@ -375,150 +347,6 @@
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1797675848,
-"msg_id": "1583840261082054788",
-"places": [
-"Marjayoun"
-],
-"sig": "Marjayoun|otro",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfcHkzZGNWbXE3amJjWWNlUERQVVk2UTJWcmRQZlY5ejUzc3FocFlHOTh2NlBFRWN2WllrNEF6Q0kzdFVqdWxyVExaNU1Vd0E2bUZyU1luM240Y3NUeTVR0gFkQVVfeXFMTUtRX0tsa2p3Ump2SGdDOUtoc1pvOVJKMEVZc0lHWWh3SzFqM21yNkwzRWdzOHJ4SmVRZVlka2dWb3pFdS00YUJfMzlSelJRNUVxZ0VCVERLY0pJVTcxYUF5XzdZbw?oc=5",
-"name": "IMLebanon (vía Google News)",
-"origin": "Vía Google News",
-"title": "Intenso vuelo de aviones militares sobre Marjayoun y el suburbio",
-"ts": 1797675848
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUHQxRmphb2VQVWJHVHUwdWlSZW96SU5MZ2hmY2t4Q0lXSk9YeEdYUTVHcGM0eVdyZ2xtRHVqZEN1LXdmNEplemMxdw?oc=5",
-"name": "Elsiyasa (vía Google News)",
-"origin": "Vía Google News",
-"title": "Globos térmicos sobre los pueblos de Marjayoun y continuos vuelos con drones sobre el suburbio",
-"ts": 1797676250
-}
-],
-"type": "otro",
-"un": false
-},
-{
-"body": "Agencia Nacional: Una nueva operación de peinado con ametralladoras en la localidad de Jiam\n https://x.com/LBCI_NEWS/status/2134251157648216322 \n19 de diciembre de 2026 a las 12:35",
-"first_ts": 1797680298,
-"msg_id": "1583840267272986639",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|disparos",
-"sources": [
-{
-"level": "B",
-"link": "https://t.me/LBCI_NEWS/329118",
-"name": "LBCI (Telegram)",
-"origin": "TV libanesa",
-"title": "Agencia Nacional: Una nueva operación de peinado con ametralladoras en la localidad de Jiam",
-"ts": 1797680298
-},
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/103512",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: El enemigo israelí lleva a cabo una nueva operación de barrido con ametralladoras en la localidad de Khiam",
-"ts": 1797680359
-},
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/355293",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "Agencia Nacional: El ejército israelí está llevando a cabo una operación de barrido con ametralladoras en la ciudad de Jiam.",
-"ts": 1797680546
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckk2R2RBLW1TaHdYNVYyQTVZMjV2dEwwWlRDWHFqMlRKSnRvd3drdjZqMmkwODNoVURMbnE5alF1NUFqbGJ6b0tqdEEteTNQNTN4VTNxcDlQaTlMSGx1R3J1WDNZaHRhcno5XzVaVVRaR1lBNnV2TjJSLU1QZzlkbTZLVUZYejBZMzNjYlI5S0l4Zw?oc=5",
-"name": "Libnanews (vía Google News)",
-"origin": "Vía Google News",
-"title": "Sur del Líbano: nuevos tiroteos en Jiam",
-"ts": 1797680460
-}
-],
-"type": "disparos",
-"un": false
-},
-{
-"body": "🚨 Una incursión militar dirigida a la ciudad de Nabatieh Al-Fawqa, distrito de Ali Al-Taher\n\n\n\n\n ____ \nCanal del sitio web de Bint Jbeil en WhatsApp\n https://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
-"first_ts": 1797681983,
-"msg_id": "1583840273333755906",
-"places": [
-"Nabatieh",
-"Bint Jbeil"
-],
-"sig": "Nabatieh|aereo",
-"sources": [
-{
-"level": "D",
-"link": "https://t.me/bintjbeilnews/203955",
-"name": "Bint Jbeil News (Telegram)",
-"origin": "Canal local del sur del Líbano",
-"title": "🚨 Una incursión militar dirigida a la ciudad de Nabatieh Al-Fawqa, distrito de Ali Al-Taher",
-"ts": 1797681983
-},
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/355301",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "Agencia Nacional: Una incursión israelí en las afueras del barrio de Al-Deir en Nabatieh Al-Fawqa",
-"ts": 1797683240
-},
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/103520",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: Aviones de combate enemigos lanzaron una incursión en las afueras del barrio de Al-Deir en Nabatieh Al-Fawqa",
-"ts": 1797683488
-},
-{
-"level": "B",
-"link": "https://t.me/NNA_Leb/225326",
-"name": "NNA (Telegram, canal no verificado)",
-"origin": "Agencia estatal libanesa",
-"title": "Redada en las afueras del barrio de Al-Deir en Nabatieh Al-Fawqa https://t.co/SoIXt8Iiz2",
-"ts": 1797683536
-},
-{
-"level": "C",
-"link": "https://t.me/lebanondebate/309851",
-"name": "Lebanon Debate (Telegram)",
-"origin": "Web libanesa de última hora",
-"title": "\"Agencia Nacional\": aviones de combate israelíes lanzaron un ataque en las afueras del barrio de Al-Deir en Nabatieh Al-Fawqa",
-"ts": 1797683571
-},
-{
-"level": "B",
-"link": "https://t.me/LBCI_NEWS/329123",
-"name": "LBCI (Telegram)",
-"origin": "TV libanesa",
-"title": "Agencia Nacional: Redada en las afueras del barrio de Al-Deir en Nabatieh Al-Fawqa",
-"ts": 1797683890
-},
-{
-"level": "C",
-"link": "https://t.me/lebanondebate/309854",
-"name": "Lebanon Debate (Telegram)",
-"origin": "Web libanesa de última hora",
-"title": "De Beit Yahoun a Nabatieh Al-Fawqa... se renuevan las incursiones israelíes",
-"ts": 1797684282
-}
-],
-"type": "aereo",
-"un": false
-},
 {
 "body": "Buenos días. Estas son las 5 noticias más destacadas hasta las 17:00, hora de Beirut. 1. París: La resolución del Consejo de Seguridad sobre la FPNUL es un primer paso hacia un proyecto francés de un sistema de seguridad multinacional. La Presidencia francesa consideró que la Resolución 2844, aprobada por el Consejo de Seguridad de la ONU el viernes, por iniciativa francesa, sobre la retirada ordenada de la FPNUL del sur del Líbano, constituye un primer paso hacia el establecimiento de un nuevo sistema de seguridad internacional para apoyar al Ejército libanés y permitir al Estado libanés ejercer su soberanía sobre todo su territorio. 2. ¿Qué competencias existen para abrir la carretera del vertedero de Costa Brava y qué...?",
 "first_ts": 1797692400,
@@ -785,12 +613,30 @@
 "un": true
 }
 ],
-"pending": [],
+"pending": [
+{
+"line": "• [El ministro de Información, Paul Morcos, dijo a Al-Hadath: La reciente resolución del Consejo de Seguridad regula el estatus de la FPNUL.](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IdlE0WWpRUkdiYVNMb081WUl1cnZITDZHZkprbkRTc0FQTU9jSjFrLWpxZXBEQ1ZGQWZ6b0xDbTFOSk91dE1sSlBMTQ?oc=5>)\n-# VDL NEWS (vía Google News) · fiabilidad ?",
+"ts": 1797813975
+},
+{
+"line": "• [Macron se dirige al Líbano para una visita de campo a las fuerzas de la FPNUL](<https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtTXRYeFFHOXRIMlBfTmxBRlFBemdVMUFCcG05c0N2WjY3QjdRVGNwbFNLbk40ODNWeXRKY1FIWGEweGFoSjdLS3RNbw?oc=5>)\n-# الوقائع الإخبارية (vía Google News) · fiabilidad ?",
+"ts": 1797813975
+},
+{
+"line": "• [Consejo de Seguridad aprueba retirada de 7,500 cascos azules en Líbano tras casi 50 años](<https://news.google.com/rss/articles/CBMitwFBVV95cUxNRVRrb2FTcWxjNUdtQ3dETWdFRGtUZURWeUFHY3d5ZzNSb01ZVmFnbXE3RVhjTENaZ25NbTVpSmZ1aFlSd1JWRjA2dGJVX3J6X2lpUVdjeU5kUVRFZWFZRTQ5Z0ZlY1J2TlNSWjZzZVFudkxZWnUyWkRvc013Y2JvZDFOMmJqUzRQdEIyM09BOW43Z1BMVFEwa09MbGVOa1pCZ0kzNHBjV21UY1VvbFdxMHlsdUZRc3c?oc=5>)\n-# Caribe Peninsular (vía Google News) · fiabilidad ?",
+"ts": 1797813975
+},
+{
+"line": "• [Retirada de la FPNUL: en el sur del Líbano ocupado, las fuerzas de paz suspendidas entre la salida y la misión](<https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnVPNXNlU0NfLXg0SkJDWjFidW5ycVI5WTN4YkhOOFdIdUVVc04zT1UwUi1KMjNpelBmZWZXZ0hsems2V0dFbEhlOHhia3ZMZTFITXJIMHNiMms0Yzd3dGpyU1hQWnRCRG5jNXhURXdGTEhZN290UUxQbElmUXhzNUFiNm4yRWJ2b1VsOHJKY1pTMVpuTUJYODVGMU1BcTZHM1Btc2hkWjFlbnBIYmZOS2xLZVFpYWo5UWtOc1YzRmxZTlA2S1p2X0ZZUlIxdWxTMFE?oc=5>)\n-# Magazine Pages Jaunes (vía Google News) · fiabilidad ?",
+"ts": 1797813975
+}
+],
 "seen": {
 "0009594cedfa3769": 1797582146,
 "0013f55f99f84fb3": 1797776014,
 "0031637720850c41": 1797391960,
 "00c9378b66c58644": 1797635217,
+"01054644c66e1b1a": 1797813975,
 "011cd2b8fe700c29": 1797321537,
 "01223a95b735aeea": 1797432421,
 "013da107ee0647cd": 1797606512,
@@ -798,6 +644,7 @@
 "01b28142d5730b17": 1797776014,
 "01c5fd5b1258469f": 1797687309,
 "02097ae274f79d88": 1797391960,
+"0221b43daf6bbeea": 1797813975,
 "02a60a8250e38b90": 1797606512,
 "02f5200476de023d": 1797432421,
 "035eb7ba168f99ea": 1797432421,
@@ -814,6 +661,7 @@
 "059a2d3316412d43": 1797560135,
 "05aa93cf52e2d60c": 1797521169,
 "05ea49ef2e7c35c5": 1797645946,
+"060185d276cbda72": 1797813975,
 "062486f5df283efc": 1797722901,
 "068581e49125cd42": 1797521169,
 "06a2176cd8aa47eb": 1797623012,
@@ -864,7 +712,6 @@
 "0eca23a4a90946b5": 1797459840,
 "0ee36be0d43b3b03": 1797623012,
 "0f29ebf38510a02e": 1797753609,
-"0f42392b0dd9c680": 1797203498,
 "0fb2ce11c5e16afa": 1797623012,
 "0fcac420d07ed869": 1797635217,
 "1040161931395094": 1797635217,
@@ -969,6 +816,7 @@
 "247fd8e467fb0706": 1797635217,
 "24b6197f770f8f8e": 1797635217,
 "24cfb1d274c60365": 1797391960,
+"24fb7a4da6ed8441": 1797813975,
 "25691239e5b1a1bb": 1797606512,
 "257c25faf46ff7a6": 1797635217,
 "25863dee079f7d84": 1797635217,
@@ -984,7 +832,6 @@
 "27fc3da219038bdd": 1797606512,
 "28156e7d4b5762f8": 1797391960,
 "2841d1c0543ca78d": 1797623012,
-"287c52ec88c3ce44": 1797203498,
 "28ab7c77968660b7": 1797687309,
 "28b9b939dc20a770": 1797623012,
 "295c7c87963a5db6": 1797702663,
@@ -1343,9 +1190,11 @@
 "67ae284a0a59354a": 1797623012,
 "67e51cb22345bd76": 1797497394,
 "68026a4d7fd1cc74": 1797623012,
+"6815a4d592106d18": 1797813975,
 "681cc463d32d18b4": 1797432421,
 "683cd2ba5bd87867": 1797666013,
 "6864d83f9851978f": 1797732602,
+"68842cade8f286c2": 1797813975,
 "688dfda51ade4bbc": 1797606512,
 "68a11690efc1d359": 1797497394,
 "68d64bca9598f5b5": 1797521169,
@@ -1362,6 +1211,7 @@
 "6a031ba542d84380": 1797606512,
 "6a0e2f34938f6e12": 1797776014,
 "6a766e61aeaa4f3d": 1797582146,
+"6aaf1bc60590d33c": 1797813975,
 "6ab43178b67cb194": 1797687309,
 "6b020bd84532bf5b": 1797391960,
 "6b164e8c38ca381c": 1797722901,
@@ -1431,6 +1281,8 @@
 "7b0c7d6b353b9110": 1797474999,
 "7b2f7526582b3844": 1797497394,
 "7b377be35393bdbe": 1797606512,
+"7b546de0c5a01a63": 1797813975,
+"7b77bba8594344a5": 1797813975,
 "7b7ec45202fd9d8e": 1797803354,
 "7b8ecf02f1234957": 1797537114,
 "7b94c3a6c65177bb": 1797606512,
@@ -1852,6 +1704,7 @@
 "c69aed7064dc9c70": 1797635217,
 "c7137443b301f95e": 1797537114,
 "c73886451539908d": 1797245049,
+"c7909166bc599fa8": 1797813975,
 "c86c72100b4b6925": 1797687309,
 "c876607d9476e9f0": 1797635217,
 "c8c41a6766e39063": 1797623012,
@@ -1943,7 +1796,6 @@
 "d8be1436f3673c25": 1797753609,
 "d8d71df1787d28bb": 1797391960,
 "d9165c3a1a20b59a": 1797666013,
-"d936ac728553090e": 1797203498,
 "d9bba525c000a8d9": 1797803354,
 "d9fd696c293efcb0": 1797582146,
 "da22fd8460acef10": 1797666013,
@@ -1954,6 +1806,7 @@
 "db5410cbad2a8a3b": 1797803354,
 "db769c979751b1df": 1797635217,
 "dbd54c8d26b06841": 1797391960,
+"dbe6de541640d90a": 1797813975,
 "dc76c19a6830e1b5": 1797560135,
 "dc7aeba9a35184bf": 1797623012,
 "dcab19a22931c34d": 1797712609,
@@ -2097,7 +1950,6 @@
 "f42adc190b3c6617": 1797702663,
 "f47a8ef0c6a5283c": 1797635217,
 "f47d0bb115e05809": 1797666013,
-"f487a540d99b8309": 1797203498,
 "f4cd82df5534781b": 1797666013,
 "f4ee7f445d3ab9cf": 1797623012,
 "f50f7a27eed14e12": 1797537114,
@@ -2119,7 +1971,6 @@
 "f9f310f68a895327": 1797623012,
 "fa0170d84b44ae04": 1797606512,
 "fa49716c50006eed": 1797549027,
-"fa50856ba43ecd39": 1797203498,
 "fa63adb8fcc981f4": 1797623012,
 "fa70b07f44a65076": 1797722901,
 "fa8ff69ad38e9afa": 1797549027,
