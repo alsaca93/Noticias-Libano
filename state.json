@@ -1,50 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Después de 49 años... La FPNUL abandona el sur del Líbano: ¿Quién se hará cargo de la misión tras el fin de la presencia internacional?",
-"ts": 1797834414
-},
-{
-"title": "Macron visita el Líbano el lunes e inspecciona la FPNUL antes de reunirse con los presidentes",
-"ts": 1797834414
-},
-{
-"title": "Última Navidad para los cristianos del sur del Líbano con los cascos azules de la ONU",
-"ts": 1797834414
-},
-{
-"title": "Macron elige el Líbano para las últimas Navidades de su gobierno... y el destino es el sur",
-"ts": 1797834414
-},
-{
-"title": "Una resolución de la ONU sin retirada israelí... ¿Quién garantiza el destino del sur después de la FPNUL?",
-"ts": 1797834414
-},
-{
-"title": "Fuerzas de paz en el Líbano: después de 48 años, la retirada de las tropas de la FPNUL es inminente",
-"ts": 1797834414
-},
-{
-"title": "El pueblo de Marjayoun recibe el año 2027 con ilusión y esperanza",
-"ts": 1797834414
-},
-{
-"title": "Macron en el Líbano: cena de Navidad con 700 soldados de la FPNUL, martes aún",
-"ts": 1797834414
-},
-{
-"title": "Macron estará en el Líbano el lunes para pasar la Navidad con el batallón de la FPNUL de su país #LBCINews https://t.co/njPunCxP8H",
-"ts": 1797834414
-},
-{
-"title": "Se espera que Macron esté en el Líbano para una visita navideña a las tropas francesas de la FPNUL",
-"ts": 1797834414
-},
-{
-"title": "Francia se enfrenta a la propuesta estadounidense-israelí... ¡la batalla por la fórmula post-FPNUL! | AlMada - Líbano y actualidad mundial",
-"ts": 1797834414
-},
-{
 "title": "¿La última Navidad con los Boinas Azules?... ¿Qué perderá el pueblo del Sur después de la FPNUL?",
 "ts": 1797868581
 },
@@ -571,11 +527,31 @@
 {
 "title": "Las advertencias rusas sobre una guerra civil en el Líbano continúan... ¿Y qué pasa con esto?",
 "ts": 1797910483
+},
+{
+"title": "Resolución 2844: Del “mantenimiento de la paz temporal” a la ingeniería de una estabilidad sostenible en el sur del Líbano",
+"ts": 1797936181
+},
+{
+"title": "Macron: Nuestra posición se basa en respetar la soberanía del Líbano, el monopolio estatal sobre las armas y la retirada del ejército israelí",
+"ts": 1797936181
+},
+{
+"title": "🔴 Aquí están los titulares de cobertura más destacados hasta las 12 del mediodía, hora de la capital de Beirut:",
+"ts": 1797936181
+},
+{
+"title": "¿Mohamed Mounir dona su villa al Ministerio de Cultura? Su testamento y el vídeo del hospital generaron polémica tras su muerte",
+"ts": 1797936181
 }
 ],
 "diag": {
 "fuentes_caidas": [
 "almarkazia",
+"gn_ar",
+"gn_en",
+"gn_es",
+"gn_fr",
 "lbci_ar",
 "lbci_en",
 "nna_ar",
@@ -587,67 +563,6 @@
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1797786001,
-"msg_id": "1584326972199145614",
-"places": [],
-"sig": "UNIFIL|artilleria",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMTJUc3Eydk1JY21qclNMTnBRMkhjWUlJbTcwM3I5bEpENzh0RTlnNnV2VVR3N3QxdUVualFrUWtOMGJSSlU1X0djUC1XVVhSbDRtM3NDMXViTE1fOU5zNzZrdU03RzRNWTVGVVRlUVpJUXNIQnhNR2hpUGFwc3dlX00wYlVBQ045aTZldm1PMlhDTEp3YVFFUlZpMjZEUVpNX1ItQ2xGbzVxbnVTallISlktY2hMaUM0dU14X0NjOC1EODQySTY0b3kyXzVMb3hGTzRNV1ZZRzA2bmNMQVNMV0ZsV2pGeUs2cHRzandHRW8xTVRFelE1UkRoRS1kM252VHUxblBNdVRWUlpY?oc=5",
-"name": "Le Parisien (vía Google News)",
-"origin": "Vía Google News",
-"title": "Cascos azules, bombardeos y abetos franceses: Macron en el sur del Líbano para su última Navidad con los soldados",
-"ts": 1797786001
-}
-],
-"type": "artilleria",
-"un": true
-},
-{
-"body": "Corresponsal de Debate en Líbano: El ejército israelí lleva a cabo una redada con ametralladoras hacia Ain Al-Samahiya en las afueras orientales de Zawtar.\n https://lbdb.co/914144",
-"first_ts": 1797798403,
-"msg_id": "1584326978817761424",
-"places": [
-"Zawtar"
-],
-"sig": "Zawtar|disparos",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/lebanondebate/310285",
-"name": "Lebanon Debate (Telegram)",
-"origin": "Web libanesa de última hora",
-"title": "Corresponsal de Debate en Líbano: El ejército israelí lleva a cabo una redada con ametralladoras hacia Ain Al-Samahiya en las afueras orientales de Zawtar.",
-"ts": 1797798403
-}
-],
-"type": "disparos",
-"un": false
-},
-{
-"body": "En una escena que resume la insistencia de los pueblos del sur por celebrar la vida a pesar de las crisis, el municipio de Qalaia, en el distrito de Marjayoun, encendió el árbol de Navidad, con la esperanza de que la estrella navideña trajera buenas noticias de paz y seguridad, y de que las familias se reunieran con el regreso de los ausentes y expatriados. En la celebración participaron la alcaldesa, Hanna Daher, el párroco, el padre Antonios Farah, varios sacerdotes, activistas municipales y sociales y representantes del batallón español que opera dentro de la fuerza de Naciones Unidas. La misión temporal en el Líbano, la FPNUL, junto con una multitud de residentes. La estrella navideña, Bishara, paz y seguridad. La celebración comenzó con el himno nacional libanés y un minuto de silencio en honor a las almas de los mártires del pueblo. La maestra de ceremonias de la ceremonia, Diala Saeed, habló sobre los significados de la Navidad y el mensaje de esperanza que conlleva, esperando que la estrella navideña sea un mensaje de paz y seguridad, que la alegría se difunda en los hogares, que las familias se reúnan con el regreso de los ausentes y expatriados, y que Qulaia y el Líbano pasen página del sufrimiento y la ansiedad. Un llamado a regresar y aferrarse a la tierra. Daher envió sus saludos a la gente de la ciudad y a todos los libaneses.",
-"first_ts": 1797800520,
-"msg_id": "1584326985138704467",
-"places": [
-"Qlayaa"
-],
-"sig": "Qlayaa|aereo",
-"sources": [
-{
-"level": "B",
-"link": "https://www.annahar.com/lebanon/376997/في-جنوب-لبنان-القليعة-تستقبل-الميلاد-بأنوار-الرجا-ودعوات-العودة",
-"name": "An-Nahar",
-"origin": "Diario libanés",
-"title": "En el sur del Líbano... Al-Qulaya recibe la Navidad con luces de esperanza y llama al regreso",
-"ts": 1797800520
-}
-],
-"type": "aereo",
-"un": true
-},
 {
 "body": "",
 "first_ts": 1797842101,
@@ -722,18 +637,78 @@
 ],
 "type": "otro",
 "un": true
+},
+{
+"body": "La Cámara de Operaciones de Comercio Marítimo del Reino Unido (UKMTO) informó hoy martes que un petrolero fue alcanzado el lunes por proyectiles desconocidos frente a las costas de Irak. El ataque se produjo a 32 millas náuticas de la costa de Al-Faw y a cientos de kilómetros del vital Estrecho de Ormuz, a través del cual Teherán ha trabajado para restringir el tráfico desde el estallido de la guerra en Oriente Medio. La autoridad británica explicó que el petrolero fue alcanzado el lunes en el lado derecho por proyectiles desconocidos, sin que se registraran víctimas. Esta es la quinta vez. Al menos un barco fue alcanzado en los últimos días frente a las costas iraquíes que dominan el Golfo, que constituye la única salida marítima del país y conduce al Estrecho de Ormuz. El gobierno iraquí informó anteriormente que la identidad del partido detrás de estos ataques aún no ha quedado clara. El Estrecho se ha convertido en el foco de enfrentamientos entre Teherán y Washington desde el estallido de la guerra en el Medio Oriente tras los ataques estadounidenses e israelíes contra Irán a finales de febrero. Desde el comienzo de la guerra, Teherán ha estado tratando de restringir la navegación a través del estrecho y obligar a los barcos a tomar un camino controlado y específico.",
+"first_ts": 1797929700,
+"msg_id": "1584884138966646910",
+"places": [
+"Metula (Israel)"
+],
+"sig": "Metula (Israel)|otro",
+"sources": [
+{
+"level": "B",
+"link": "https://www.annahar.com/arab-world/arabian-levant/377379/هيئة-بحرية-إصابة-ناقلة-بمقذوفين-قبالة-سواحل-العراق",
+"name": "An-Nahar",
+"origin": "Diario libanés",
+"title": "Autoridad Marítima: Un petrolero fue alcanzado por dos proyectiles frente a las costas de Irak",
+"ts": 1797929700
 }
 ],
-"pending": [],
+"type": "otro",
+"un": false
+},
+{
+"body": "Los tanques israelíes avanzaron hacia la carretera entre las localidades oriental y occidental de Zawtar, saboteando las carreteras y arrancando postes de electricidad.\n\n\n\n_ __ __\nCanal del sitio web de Bint Jbeil en WhatsApp\n https://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
+"first_ts": 1797931977,
+"msg_id": "1584884145971134576",
+"places": [
+"Zawtar",
+"Bint Jbeil"
+],
+"sig": "Zawtar|incursion",
+"sources": [
+{
+"level": "D",
+"link": "https://t.me/bintjbeilnews/204360",
+"name": "Bint Jbeil News (Telegram)",
+"origin": "Canal local del sur del Líbano",
+"title": "Los tanques israelíes avanzaron hacia la carretera entre las localidades oriental y occidental de Zawtar, saboteando las carreteras y arrancando postes de electricidad.",
+"ts": 1797931977
+}
+],
+"type": "incursion",
+"un": false
+}
+],
+"pending": [
+{
+"line": "• [Resolución 2844: Del “mantenimiento de la paz temporal” a la ingeniería de una estabilidad sostenible en el sur del Líbano](<https://www.annahar.com/articles/voices/377361/القرار-2844-من-حفظ-السلام-الموقت-إلى-هندسة-الاستقرار-المستدام-في-جنوب-لبنان>)\n-# An-Nahar · fiabilidad B",
+"ts": 1797936181
+},
+{
+"line": "• [Macron: Nuestra posición se basa en respetar la soberanía del Líbano, el monopolio estatal sobre las armas y la retirada del ejército israelí](<https://www.annahar.com/lebanon/377404/ماكرون-موقفنا-يقوم-على-احترام-سيادة-لبنان-واحتكار-الدولة-للسلاح-وانسحاب-الجيش-الإسرائيلي>)\n-# An-Nahar · fiabilidad B",
+"ts": 1797936181
+},
+{
+"line": "• [🔴 Aquí están los titulares de cobertura más destacados hasta las 12 del mediodía, hora de la capital de Beirut:](<https://t.me/alakhbar_news/103824>)\n-# Al Akhbar (Telegram) · fiabilidad C",
+"ts": 1797936181
+},
+{
+"line": "• [¿Mohamed Mounir dona su villa al Ministerio de Cultura? Su testamento y el vídeo del hospital generaron polémica tras su muerte](<https://www.aljadeed.tv/entertainment/%d9%81%d9%86/600321/%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%86%d9%8a%d8%b1-%d9%8a%d8%aa%d8%a8%d8%b1%d8%b9-%d8%a8%d9%81%d9%8a%d9%84%d8%aa%d9%87-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9%d8%9f-%d9%88%d8%b5%d9%8a%d8%aa%d9%87-%d9%88%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d9%8a%d8%ab%d9%8a%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%a8%d8%b9%d8%af-%d9%88%d9%81%d8%a7%d8%aa%d9%87/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss>)\n-# Al Jadeed · fiabilidad B · Metula (Israel), 11,3 km al S",
+"ts": 1797936181
+}
+],
 "seen": {
 "0009594cedfa3769": 1797582146,
 "0013f55f99f84fb3": 1797776014,
 "0031637720850c41": 1797391960,
 "00390a2edf6b1519": 1797893376,
+"00648a2fa4b42b28": 1797936181,
 "00affe0be175ed4a": 1797910483,
 "00c9378b66c58644": 1797635217,
 "01054644c66e1b1a": 1797813975,
-"011cd2b8fe700c29": 1797321537,
 "01223a95b735aeea": 1797432421,
 "0126daccea8d011b": 1797868581,
 "013da107ee0647cd": 1797606512,
@@ -810,7 +785,6 @@
 "0d225643948e3037": 1797868581,
 "0dc14b0e6a76510b": 1797537114,
 "0e1108a984c95a8e": 1797893376,
-"0e19b5d42a4e711c": 1797321537,
 "0e254f51d06a0a29": 1797623012,
 "0e2998d1ba0427ea": 1797497394,
 "0e592211cf437a3b": 1797893376,
@@ -908,8 +882,6 @@
 "1f96e3ea2202b599": 1797791029,
 "1fb38056d837eaaf": 1797635217,
 "1fd08b639566860d": 1797623012,
-"1fd41b623b1a6b68": 1797321537,
-"1fe4e2ff50f24a9b": 1797321537,
 "1fe7e622e95df0da": 1797623012,
 "1ff3125e8551abd9": 1797687309,
 "202ddd5842eb62ff": 1797582146,
@@ -973,12 +945,10 @@
 "2986ddf74389c0ba": 1797549027,
 "29bf7c2f441cb9c5": 1797391960,
 "29efb94e1f0f2205": 1797712609,
-"29f061510aab7e17": 1797321537,
 "2a1655126ce6cc41": 1797868581,
 "2a2226787875401b": 1797702663,
 "2a264d3b125ede55": 1797687309,
 "2a37513f68727253": 1797391960,
-"2a6ace9dffb29804": 1797321537,
 "2a888ed497fba072": 1797623012,
 "2aad1ff4a0eb150c": 1797803354,
 "2ade539533f42c32": 1797868581,
@@ -1038,10 +1008,10 @@
 "32100ca21c236fdb": 1797868581,
 "323b6be5ebc889fb": 1797868581,
 "324c0e4f3eaddae1": 1797549027,
-"329c36c04aa1e095": 1797321537,
 "32c1aa3a44c99d52": 1797391960,
 "32f11969224edef9": 1797702663,
 "32f7908ed08cf0da": 1797521169,
+"33027b0e486220ab": 1797936181,
 "3314bc62b86ea528": 1797893376,
 "3317c07443042112": 1797687309,
 "331f923fc0f28987": 1797645946,
@@ -1120,7 +1090,6 @@
 "3bd08791f57ab74b": 1797803354,
 "3bdd36c4373e66d4": 1797432421,
 "3be63872eea99999": 1797623012,
-"3be8f32ab8e7c8bc": 1797321537,
 "3c9fb8fc73dfc9ed": 1797623012,
 "3cbf9d82e1d60820": 1797497394,
 "3cc9eb30ac551362": 1797432421,
@@ -1176,6 +1145,7 @@
 "447a8927d6b0cd45": 1797582146,
 "448b4c5734f7ddb1": 1797803354,
 "449354cb2fbcb850": 1797606512,
+"44e83795940949f7": 1797936181,
 "44e9288df301c732": 1797687309,
 "44f4d6f4a5bb4bb0": 1797753609,
 "45007665f01b4610": 1797722901,
@@ -1220,6 +1190,7 @@
 "4a411d911d41c619": 1797623012,
 "4a908988837d5b02": 1797459840,
 "4ae87e8c0e86aaf9": 1797687309,
+"4b91780d09949ed7": 1797936181,
 "4b99f273ae1cdfbb": 1797606512,
 "4ba54d818ca82a36": 1797666013,
 "4bc25d595a610ca4": 1797834414,
@@ -1310,7 +1281,6 @@
 "5ad681000f4e913a": 1797868581,
 "5afcba8b758734da": 1797606512,
 "5b0d8a7d1a6953bb": 1797666013,
-"5b2bda889ceddd68": 1797321537,
 "5b3e28bbc1b3f170": 1797893376,
 "5b5cf7d6a32c32f7": 1797702663,
 "5ba885e380d10528": 1797868581,
@@ -1360,7 +1330,6 @@
 "626b7f07908ca57e": 1797868581,
 "62a7aadffc379b64": 1797687309,
 "62a9a4d198d33a0f": 1797893376,
-"62f278c99c2183b6": 1797321537,
 "6311158b23905841": 1797432421,
 "63ccd41e0fb5a9b4": 1797521169,
 "63eb9bf129de9c45": 1797497394,
@@ -1371,7 +1340,6 @@
 "649493a620c191e8": 1797521169,
 "6497cefca7b09f60": 1797868581,
 "649df614404262a0": 1797537114,
-"64c643ace6d767c2": 1797321537,
 "64e3d6f0bd1c51ee": 1797776014,
 "651caa3ca0fd5e55": 1797791029,
 "653846f8599ab39c": 1797803354,
@@ -1382,8 +1350,6 @@
 "65ccd089a6d7ba7f": 1797623012,
 "65fa6b9ba215fd7b": 1797497394,
 "65ffcd23e3b8e328": 1797521169,
-"662a731913d4edcf": 1797321537,
-"66347e10278f2c4b": 1797321537,
 "6651b70f44087570": 1797868581,
 "6678f7d7a9de33c4": 1797635217,
 "6681f2008ebf9441": 1797521169,
@@ -1432,7 +1398,6 @@
 "6c097f085436fc26": 1797606512,
 "6c1d8ca1008a78f1": 1797549027,
 "6c322e050b19b604": 1797702663,
-"6c77073a91526a12": 1797321537,
 "6cde68f183bdfd58": 1797459840,
 "6ce0941155e1208e": 1797623012,
 "6d183932606c8e78": 1797391960,
@@ -1453,7 +1418,6 @@
 "710beb4f85e21371": 1797893376,
 "71195eb91c37b540": 1797868581,
 "7163f4e7436060e7": 1797868581,
-"71b23faea5db1396": 1797321537,
 "7295072f4c204af6": 1797606512,
 "72ffbda9dca60a44": 1797702663,
 "734c2fe68e5a7ff1": 1797910483,
@@ -1534,6 +1498,7 @@
 "7f5ff03a9bc9a2f5": 1797687309,
 "7fc09371dafcf7d7": 1797910483,
 "7fd756ad61536f4f": 1797666013,
+"802c7e7b19bf9490": 1797936181,
 "80423c3d384792fb": 1797803354,
 "8063976c94773592": 1797910483,
 "8110df3504bd8eb5": 1797497394,
@@ -1565,6 +1530,7 @@
 "853efe43bc8a50ff": 1797776014,
 "8569b723f1db31eb": 1797606512,
 "85b7a114654d293a": 1797893376,
+"85d164132492fee9": 1797936181,
 "85e870331bb6c1c8": 1797623012,
 "861f2267d17b0c6c": 1797687309,
 "8620ba2b69c49738": 1797521169,
@@ -1609,7 +1575,6 @@
 "8d56bb6df27fdc98": 1797391960,
 "8d570e3e21057346": 1797623012,
 "8d77a3a6104dec8c": 1797623012,
-"8de059ab27da3424": 1797321537,
 "8df2e10c16702175": 1797868581,
 "8df73acb02e9a37d": 1797666013,
 "8dfa38a000df8ae1": 1797606512,
@@ -1629,7 +1594,6 @@
 "90400671bf95d036": 1797606512,
 "90414b63197287fb": 1797623012,
 "904c3679eb051ce5": 1797391960,
-"90646a72e756d13d": 1797321537,
 "90afbc81a3c7c7fe": 1797702663,
 "90c25c62886e4a62": 1797687309,
 "90ccacd0a0d47cdc": 1797623012,
@@ -1638,10 +1602,10 @@
 "91338a7c41f82c5b": 1797623012,
 "91520fb73d87f787": 1797623012,
 "9156ac5319e153b5": 1797549027,
-"91737c73f6a11275": 1797321537,
 "917911f2212162be": 1797893376,
 "91988aaf894142de": 1797623012,
 "92065e2c52f3baae": 1797753609,
+"92257741a3a264ba": 1797936181,
 "922ed92cec6112b2": 1797623012,
 "926a695554e14093": 1797803354,
 "927c803fc044ee49": 1797623012,
@@ -1702,7 +1666,6 @@
 "998e6e79237da036": 1797560135,
 "9993daaf727cf7b1": 1797623012,
 "99f136a4e9f0d253": 1797776014,
-"9a23fe1ec20aa48b": 1797321537,
 "9a3fa7dafbe05eb3": 1797868581,
 "9a9761c41681bcef": 1797687309,
 "9abf3c7f3e3a89cd": 1797702663,
@@ -1715,7 +1678,6 @@
 "9bec8c30b8d15881": 1797606512,
 "9bfeac2720e5dee2": 1797753609,
 "9c02ce4b8e619b76": 1797732602,
-"9c0c1a04bed032cc": 1797321537,
 "9c3161c7cc6f1634": 1797910483,
 "9c3bb8173592069b": 1797606512,
 "9c7435e4db605e8e": 1797582146,
@@ -1735,7 +1697,6 @@
 "9d8e4885cebcc6b3": 1797623012,
 "9d960c267fe5ca2e": 1797803354,
 "9daab9e062af7ce2": 1797606512,
-"9df3fefed5a44f71": 1797321537,
 "9e2564f3ef276c94": 1797623012,
 "9ec1bae6e1dec730": 1797623012,
 "9eddbdf3bab5f028": 1797753609,
@@ -1759,6 +1720,7 @@
 "a14ad76276dfdb7a": 1797623012,
 "a16fc6956cb7093c": 1797893376,
 "a18c1175501ba48c": 1797606512,
+"a1928c62e6e5bd2e": 1797936181,
 "a19719593ea390e1": 1797893376,
 "a25bcc5895e924bb": 1797391960,
 "a262c4f5eab8d1e8": 1797868581,
@@ -1848,7 +1810,6 @@
 "b033f547efc09e8f": 1797391960,
 "b0386a3e6d424452": 1797893376,
 "b0ed7be4b16aa463": 1797606512,
-"b130806e0c7826a5": 1797321537,
 "b187f9d0d0361556": 1797702663,
 "b18f4fd9d50e0aa1": 1797459840,
 "b194f1410e830e73": 1797623012,
@@ -1898,19 +1859,16 @@
 "b7052548202cdd14": 1797893376,
 "b713b5ce8dc23909": 1797623012,
 "b720a6dbacf3e03b": 1797606512,
-"b72a694b6cc4a4b1": 1797321537,
 "b75a035fadf4e3fa": 1797893376,
 "b7611f72d39b8c03": 1797432421,
 "b76fb813cb9b6ef3": 1797606512,
 "b77b85f1e50efede": 1797391960,
 "b7a57f5d149c0ac6": 1797687309,
-"b7afe3ddb707609d": 1797321537,
 "b7b7910df66e2e33": 1797868581,
 "b8028fab4627679b": 1797521169,
 "b82aa1f8e3f971c1": 1797549027,
 "b849da606a41b826": 1797834414,
 "b85a46d6a6dc036e": 1797753609,
-"b8f7d968695a9afc": 1797321537,
 "b904e9a4fa33a529": 1797582146,
 "b949faf2d5b60c24": 1797702663,
 "b9689fe958c7c7d7": 1797635217,
@@ -1919,7 +1877,6 @@
 "b9f8d04ffb0ef126": 1797776014,
 "b9ff4a3a825143ec": 1797582146,
 "ba50386b3ea31851": 1797635217,
-"ba5382b70c7bfbf2": 1797321537,
 "ba82cb9090a3855a": 1797391960,
 "bacd715371c2ad48": 1797459840,
 "bad37d74c44fa59a": 1797623012,
@@ -1965,12 +1922,12 @@
 "c065ae9b02a561f5": 1797868581,
 "c06e6fd626704b1e": 1797623012,
 "c0cad1f267bcf73e": 1797893376,
+"c10f2d28c72d004e": 1797936181,
 "c1613b0a64697447": 1797623012,
 "c18f7977b52e1a7c": 1797623012,
 "c19ca91cd9d3675b": 1797712609,
 "c1aa77d3a7d0819d": 1797893376,
 "c20bc794d168be34": 1797645946,
-"c212bc51e844e0f2": 1797321537,
 "c223d6b9a5eddc21": 1797432421,
 "c227fa4c6cd73d4d": 1797702663,
 "c23ff7d27bec1d65": 1797893376,
@@ -1978,7 +1935,6 @@
 "c25088eef70072a6": 1797623012,
 "c26f081238695a96": 1797635217,
 "c273f0dead399808": 1797666013,
-"c2923fe74f1b7c34": 1797321537,
 "c2bf3549a74ff5fb": 1797623012,
 "c2c33d2e89050dcb": 1797645946,
 "c2e9cc1026413b83": 1797606512,
@@ -1989,7 +1945,6 @@
 "c35753cdf22f1790": 1797459840,
 "c374106bb1432539": 1797893376,
 "c3844d7109bc26d2": 1797635217,
-"c3a3f7111cb9f43c": 1797321537,
 "c3e4e725a4578e2f": 1797549027,
 "c432f9d425aa0409": 1797910483,
 "c45bc64956332f5e": 1797635217,
@@ -2071,6 +2026,7 @@
 "d103da6cb132c01e": 1797521169,
 "d133b9c541dad057": 1797868581,
 "d1369b2e4dbf0cf4": 1797391960,
+"d13cda5197e4be3a": 1797936181,
 "d1747670a3c2c7d0": 1797391960,
 "d179ea81eec60d31": 1797834414,
 "d1f4aa181e0a843b": 1797893376,
@@ -2093,7 +2049,6 @@
 "d3bc579e81d468ad": 1797606512,
 "d3ed4d34f46b55e4": 1797391960,
 "d3f23c91d14670d8": 1797893376,
-"d408e1db0aa28ea7": 1797321537,
 "d40e464db54abf4d": 1797712609,
 "d4322ba646d2ac9f": 1797606512,
 "d459040383c0f162": 1797459840,
@@ -2102,8 +2057,8 @@
 "d49d1c0c1ee7e893": 1797623012,
 "d50bee1acdae9647": 1797868581,
 "d51ae72fa3515229": 1797893376,
+"d51cb5ee922175e4": 1797936181,
 "d52eb8296bcf8dda": 1797623012,
-"d5567e06ca1dff78": 1797321537,
 "d5d2187512d50036": 1797635217,
 "d5d6d2db63590beb": 1797687309,
 "d5ec84a24d889ab3": 1797645946,
@@ -2186,7 +2141,6 @@
 "e18ebf2e3d5758c8": 1797623012,
 "e1d33ca3229a0c57": 1797549027,
 "e206754e8b55cbf4": 1797459840,
-"e2608e714ca47cab": 1797321537,
 "e2d522e647bfd9a6": 1797623012,
 "e2d91eef51ffed86": 1797549027,
 "e2f3c6ddd6f4fa88": 1797459840,
@@ -2195,7 +2149,6 @@
 "e316cfd1a664de00": 1797776014,
 "e3173c1cf8f14c1f": 1797606512,
 "e387c9ba40052145": 1797776014,
-"e38be51aa68b172e": 1797321537,
 "e393bebf96ff3601": 1797521169,
 "e39e148bc23ce2a6": 1797893376,
 "e3a376b9c3cbd478": 1797623012,
@@ -2208,7 +2161,6 @@
 "e50ff02d95b21e83": 1797623012,
 "e51c1a949d0786be": 1797666013,
 "e52523571152a733": 1797893376,
-"e52cf5da11ba3bfb": 1797321537,
 "e5742b54cd9b957f": 1797635217,
 "e57e89a30a78986e": 1797582146,
 "e58bda7000a08b8a": 1797432421,
@@ -2247,7 +2199,6 @@
 "e9845ac492ae0ef0": 1797623012,
 "e9b20c0e177f6692": 1797687309,
 "e9b6cf8e6da6a164": 1797893376,
-"ea063a4285e4323b": 1797321537,
 "ea41525f76d6c74a": 1797582146,
 "ea6156bc94d69016": 1797834414,
 "ea8181d27864b79e": 1797893376,
@@ -2277,9 +2228,9 @@
 "ee4be3f21432785e": 1797753609,
 "ee8d57f3d3f9c40e": 1797537114,
 "eea26a5e89e4969f": 1797791029,
-"eeb566dd54f0ff11": 1797321537,
 "ef1ca47d428fad94": 1797722901,
 "ef39b3caf0b7c6fb": 1797391960,
+"ef630d029cf7a2cf": 1797936181,
 "ef8d94afc29f071b": 1797868581,
 "eff6b10670187fd1": 1797893376,
 "f053e4efa8a8c0a4": 1797623012,
@@ -2312,7 +2263,6 @@
 "f3a4ce77a4ee3b1e": 1797868581,
 "f3acc258c0a41ce3": 1797791029,
 "f3b22a2a80284661": 1797666013,
-"f3c04f4e299b82bd": 1797321537,
 "f40a2c0fd0f120f8": 1797459840,
 "f42adc190b3c6617": 1797702663,
 "f47a8ef0c6a5283c": 1797635217,
