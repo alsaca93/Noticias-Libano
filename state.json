@@ -607,11 +607,27 @@
 {
 "title": "Apoyar al ejército y evitar un vacío de seguridad. Aoun y Macron debaten la fase post-FPNUL",
 "ts": 1797961301
+},
+{
+"title": "Macron en Baabda... ¿Qué papel tiene Francia en la fase post-FPNUL? #LBCINoticias @petraabouhaidar https://t.co/2VoeffrBrU",
+"ts": 1797978476
+},
+{
+"title": "El enemigo israelí ataca Kafr Tibnit https://t.co/JCdT3FITNG",
+"ts": 1797978476
+},
+{
+"title": "Las vacilaciones continuas de la acusación acompañan a la publicación de los hechos. “Adiós” de Macron: No limitar las armas presagia una guerra civil.",
+"ts": 1797978476
 }
 ],
 "diag": {
 "fuentes_caidas": [
 "almarkazia",
+"gn_ar",
+"gn_en",
+"gn_es",
+"gn_fr",
 "lbci_ar",
 "lbci_en",
 "nna_ar",
@@ -623,46 +639,6 @@
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1797842101,
-"msg_id": "1584600486915477546",
-"places": [],
-"sig": "UNIFIL|disparos",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSy1pd3NUNlE3cTF3VnU0MmdBUGhRaGxtS3g2WTZ6NmlVQnhYR1o4VG1mQ0dtWDMxbklyS0FzODU2R1JjMjZ0SE9GTFo5NEVMUFZ2ZV92UGM3YzZZdnVmX0hWQ2hLUmZwazR5RFdUY1hYV08yYWRDWUR2b19qbXR3UVBKSFRiN2dJZEJnazJxWTRPY0IzWHJjUS1XZ0kzUHJxdGVmVkk0d3daTzgxaVMydF8tT1pOYjBaQ0ZUSQ?oc=5",
-"name": "Daily Beirut (vía Google News)",
-"origin": "Vía Google News",
-"title": "Regalo de la FPNUL española a Kfarhama: camión de bomberos y gimnasio",
-"ts": 1797842101
-}
-],
-"type": "disparos",
-"un": true
-},
-{
-"body": "",
-"first_ts": 1797845437,
-"msg_id": "1584600494616215555",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|disparos",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPMkVIei04a3hCcVd3VVFRTXBTamlZRUc2UVhZd1FMWm5wWENhdlYzY1ByUm5NcjFsZWtOakdpcGtOTWFqeGp6VDVvTXNxWWxXOWN0NThacng4bV94?oc=5",
-"name": "الوطن (vía Google News)",
-"origin": "Vía Google News",
-"title": "Últimas noticias del Líbano: La ocupación israelí continúa su escalada en el sur y arrasa con armas la ciudad de Jiam",
-"ts": 1797845437
-}
-],
-"type": "disparos",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1797851580,
@@ -769,9 +745,43 @@
 ],
 "type": "explosion",
 "un": false
+},
+{
+"body": "",
+"first_ts": 1797967704,
+"msg_id": "1585061545174499373",
+"places": [
+"Kfar Tebnit"
+],
+"sig": "Kfar Tebnit|aereo",
+"sources": [
+{
+"level": "C",
+"link": "https://t.me/alakhbar_news/103891",
+"name": "Al Akhbar (Telegram)",
+"origin": "Diario libanés afín a Hezbolá",
+"title": "“Agencia Nacional”: una incursión israelí tuvo como objetivo la ciudad de Kafr Tibnit",
+"ts": 1797967704
 }
 ],
-"pending": [],
+"type": "aereo",
+"un": false
+}
+],
+"pending": [
+{
+"line": "• [Macron en Baabda... ¿Qué papel tiene Francia en la fase post-FPNUL? #LBCINoticias @petraabouhaidar https://t.co/2VoeffrBrU](<https://t.me/LBCI_NEWS/329594>)\n-# LBCI (Telegram) · fiabilidad B",
+"ts": 1797978476
+},
+{
+"line": "• [El enemigo israelí ataca Kafr Tibnit https://t.co/JCdT3FITNG](<https://t.me/NNA_Leb/225450>)\n-# NNA (Telegram, canal no verificado) · fiabilidad B · Kfar Tebnit, 10,1 km al O",
+"ts": 1797978476
+},
+{
+"line": "• [Las vacilaciones continuas de la acusación acompañan a la publicación de los hechos. “Adiós” de Macron: No limitar las armas presagia una guerra civil](<https://www.annahar.com/lebanon/377552/ترددات-متدحرجة-للقرار-الاتهامي-تواكب-نشر-الوقائع-ماكرون-مودعا-عدم-حصر-السلاح-ينذر-بحرب-أهلية>)\n-# An-Nahar · fiabilidad B",
+"ts": 1797978476
+}
+],
 "seen": {
 "0009594cedfa3769": 1797582146,
 "0013f55f99f84fb3": 1797776014,
@@ -885,6 +895,7 @@
 "11835fed3cf50bf4": 1797712609,
 "11a87e7a8a658115": 1797623012,
 "122531525ad158a4": 1797776014,
+"125e8cf08d3e609e": 1797978476,
 "126919099eff91c0": 1797687309,
 "12a3b51f3e16aaa4": 1797606512,
 "12a79e6680aa4ba5": 1797868581,
@@ -954,6 +965,7 @@
 "1ce49512f578a615": 1797635217,
 "1d188df0a8790738": 1797961301,
 "1d90844ae4c0774c": 1797582146,
+"1dbff2b46d0d7dfa": 1797978476,
 "1e27f8edfa670724": 1797623012,
 "1e49d5c540da6fd3": 1797868581,
 "1ebd86a6001c8902": 1797606512,
@@ -1023,6 +1035,7 @@
 "28156e7d4b5762f8": 1797391960,
 "282b140eaf30b296": 1797868581,
 "2841d1c0543ca78d": 1797623012,
+"2863af0c1fd3b3a6": 1797978476,
 "28ab7c77968660b7": 1797687309,
 "28b9b939dc20a770": 1797623012,
 "28f10a0bc6ff2e41": 1797910483,
@@ -1032,6 +1045,7 @@
 "2983fb4ff6ecafdb": 1797776014,
 "2986ddf74389c0ba": 1797549027,
 "29bf7c2f441cb9c5": 1797391960,
+"29d00caa58bb83fa": 1797978476,
 "29ddde08ed52b8d4": 1797961301,
 "29efb94e1f0f2205": 1797712609,
 "2a1655126ce6cc41": 1797868581,
@@ -1791,6 +1805,7 @@
 "9827a31cdcaa63a7": 1797623012,
 "984fac28ce3277a7": 1797687309,
 "985827d1cb1c4d23": 1797432421,
+"98706e7024404cbd": 1797978476,
 "9875fa08a5f7a249": 1797560135,
 "9880f212cb4d8e92": 1797868581,
 "98ab824e44302a48": 1797893376,
@@ -2027,6 +2042,7 @@
 "b82aa1f8e3f971c1": 1797549027,
 "b849da606a41b826": 1797834414,
 "b85a46d6a6dc036e": 1797753609,
+"b8cc6ee4b58ddee7": 1797978476,
 "b904e9a4fa33a529": 1797582146,
 "b949faf2d5b60c24": 1797702663,
 "b9689fe958c7c7d7": 1797635217,
@@ -2104,6 +2120,7 @@
 "c2efda0c695d6e06": 1797893376,
 "c318fec04635f03c": 1797791029,
 "c3224e9e466becc0": 1797623012,
+"c3297724a4940d34": 1797978476,
 "c330793470bba2d8": 1797582146,
 "c35753cdf22f1790": 1797459840,
 "c36c81e372ecaf12": 1797961301,
@@ -2203,6 +2220,7 @@
 "d17227d02a2ddee9": 1797961301,
 "d1747670a3c2c7d0": 1797391960,
 "d179ea81eec60d31": 1797834414,
+"d1e12092e78237f8": 1797978476,
 "d1f4aa181e0a843b": 1797893376,
 "d20cc7c056d27de7": 1797606512,
 "d2183dafe36bc614": 1797893376,
@@ -2279,6 +2297,7 @@
 "db3a69b9bb5f391e": 1797834414,
 "db5410cbad2a8a3b": 1797803354,
 "db769c979751b1df": 1797635217,
+"db8eda0c0c236dff": 1797978476,
 "dbd54c8d26b06841": 1797391960,
 "dbe6de541640d90a": 1797813975,
 "dc76c19a6830e1b5": 1797560135,
@@ -2486,6 +2505,7 @@
 "f9b661b9f9da0b1f": 1797582146,
 "f9f264f74798311c": 1797893376,
 "f9f310f68a895327": 1797623012,
+"f9f52fb90c103efa": 1797978476,
 "fa0170d84b44ae04": 1797606512,
 "fa49716c50006eed": 1797549027,
 "fa63adb8fcc981f4": 1797623012,
