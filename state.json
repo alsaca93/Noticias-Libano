@@ -1,102 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Macron: Apoyamos el regreso de los residentes al sur del Líbano y las fuerzas de la FPNUL se retirarán gradualmente a cambio de que el ejército libanés asuma sus posiciones.",
-"ts": 1797993823
-},
-{
-"title": "Macron: Lucharemos por la supervivencia de la FPNUL y apoyaremos al ejército libanés · Shams",
-"ts": 1797993823
-},
-{
-"title": "Macron describe el plan post-Unifil para el Líbano en una reunión con Aoun",
-"ts": 1797993823
-},
-{
-"title": "Conocimiento | Documentos | Resolución del Consejo de Seguridad No. 2844 de 2026 sobre la fuerza FPNUL en el Líbano",
-"ts": 1797993823
-},
-{
-"title": "Presidente francés: Estamos trabajando para ampliar el mandato de la FPNUL y continuar sus misiones en el sur del Líbano",
-"ts": 1797993823
-},
-{
-"title": "La Casa Blanca: Las fuerzas de la FPNUL han fracasado durante más de 50 años en mantener la paz en el Líbano",
-"ts": 1797993823
-},
-{
-"title": "Actualización a las 20:00 horas: Macron defiende su historial en el Líbano y describe la situación post-FPNUL; Eisenkot contra Trump; Hezbolá bloquea el Anillo y Béchara el-Khoury",
-"ts": 1797993823
-},
-{
-"title": "Después de \"FPNUL\"... Salam define las prioridades del Líbano ante Macron",
-"ts": 1797993823
-},
-{
-"title": "Macron y Aoun discuten planes de seguridad después de la retirada de la FPNUL: cómo lo formularon 11 medios",
-"ts": 1797993823
-},
-{
-"title": "La llamada de 35 minutos entre Berri y Macron: ¿Qué pasa con la retirada israelí y la FPNUL?",
-"ts": 1797993823
-},
-{
-"title": "Resumen de la noche: Macron defiende su historial en el Líbano y esboza el futuro posterior a la FPNUL; Eisenkot se encuentra con Trump; Hezbollah bloquea Ring y Beshara al-Khoury",
-"ts": 1797993823
-},
-{
-"title": "Macron apuesta por mantener la presencia francesa en el Líbano después de la retirada de los cascos azules",
-"ts": 1797993823
-},
-{
-"title": "Washington critica la actuación de la FPNUL y pide transferir la seguridad en el sur del Líbano al ejército nacional",
-"ts": 1797993823
-},
-{
-"title": "J.Post: Renovación del mandato de la FPNUL en el Líbano",
-"ts": 1797993823
-},
-{
-"title": "Macron analiza el futuro de la FPNUL con Salam y Berri",
-"ts": 1797993823
-},
-{
-"title": "Francia propone una misión multinacional para apoyar al ejército libanés tras el fin de la misión de la FPNUL Shams",
-"ts": 1797993823
-},
-{
-"title": "Macron discute con Eisenkot la retirada gradual de la FPNUL del sur del Líbano",
-"ts": 1797993823
-},
-{
-"title": "Mientras comienza la cuenta atrás para la retirada de la FPNUL, Macron pide una fuerza alternativa para apoyar al ejército libanés",
-"ts": 1797993823
-},
-{
-"title": "Macron mira al Líbano como una alternativa a las fuerzas de la FPNUL",
-"ts": 1797993823
-},
-{
-"title": "¿Qué viene después de la FPNUL? Macron y Aoun abordan el próximo capítulo de seguridad del Líbano",
-"ts": 1797993823
-},
-{
-"title": "Puerto de Beirut, tensiones y post-FPNUL | Lo imprescindible a medianoche",
-"ts": 1797993823
-},
-{
-"title": "¿Qué pasa tras la salida de UNIFIL y la resolución del Consejo de Seguridad... y cuál es el mapa de posiciones?",
-"ts": 1797993823
-},
-{
-"title": "Macron aborda con el presidente libanés el fin de la FINUL y el apoyo a las tropas locales",
-"ts": 1797993823
-},
-{
-"title": "El presidente francés visita el Líbano mientras la FPNUL se prepara para partir",
-"ts": 1797993823
-},
-{
 "title": "Tras cinco décadas, Líbano inicia una nueva etapa. La ONU reafirma su apoyo continuo para evitar un vacío de seguridad tras la retirada de la FPNUL. El responsable de paz de la ONU: Apoyar al Ejército libanés en la retirada de minas y artefactos explosivos, así como en los esfuerzos de lucha contra el contrabando.",
 "ts": 1798016931
 },
@@ -319,6 +223,30 @@
 {
 "title": "El futuro del sur del Líbano: acción europea e italiana para los acuerdos posteriores a la FPNUL",
 "ts": 1798076581
+},
+{
+"title": "Macron estudia con las autoridades libanesas la posibilidad de desplegar una nueva misión internacional para apoyar al Ejército tras la retirada de la FPNUL.",
+"ts": 1798098811
+},
+{
+"title": "La navegación vuelve al aeropuerto de Qlayat tras tres décadas... Beirut se prepara para la etapa posterior a la UNIFIL con el apoyo de Italia.",
+"ts": 1798098811
+},
+{
+"title": "El ministro de Defensa italiano visitó a Aoun y Mansour para confirmar el apoyo continuo a Líbano después de la UNIFIL.",
+"ts": 1798098811
+},
+{
+"title": "Aoun advierte contra la retirada de la UNIFIL sin una alternativa",
+"ts": 1798098811
+},
+{
+"title": "El Líbano se enfrenta a una prueba de soberanía: las acciones internacionales y la escalada interna presagian una etapa delicada",
+"ts": 1798098811
+},
+{
+"title": "Líbano... La inminente retirada de las tropas españolas tras dos décadas de «mantenimiento de la paz» (informe)",
+"ts": 1798098811
 }
 ],
 "diag": {
@@ -331,60 +259,10 @@
 "toi"
 ],
 "traductores": [
-"google"
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "Una marcha enemiga explotó en el techo del Centro Darwish en la carretera principal de Shukin - Nabatieh https://t.co/KRmYH1tydw \n https://x.com/NNALeb/status/2135396811095576931 \n22 de diciembre de 2026 a las 16:27",
-"first_ts": 1797953534,
-"msg_id": "1584989409529307321",
-"places": [
-"Nabatieh"
-],
-"sig": "Nabatieh|explosion",
-"sources": [
-{
-"level": "B",
-"link": "https://t.me/NNA_Leb/225425",
-"name": "NNA (Telegram, canal no verificado)",
-"origin": "Agencia estatal libanesa",
-"title": "Una marcha enemiga explotó en el techo del Centro Darwish en la carretera principal de Shukin - Nabatieh https://t.co/KRmYH1tydw",
-"ts": 1797953534
-},
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/355772",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "\"Agencia Nacional\": un dron explotó en el tejado de la carretera principal de Shukin, en el distrito de Nabatieh",
-"ts": 1797953844
-}
-],
-"type": "explosion",
-"un": false
-},
-{
-"body": "",
-"first_ts": 1797967704,
-"msg_id": "1585061545174499373",
-"places": [
-"Kfar Tebnit"
-],
-"sig": "Kfar Tebnit|aereo",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/alakhbar_news/103891",
-"name": "Al Akhbar (Telegram)",
-"origin": "Diario libanés afín a Hezbolá",
-"title": "“Agencia Nacional”: una incursión israelí tuvo como objetivo la ciudad de Kafr Tibnit",
-"ts": 1797967704
-}
-],
-"type": "aereo",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1798030957,
@@ -487,24 +365,7 @@
 "un": false
 }
 ],
-"pending": [
-{
-"line": "• [Inter de Francia. . “El ejército israelí debe retirarse del sur del Líbano”, dijo Emmanuel Macron pocos días antes de la retirada de la FPNUL, esta fu](<https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdS1IV0JpSVZhN2F4SjVlMnR1b2ZpYTZGU3pzek9vTUhNVjFXLWVzcUlqU2NxemN4WTdXazAyT0hHODhXdFB3RUpjMFlMcUxnd3FndE04clZFT0phamQ1TzZTMkRxZnZDYW1vWUdLelFfS0d4c0FzaDRKd2FMTWY3RGVCS3Mwd1N2SE1sMDdXTXZCLU0zX3ZvN0VJWk92OXpFcXdEUm1zR0ZtSGt0aGt4Y2xEM3ZfQXJMYlVFckJ0Qnc0ZVk?oc=5>)\n-# Facebook (vía Google News) · fiabilidad ?",
-"ts": 1798076581
-},
-{
-"line": "• [Después de la FPNUL... un esfuerzo franco-italiano por una fuerza multilateral, ¡y marzo es un hito decisivo!](<https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rQzRGRkJoblp4SWZ1M3FQb0pVVFRydFJRY2Y4N1FDb1FHZTJybVhUdjltVE1wMVFFYmp0amN4REhwVXFkYlJfaWtQQzQ2Zw?oc=5>)\n-# Lebanon ON (vía Google News) · fiabilidad ?",
-"ts": 1798076581
-},
-{
-"line": "• [Poner fin a la misión de la FPNUL: ¿reestructurar la ecuación de seguridad en el sur del Líbano o imponer una nueva realidad? Escrito por: Dr. Muhamma](<https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2NkstRFk3Y3c4Y3dNX0liQXVHcWl1WWt2cUFtTEQtRjlEbEJkLUlOa1NuRHVYMHBDOVBOMjZOcGczZS1lZUJDLTVhVUh5bHRLZTZZLThZZw?oc=5>)\n-# سفير الشمال (vía Google News) · fiabilidad ?",
-"ts": 1798076581
-},
-{
-"line": "• [El futuro del sur del Líbano: acción europea e italiana para los acuerdos posteriores a la FPNUL](<https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JRU9DTlpKS2lKNWpkVjhxa1Zxa0wxckJwYldyMG1BRnlhNEo1T19wSDF2WkRNNy1aMnhlajZHVUp3VWV2N2xxclZWSQ?oc=5>)\n-# الوقائع الإخبارية (vía Google News) · fiabilidad ?",
-"ts": 1798076581
-}
-],
+"pending": [],
 "seen": {
 "0009594cedfa3769": 1797582146,
 "0013f55f99f84fb3": 1797776014,
@@ -621,6 +482,7 @@
 "137a9e86f453267d": 1797893376,
 "13c08fe3762f5aaa": 1797623012,
 "13cec9801ca44fc9": 1797753609,
+"13db4671adae9a29": 1798098811,
 "13e4f3acc26104ff": 1797606512,
 "13f4e033b5aa668e": 1797961301,
 "1405b7262ef4a8d4": 1797623012,
@@ -743,6 +605,7 @@
 "2735877607de3db4": 1797702663,
 "278aa770aeda3f2c": 1797702663,
 "27fc3da219038bdd": 1797606512,
+"280a40cdf61fb279": 1798098811,
 "282b140eaf30b296": 1797868581,
 "2837c9d605387bd4": 1797993823,
 "2841d1c0543ca78d": 1797623012,
@@ -925,6 +788,7 @@
 "3f37805c93721fa0": 1797645946,
 "3f44f67d80b47d8b": 1797893376,
 "3f644379be4a5a63": 1797993823,
+"3f748f47970a6ae3": 1798098811,
 "40040439cd5c9396": 1797666013,
 "401c82ade38d0269": 1797868581,
 "403a64b49ff9f1da": 1797687309,
@@ -958,7 +822,6 @@
 "44f4d6f4a5bb4bb0": 1797753609,
 "45007665f01b4610": 1797722901,
 "455f0767b9f10682": 1797537114,
-"456b8495ee28974a": 1797474999,
 "45a0a45accbb94dd": 1797645946,
 "45cfbd95082c41b5": 1797549027,
 "4624e8b6f0ad5942": 1797893376,
@@ -1022,6 +885,7 @@
 "4e7cb8bdf3fb5b64": 1797623012,
 "4e861c3b9917238c": 1797712609,
 "4ed111d0dd51d20d": 1797687309,
+"4ed23b52c758f1b5": 1798098811,
 "4edf1087eac8a02d": 1797753609,
 "4efa5e1fee09e2f1": 1797645946,
 "4f136e8ee2dd3d47": 1798043530,
@@ -1158,7 +1022,6 @@
 "653846f8599ab39c": 1797803354,
 "6540e22730db0ff5": 1797776014,
 "655fadeef24fa626": 1797732602,
-"657e75befe1d228e": 1797474999,
 "65c82b65c9114e72": 1797606512,
 "65ccd089a6d7ba7f": 1797623012,
 "65fa6b9ba215fd7b": 1797497394,
@@ -1226,7 +1089,6 @@
 "6e2f3478b7c2d048": 1797993823,
 "6e319a2004b81ee5": 1797893376,
 "6ee2706929bee609": 1797549027,
-"6f91e8671bbe3c0c": 1797474999,
 "6f9e82b56bbeca0e": 1797635217,
 "6fb55f8a74e7523d": 1797623012,
 "703f1da0bcac1677": 1797606512,
@@ -1291,7 +1153,6 @@
 "7abf1be6824747fa": 1797623012,
 "7acd19e64bc764af": 1797549027,
 "7afb72a2766a817e": 1797635217,
-"7b0c7d6b353b9110": 1797474999,
 "7b2f7526582b3844": 1797497394,
 "7b377be35393bdbe": 1797606512,
 "7b546de0c5a01a63": 1797813975,
@@ -1350,6 +1211,7 @@
 "83d7bc5b6706220e": 1797868581,
 "8408ae5c13ca4f4a": 1797687309,
 "842cab54c3d712e7": 1797834414,
+"8466212ee6d3b08d": 1798098811,
 "8487f5b0a59a433c": 1798061335,
 "8493ebfb51bb4713": 1797868581,
 "8498f68c4fd7bb7d": 1797712609,
@@ -1401,7 +1263,6 @@
 "8b31b7404fe3f643": 1797635217,
 "8b826a2677b9b5c5": 1797623012,
 "8bbebb0d1fe5a77a": 1797961301,
-"8bc1317cf71ee6ac": 1797474999,
 "8ca863eb61614220": 1797687309,
 "8d44f028e4966485": 1797776014,
 "8d570e3e21057346": 1797623012,
@@ -1718,6 +1579,7 @@
 "b97a55c82d97b1ee": 1797521169,
 "b9f8d04ffb0ef126": 1797776014,
 "b9ff4a3a825143ec": 1797582146,
+"ba4124804cca28da": 1798098811,
 "ba50386b3ea31851": 1797635217,
 "bad37d74c44fa59a": 1797623012,
 "bae33e02311b5138": 1797961301,
@@ -1923,7 +1785,6 @@
 "d63a6d3b2c52caa8": 1797961301,
 "d65d2b13b69998ad": 1797687309,
 "d68f48835e3a78e9": 1797582146,
-"d6bc13e7c2046349": 1797474999,
 "d6c3b9411db7ce5e": 1797702663,
 "d6e19e34afe0562e": 1797687309,
 "d7174887cee1ac06": 1797582146,
@@ -2036,7 +1897,6 @@
 "e626f1fb7bc2022c": 1797606512,
 "e63831c3c7e8bf1f": 1797893376,
 "e6aaa2604a05633a": 1798061335,
-"e6b0de3986e529cf": 1797474999,
 "e6bbffb677346cd8": 1797635217,
 "e6c10a2ebc9fc47a": 1797910483,
 "e6d89ca2b91a0c75": 1797497394,
@@ -2148,6 +2008,7 @@
 "f54879990a3d6ee8": 1797834414,
 "f5c5169c10184b39": 1797521169,
 "f63ff30903ba5f62": 1797635217,
+"f6980ce06cc8aba7": 1798098811,
 "f7b68d0379318640": 1797791029,
 "f7c21bc5b8cc1235": 1797582146,
 "f7c842b79b5ed86b": 1797623012,
