@@ -1,22 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Inter de Francia. . “El ejército israelí debe retirarse del sur del Líbano”, dijo Emmanuel Macron pocos días antes de la retirada de la FPNUL, esta fuerza de las Naciones Unidas.\n\n“Es la única solución para garantizar la soberanía del Líbano y la seguridad de Israel”, confirma Jean-Noël Barrot, ministro de Asuntos Exteriores, que anuncia una misión europea dotada de 100 millones de euros para entrenar y equipar al ejército libanés. \n\nPara saber más, escuche Le 6/9 de Marie Moley y Nicolas Teillard ➡️ https://l.franceinter.fr/xm0",
-"ts": 1798076581
-},
-{
-"title": "Después de la FPNUL... un esfuerzo franco-italiano por una fuerza multilateral, ¡y marzo es un hito decisivo!",
-"ts": 1798076581
-},
-{
-"title": "Poner fin a la misión de la FPNUL: ¿reestructurar la ecuación de seguridad en el sur del Líbano o imponer una nueva realidad? Escrito por: Dr. Muhammad Abu Tarbush",
-"ts": 1798076581
-},
-{
-"title": "El futuro del sur del Líbano: acción europea e italiana para los acuerdos posteriores a la FPNUL",
-"ts": 1798076581
-},
-{
 "title": "Macron estudia con las autoridades libanesas la posibilidad de desplegar una nueva misión internacional para apoyar al Ejército tras la retirada de la FPNUL.",
 "ts": 1798098811
 },
@@ -139,6 +123,10 @@
 {
 "title": "La última Navidad de la FPNUL en el Líbano: qué pasa con los 761 soldados italianos y las aldeas cristianas",
 "ts": 1798144699
+},
+{
+"title": "El sur del Líbano celebra la Navidad mientras el mandato de la FPNUL está a punto de expirar",
+"ts": 1798182069
 }
 ],
 "diag": {
@@ -155,115 +143,6 @@
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1798030957,
-"msg_id": "1585334269297958915",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|artilleria",
-"sources": [
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/355962",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "Las fuerzas israelíes llevan a cabo una gran campaña de barrido en la ciudad de Khiam, en el distrito de Marjayoun, especialmente en la zona de Al-Shriqi, utilizando ametralladoras pesadas y ligeras, además de proyectiles de tanques.",
-"ts": 1798030957
-}
-],
-"type": "artilleria",
-"un": false
-},
-{
-"body": "",
-"first_ts": 1798031700,
-"msg_id": "1585334276478599463",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|disparos",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNZjZGWjU0cWFaZDlhMnhqeGV3alNPRXhtUWZSa3ZhWlBUWlNLV2hONGQ4dTVZck5rYXQ3MHFIVzJveVV3dVdhSGZab04ya3hEX3ZpX1FCak9WcXpJLWZxTW1oWHEzdktJVUhnWTUzMkplUVNnUy1uN0pmMzlpQjlGeEFMdnB4YmpReTVWbUN6amZqNThHZE00dG5wZVRCV0RXTWZJV1NXZlAycElpdkpFSkdMeHV4OTQ5b0ZKb1o4Ql9ZZEFtSjlKWmRsWmNXOXdpWDFGcFhaLVkxYk5YZGgwTVM1RUZMMWlLQjVpTHVVQlluUTVvVXFZZG9tTTdrR2ZCcXpTYzlZZVdBMjN3UEpUOTdHWkNuWk5rNWRLM1lVQVhxMkV1b2xRQ2p2SXhNdnd5OU5nc00xUW14eWh4OENLMDItblgxaXhXaXBGNG1OSVNGdENxTVp0SWJyWm1MM0dtUG5Bc3BkSzNfOFM3ZTlBd2xibDR1QnNfQkJvR3RLM3drVUJPU3J2c05fZUxPYWsxUzRlM3BxWER0SWZ3TmdDUjl1d1ZOYlJTTzdDZW5aRDdfUTJuZmRkaXRvSkJsdW9RcTdzLVIzN0dkRWs2ZWR0VXhDMFVwTEdjazZOWnRpQ0pxaU84dlVKejZINVVHSVk2MWoyVVB2TjYxc1lJYzdhazRfTEI0YWpMLThBaXJkMkdqOFoyZzVkcUpyMGpJb2s1VWVNTEM0UGlpSnE2UG9RbXpOcHJ4WXo4UHNEeEY1WGZUVk9NbXhlQW9oWXpCQmZmZGhpRG1WS1BtZEh3bWZkS3VuR3VvTnhhVWE2bFJqLTMwdjFGRUpCbURhbGVtX185dmY0amNWTlNyZw?oc=5",
-"name": "الديار (vía Google News)",
-"origin": "Vía Google News",
-"title": "Agencia Nacional: El ejército enemigo israelí lleva a cabo una operación de barrido masivo con bombas y ametralladoras pesadas y medianas en la zona de Al-Jalahiya en Al-Khiyam en el distrito de Marjayoun.",
-"ts": 1798031700
-},
-{
-"level": "B",
-"link": "https://t.me/LBCI_NEWS/329703",
-"name": "LBCI (Telegram)",
-"origin": "TV libanesa",
-"title": "Agencia Nacional: Amplia operación hostil con bombas y ametralladoras pesadas y medianas en la zona de Al-Jalahiya en Al-Khiyam",
-"ts": 1798033988
-}
-],
-"type": "disparos",
-"un": false
-},
-{
-"body": "",
-"first_ts": 1798030829,
-"msg_id": "1585408955134251150",
-"places": [
-"Khiam"
-],
-"sig": "Khiam|explosion",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZDU0JGSGhORmhEVmVkc3NBVWJ3ai1KMTJMcWJYcENxZzZUYm9OLS1KNkJjVVVDVnlUd2I5c0MtYmp3bmEtOEdMN0oxQ1paRURPLVpkM1Riak9ZNzhGMjBUTzRaMXM4SmpVNDh0Ulo2cWppUnRLczA1YXhhY0FSbWpUS3FIWU5DTS1LeFh2VjBWUQ?oc=5",
-"name": "Libnanews (vía Google News)",
-"origin": "Vía Google News",
-"title": "Sur del Líbano: nuevas explosiones en Zibqine y Khiam",
-"ts": 1798030829
-}
-],
-"type": "explosion",
-"un": false
-},
-{
-"body": "Dos redadas apuntan a Kafr Tibnit - Nabatieh #LBCINews\n https://x.com/LBCI_NEWS/status/2135810234358653222 \n23 de diciembre de 2026 a las 19:50",
-"first_ts": 1798051987,
-"msg_id": "1585408962294194198",
-"places": [
-"Kfar Tebnit",
-"Nabatieh"
-],
-"sig": "Kfar Tebnit|aereo",
-"sources": [
-{
-"level": "B",
-"link": "https://t.me/LBCI_NEWS/329727",
-"name": "LBCI (Telegram)",
-"origin": "TV libanesa",
-"title": "Dos redadas apuntan a Kafr Tibnit - Nabatieh #LBCINews",
-"ts": 1798051987
-},
-{
-"level": "B",
-"link": "https://t.me/alhadath/55041",
-"name": "Al Hadath (Telegram)",
-"origin": "TV saudí",
-"title": "Dos ataques israelíes tienen como objetivo Kafr Tibnit en el sur del Líbano https://hdth.tv/lp3z4",
-"ts": 1798052829
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUJhbVVRZmo5b2JuUjdLYzVTbHBSNjQ2SUVXS3VMM0twSlp4YVZLYmE0N0pDT2hiV09HUHlaakp0OFRRVUwtVkFyMEF2Mm9BcDlZR0oyczh2elNtWWRXMUtNSG9MYUcxSUk3NGlISlNkOC12VWtoS3ZBZWlrS183cWhlRVhCQkl0SHNOamlBMHFYdw?oc=5",
-"name": "Libnanews (vía Google News)",
-"origin": "Vía Google News",
-"title": "Sur del Líbano: se informa de un ataque israelí cerca de Kfartebnit",
-"ts": 1798099686
-}
-],
-"type": "aereo",
-"un": false
-},
 {
 "body": "Bilal Ghazieh: A la luz de las crisis que azotan al Líbano, Hasbaya eligió este año recibir la Navidad de una manera diferente. En la plaza Saraya Chehabi, el árbol de Navidad se encendió por primera vez coincidiendo con la apertura de un mercado navideño organizado por el municipio de Hasbaya en colaboración con la Asociación Hasbaya Madinaty, en una iniciativa cuyos organizadores querían restaurar el ambiente festivo de la ciudad y abrir un espacio de alegría y encuentro entre sus habitantes. El mercado, que abrió el miércoles y se prolongará durante cinco días, atrajo a habitantes de Hasbaya y visitantes de diferentes regiones, e incluyó puestos de tiendas y proyectos locales que exhibieron sus productos, desde alimentos y bebidas hasta... Artesanía y materiales artesanales. Pero la escena más destacada no se produjo sólo en la platea, sino en el árbol que se encendió a pocos metros de la mezquita, en presencia de personas de diferentes orígenes religiosos, sociales y políticos. En una ciudad con muchas sectas, el árbol parecía ser más que una simple decoración navideña. Hasbaya tiene una mayoría drusa y también incluye a miembros de las sectas cristiana y suní, además de familias que fueron desplazadas desde las aldeas del sur que fueron sometidas a los bombardeos israelíes.",
 "first_ts": 1798112220,
@@ -353,9 +232,35 @@
 ],
 "type": "otro",
 "un": true
+},
+{
+"body": "",
+"first_ts": 1798181585,
+"msg_id": "1585915340012126250",
+"places": [
+"Nabatieh"
+],
+"sig": "Nabatieh|aereo",
+"sources": [
+{
+"level": "C",
+"link": "https://t.me/alakhbar_news/104153",
+"name": "Al Akhbar (Telegram)",
+"origin": "Diario libanés afín a Hezbolá",
+"title": "“Agencia Nacional”: Incursión de aviones de combate israelíes en la zona de Al-Sawan en la ciudad de Mifdoun en el distrito de Nabatieh",
+"ts": 1798181585
 }
 ],
-"pending": [],
+"type": "aereo",
+"un": false
+}
+],
+"pending": [
+{
+"line": "• [El sur del Líbano celebra la Navidad mientras el mandato de la FPNUL está a punto de expirar](<https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oQzBBb1pHVUxGYl81YXJjQ3BUZ3F2TXNiM2JFQUpfc0cwbkZ5dzA4QWV2bkpfakpVa3FjRHJPb0RUOUREVjV3aXQyTlFBc3dsQ1YzM2t0cThjYXpL?oc=5>)\n-# The Jerusalem Post (vía Google News) · fiabilidad B",
+"ts": 1798182069
+}
+],
 "seen": {
 "0009594cedfa3769": 1797582146,
 "0013f55f99f84fb3": 1797776014,
@@ -382,7 +287,6 @@
 "04ffb460630689b0": 1797666013,
 "0529a5fed6807ff1": 1797753609,
 "054a9ce82b63fe49": 1797606512,
-"059a2d3316412d43": 1797560135,
 "05ea49ef2e7c35c5": 1797645946,
 "060185d276cbda72": 1797813975,
 "062486f5df283efc": 1797722901,
@@ -419,6 +323,7 @@
 "0c5a3b2559a0080a": 1797623012,
 "0c920f69a2dee44a": 1797993823,
 "0c9d8713aaeb7e56": 1797623012,
+"0cad34a98255c872": 1798182069,
 "0cb39478ccacaa98": 1797803354,
 "0d09c3d0f3123080": 1797791029,
 "0d1c6d0f90c31bf7": 1797623012,
@@ -526,6 +431,7 @@
 "202ddd5842eb62ff": 1797582146,
 "2039649c71e028ea": 1797635217,
 "206768f21252f977": 1797623012,
+"207e33826d17b790": 1798182069,
 "208ffb14509d43d8": 1797776014,
 "20963262865a77b6": 1797582146,
 "20af44c91fe805b3": 1797893376,
@@ -649,6 +555,7 @@
 "339fd92b50547766": 1797868581,
 "33a9e27e3a61faa7": 1797791029,
 "33ab0e991aba8c22": 1797961301,
+"33b93a9ccc08bc65": 1798182069,
 "343967d97f6d21ee": 1797606512,
 "344499cf6994e076": 1797712609,
 "3458637d172c0b00": 1797791029,
@@ -881,6 +788,7 @@
 "58ba19cb7776009d": 1797961301,
 "58fbaf9ec6a6a954": 1797623012,
 "590b929ea366723f": 1797635217,
+"598fee27b8085e53": 1798182069,
 "59bdd61757b0b3d6": 1797606512,
 "59f9e9221f6d0f72": 1797623012,
 "5a0cc6a664bc1351": 1798061335,
@@ -1042,7 +950,6 @@
 "7598c33916b8371e": 1797666013,
 "75f41c070fe3727d": 1797893376,
 "75f826f0522100a5": 1798076581,
-"762ebab7be7e576d": 1797560135,
 "763206a7f714b192": 1797961301,
 "76389bb43bb2a101": 1797776014,
 "766e64a9e67b2d9e": 1797868581,
@@ -1261,7 +1168,6 @@
 "9827a31cdcaa63a7": 1797623012,
 "984fac28ce3277a7": 1797687309,
 "98706e7024404cbd": 1797978476,
-"9875fa08a5f7a249": 1797560135,
 "9880f212cb4d8e92": 1797868581,
 "98ab824e44302a48": 1797893376,
 "98b6a9f2741f4890": 1797687309,
@@ -1270,7 +1176,6 @@
 "99487abd3afb5c39": 1797868581,
 "997467be440df03e": 1798144699,
 "998cb7be5a640ab9": 1797687309,
-"998e6e79237da036": 1797560135,
 "9993daaf727cf7b1": 1797623012,
 "99f136a4e9f0d253": 1797776014,
 "9a3fa7dafbe05eb3": 1797868581,
@@ -1299,7 +1204,6 @@
 "9d672d0dff76c632": 1797606512,
 "9d69ae4a60819c96": 1797606512,
 "9d77235d61a9ca5b": 1798125073,
-"9d79a071a3acb110": 1797560135,
 "9d8e4885cebcc6b3": 1797623012,
 "9d960c267fe5ca2e": 1797803354,
 "9daab9e062af7ce2": 1797606512,
@@ -1341,7 +1245,6 @@
 "a3969ca4ca437150": 1798043530,
 "a3ceaa533cfd6417": 1797961301,
 "a3f1754e2209b1a8": 1797803354,
-"a3f4c330a6a51c8b": 1797560135,
 "a41eec66091d42d5": 1797606512,
 "a42b9a97a2d5133d": 1797803354,
 "a452a145eb81555e": 1797635217,
@@ -1716,7 +1619,6 @@
 "db8eda0c0c236dff": 1797978476,
 "dbe6de541640d90a": 1797813975,
 "dc663d9bb2ee49ff": 1798076581,
-"dc76c19a6830e1b5": 1797560135,
 "dc7aeba9a35184bf": 1797623012,
 "dcab19a22931c34d": 1797712609,
 "dd6a3bdc31d9b46f": 1797868581,
@@ -1795,7 +1697,6 @@
 "e8146c0aebda64e1": 1797868581,
 "e8330ad7b67a3613": 1797961301,
 "e843454702866690": 1797582146,
-"e8739114cba8c548": 1797560135,
 "e891e7d4268d9392": 1797893376,
 "e89db38668369d2a": 1797791029,
 "e8a021bd2c5f140c": 1797868581,
@@ -1903,7 +1804,6 @@
 "f9357ca7bf15a432": 1797993823,
 "f96c49924b2ec994": 1797623012,
 "f987dc0e96f57a2e": 1797687309,
-"f9ac538af1451e75": 1797560135,
 "f9b661b9f9da0b1f": 1797582146,
 "f9f264f74798311c": 1797893376,
 "f9f310f68a895327": 1797623012,
