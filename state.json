@@ -1,18 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Danon: La salida de la FPNUL abre la puerta a la paz con el Líbano",
-"ts": 1798242806
-},
-{
-"title": "Las órdenes israelíes están listas en previsión de la retirada de la FPNUL. ¿Qué se está preparando para el sur?",
-"ts": 1798242806
-},
-{
-"title": "El Sur después de la FPNUL: cálculos del ejército ante la ambigüedad de la ocupación",
-"ts": 1798242806
-},
-{
 "title": "Las predicciones de Nostradamus para el Líbano en 2027. ¿Las crees?",
 "ts": 1798256169
 },
@@ -135,6 +123,10 @@
 {
 "title": "Tras la UNIFIL, una iniciativa francesa para evitar un vacío de seguridad en el sur del Líbano",
 "ts": 1798329082
+},
+{
+"title": "Macron propone desplegar una fuerza multinacional en el sur del Líbano tras la retirada de la FPNUL",
+"ts": 1798340100
 }
 ],
 "diag": {
@@ -147,7 +139,7 @@
 "toi"
 ],
 "traductores": [
-"mymemory"
+"google"
 ]
 },
 "events": [
@@ -252,7 +244,12 @@
 "un": false
 }
 ],
-"pending": [],
+"pending": [
+{
+"line": "• [Macron propone desplegar una fuerza multinacional en el sur del Líbano tras la retirada de la FPNUL](<https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpZ3M1QVlTSmdJN05MWWVnUzBJdzFvR2N6bXVKZ05DcmZNRzNacmZyeHlPWGNEQnEyU2ZvRDlwZFJRSlM0V1pFWmFKLTNQTWltZnRIbjBqbWkxWU9kVW9z?oc=5>)\n-# صحيفة الأيام عدن (vía Google News) · fiabilidad ?",
+"ts": 1798340100
+}
+],
 "seen": {
 "0013f55f99f84fb3": 1797776014,
 "001c4695352ea759": 1797961301,
@@ -272,7 +269,6 @@
 "0529a5fed6807ff1": 1797753609,
 "060185d276cbda72": 1797813975,
 "06d7228c3949c48e": 1797961301,
-"073451c721575506": 1797732602,
 "075799d5e8d2b693": 1798061335,
 "07e3013bb7af72a4": 1797961301,
 "07f506f7bfa9b0b0": 1797776014,
@@ -350,7 +346,6 @@
 "207e33826d17b790": 1798182069,
 "208ffb14509d43d8": 1797776014,
 "20af44c91fe805b3": 1797893376,
-"2162f4c197826ea9": 1797732602,
 "21704c8c8126cb68": 1797993823,
 "2176969ef9d060fb": 1797910483,
 "21c135e897ac7751": 1797893376,
@@ -504,6 +499,7 @@
 "4bc25d595a610ca4": 1797834414,
 "4be34004b31ace93": 1797868581,
 "4c595f622c2d93e7": 1797868581,
+"4c9358db0350f79a": 1798340100,
 "4cce20491dad3ff2": 1797961301,
 "4ce6c7e3f7904a8d": 1797993823,
 "4cfe4b43e9ac6106": 1798125073,
@@ -519,7 +515,6 @@
 "4f60d71f290b7b81": 1797993823,
 "50060fb21fcddab1": 1797868581,
 "505230a5b9a0bea7": 1797893376,
-"50c82b3207781afa": 1797732602,
 "50cc1d6d01abfbe3": 1797868581,
 "5112f8bea02447fc": 1797993823,
 "5136883ca813edad": 1797893376,
@@ -558,7 +553,6 @@
 "5ed08629f75e59ee": 1797961301,
 "5ee121a03896ff8a": 1797803354,
 "5f0f52a9f1a84e6a": 1797893376,
-"5f13bfdeb89abd1b": 1797732602,
 "5f19420b46be9cb8": 1797893376,
 "5f1f469e36bfc251": 1797910483,
 "5fa14170f144a831": 1798209549,
@@ -583,7 +577,6 @@
 "651caa3ca0fd5e55": 1797791029,
 "653846f8599ab39c": 1797803354,
 "6540e22730db0ff5": 1797776014,
-"655fadeef24fa626": 1797732602,
 "6651b70f44087570": 1797868581,
 "666c70bc3ac97b24": 1798125073,
 "66df8f0b9aa40d20": 1797776014,
@@ -591,7 +584,6 @@
 "680c2cbccf78800e": 1797834414,
 "6815a4d592106d18": 1797813975,
 "6856cd9c6974e26c": 1797834414,
-"6864d83f9851978f": 1797732602,
 "68842cade8f286c2": 1797813975,
 "68f63cc764c1b3ea": 1797993823,
 "6929a98564f351cc": 1798043530,
@@ -745,7 +737,6 @@
 "95fb056796ece347": 1797868581,
 "960aa47960d8ab92": 1797868581,
 "9686f0015232ad3e": 1798125073,
-"969218f42e88b07a": 1797732602,
 "9863ef61ee48aaad": 1798329082,
 "98706e7024404cbd": 1797978476,
 "9880f212cb4d8e92": 1797868581,
@@ -761,7 +752,6 @@
 "9b226d7f379fbe3d": 1798061335,
 "9ba62912bf265a01": 1798043530,
 "9bfeac2720e5dee2": 1797753609,
-"9c02ce4b8e619b76": 1797732602,
 "9c3161c7cc6f1634": 1797910483,
 "9c922dd75d77e840": 1797791029,
 "9d4cd8f02e482deb": 1797893376,
