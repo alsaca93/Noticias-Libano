@@ -1,62 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "Corresponsal de “La Voz de Todo el Líbano”: Aviones de combate israelíes atacaron las afueras de la ciudad de Muhaibib en el distrito de Marjayoun.",
-"ts": 1798583286
-},
-{
-"title": "Antes de la retirada de la FPNUL... una advertencia internacional sobre las crisis que afectan la soberanía del Líbano",
-"ts": 1798583286
-},
-{
-"title": "La Reunión Nacional de Organismos Industriales preguntó a Touch sobre la ausencia de las gobernaciones de Baalbek-Hermel y Nabatieh de los planes para ampliar la cobertura 5G https://t.co/BsDcpaGbxb",
-"ts": 1798583286
-},
-{
-"title": "5 tareas para la FPNUL durante su retirada del Líbano... y Abaniara revela la fecha de la resolución de la ONU",
-"ts": 1798583286
-},
-{
-"title": "Comandante de la FPNUL: Italia seguirá apoyando al Líbano tras la retirada de las fuerzas internacionales",
-"ts": 1798583286
-},
-{
-"title": "Comandante de la FPNUL: El Líbano no estará solo en la próxima etapa y el 31 de marzo es una fecha crucial para el futuro del Sur en el Consejo de Seguridad",
-"ts": 1798583286
-},
-{
-"title": "Comandante de la FPNUL: El Líbano no estará solo e Italia permanecerá a su lado",
-"ts": 1798583286
-},
-{
-"title": "FPNUL: Abagnara asegura el apoyo de Italia al Líbano",
-"ts": 1798583286
-},
-{
-"title": "Israel sopesa tres escenarios para la seguridad fronteriza del Líbano a medida que el mandato de la FPNUL se acerca al final: los detalles",
-"ts": 1798583286
-},
-{
-"title": "La FPNUL proporcionó una clínica dental y equipo avanzado a la municipalidad de Tiro para atender a mujeres y niños",
-"ts": 1798583286
-},
-{
-"title": "El comandante de la FPNUL destaca la prioridad de proteger a los civiles y apoyar a los residentes del sur del Líbano durante la retirada",
-"ts": 1798583286
-},
-{
-"title": "“No queremos que abandonen el país”: en el sur del Líbano ocupado por Israel, la inminente retirada de la FPNUL preocupa a los residentes",
-"ts": 1798583286
-},
-{
-"title": "Abagnara: El Líbano no estará solo e Italia seguirá apoyándolo. Las tareas de la FPNUL continuarán durante la fase de retirada",
-"ts": 1798583286
-},
-{
-"title": "La FPNUL comenzará su retirada a principios de 2027 y reafirma su apoyo al Líbano",
-"ts": 1798583286
-},
-{
 "title": "La FPNUL se prepara para retirarse del Líbano a principios de 2027 y revela sus misiones durante la fase de transición.",
 "ts": 1798625179
 },
@@ -167,6 +111,62 @@
 {
 "title": "El Ejército israelí cree que la FINUL fue incapaz de evitar el rearme de Hizbulá",
 "ts": 1798652292
+},
+{
+"title": "Los pueblos cristianos fronterizos del sur del Líbano temen el aislamiento con la salida de la FPNUL",
+"ts": 1798671375
+},
+{
+"title": "Representantes libaneses exigen el mantenimiento de la FPNUL para evitar un vacío de seguridad en el sur",
+"ts": 1798671375
+},
+{
+"title": "El Consejo de Seguridad adopta una resolución sobre la reducción de los efectivos de la FPNUL y su retirada del Líbano",
+"ts": 1798671375
+},
+{
+"title": "La FPNUL abandona el Líbano; ¿Puede Israel aumentar la seguridad en su frontera norte?",
+"ts": 1798671375
+},
+{
+"title": "El batallón italiano de la FPNUL donó medicamentos y equipo médico al hospital Jabal Amel de Tiro",
+"ts": 1798671375
+},
+{
+"title": "Las fuerzas de paz de la FPNUL se preparan para abandonar el Líbano después de 48 años.",
+"ts": 1798671375
+},
+{
+"title": "Guterres se despide de la FPNUL: todos los que atacaron a las fuerzas de mantenimiento de la paz deben rendir cuentas",
+"ts": 1798671375
+},
+{
+"title": "El Líbano se despide de 2026 bajo fuego... “FPNUL” se retira en 2027, entonces, ¿cuándo se retirará “Israel”? La agresión llega a las afueras de Trípoli... y el Consejo de Seguridad recoge los expedientes sobre armas y el sur en un informe cada 3 meses",
+"ts": 1798671375
+},
+{
+"title": "El final del año 2026, con crecientes indicadores de crisis... Trípoli, el nuevo punto más profundo de las operaciones israelíes",
+"ts": 1798671375
+},
+{
+"title": "Al finalizar el mandato de la FPNUL, las Naciones Unidas rinden homenaje a los sacrificios del personal de mantenimiento de la paz y piden un cese total de las hostilidades.",
+"ts": 1798671375
+},
+{
+"title": "Líbano: La ONU inicia la retirada de sus cascos azules tras casi medio siglo de presencia en el país",
+"ts": 1798671375
+},
+{
+"title": "La FPNUL concluye su mandato en el Líbano y comienza un proceso de retirada de un año",
+"ts": 1798671375
+},
+{
+"title": "El jefe de la ONU elogia a la FPNUL cuando su mandato llega a su fin",
+"ts": 1798671375
+},
+{
+"title": "Guterres elogia a las fuerzas de la FPNUL cuando finalizan sus funciones el jueves",
+"ts": 1798671375
 }
 ],
 "diag": {
@@ -183,56 +183,6 @@
 ]
 },
 "events": [
-{
-"body": "Corresponsal de debate en Líbano: Un dron suicida explotó en la ciudad de Shokin, en el distrito de Nabatieh\n https://lbdb.co/916691",
-"first_ts": 1798527431,
-"msg_id": "1587392532420100131",
-"places": [
-"Nabatieh"
-],
-"sig": "Nabatieh|explosion",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/lebanondebate/312777",
-"name": "Lebanon Debate (Telegram)",
-"origin": "Web libanesa de última hora",
-"title": "Corresponsal de debate en Líbano: Un dron suicida explotó en la ciudad de Shokin, en el distrito de Nabatieh",
-"ts": 1798527431
-},
-{
-"level": "B",
-"link": "https://t.me/MTVLebanonNews/356629",
-"name": "MTV Lebanon (Telegram)",
-"origin": "TV libanesa, línea crítica con Hezbolá",
-"title": "Un dron con trampa explosiva explotó sobre una casa en Shokin, distrito de Nabatieh",
-"ts": 1798528626
-}
-],
-"type": "explosion",
-"un": false
-},
-{
-"body": "El Banco del Líbano en un comunicado: Estamos trabajando para asegurar una sede temporal para la sucursal de Nabatieh después de que los daños resultantes del ataque israelí impidieran la reanudación del trabajo allí.\n https://lbdb.co/916708",
-"first_ts": 1798534014,
-"msg_id": "1587392538883657775",
-"places": [
-"Nabatieh"
-],
-"sig": "Nabatieh|otro",
-"sources": [
-{
-"level": "C",
-"link": "https://t.me/lebanondebate/312797",
-"name": "Lebanon Debate (Telegram)",
-"origin": "Web libanesa de última hora",
-"title": "El Banco del Líbano en un comunicado: Estamos trabajando para asegurar una sede temporal para la sucursal de Nabatieh después de que los daños resultantes del ataque israelí impidieran la reanudación del trabajo allí.",
-"ts": 1798534014
-}
-],
-"type": "otro",
-"un": false
-},
 {
 "body": "En una continua escalada israelí, aviones de combate lanzaron hoy martes una serie de ataques contra las afueras de Mays al-Jabal-Muhaybib en el sur del Líbano. Se informó que el número de ataques israelíes llegó a 10. Hoy temprano, la altura de Ali al-Tahir y las cercanías de Tallet al-Dabshah en las afueras de Nabatiyeh al-Fawqa fueron objeto de bombardeos de artillería intermitentes. Un dron israelí con trampa explosiva explotó en el tejado de una casa en la ciudad de Shukin, en el sur. Continuos ataques... y desde el pasado 2 de marzo, la guerra israelí contra el Líbano ha provocado la muerte de 4.393 personas y herido a otras 12.441, además del desplazamiento de más de un millón de personas, según las autoridades libanesas. La guerra continúa a pesar de que Israel firmó, con mediación estadounidense el 26 de junio, el acuerdo marco, que estipula su retirada gradual del Líbano, a cambio del despliegue del ejército libanés y el confinamiento de armas al Estado. Israel continúa ocupando zonas en el sur del Líbano, algunas de las cuales han estado en manos del Estado durante mucho tiempo. Décadas después de la guerra, entre 2023 y 2024, su incursión durante la actual guerra superó los 10 kilómetros.",
 "first_ts": 1798551000,
@@ -316,6 +266,27 @@
 ],
 "type": "otro",
 "un": true
+},
+{
+"body": "La familia real británica solía reunirse para asistir a la misa anual de temporada festiva en Sandringham, pero este año, la reina Camilla estuvo ausente, lo que generó dudas sobre su estado de salud. El rey Carlos explicó que padecía gripe estacional, revelando la evolución de su condición. En los detalles del estado de la reina Camilla, en la reunión que se celebra anualmente en la que miembros de la familia real británica se reúnen con el público, el rey Carlos respondió a una pregunta de uno de los asistentes sobre el estado de la reina Camilla, explicando que estaba mejorando pero padecía una tos fuerte. El Palacio de Buckingham emitió un comunicado diciendo que la reina se estaba recuperando de la gripe estacional, pero los médicos le aconsejaron que diera prioridad al reposo. El comunicado también afirma: La Reina está muy decepcionada por no poder asistir a la tradicional misa, además de no tener la oportunidad de agradecer al público el apoyo y los buenos sentimientos. Señalando que se supone que la Reina se preparará en 2027 para emprender su primera gira en solitario por el extranjero antes de cumplir 80 años en julio. Es probable que esta c",
+"first_ts": 1798653660,
+"msg_id": "1587967645490217115",
+"places": [
+"Taybeh"
+],
+"sig": "Taybeh|otro",
+"sources": [
+{
+"level": "B",
+"link": "https://www.annahar.com/health-science/379646/ما-خر-تطورات-الحالة-الصحية-للملكة-كاميلا",
+"name": "An-Nahar",
+"origin": "Diario libanés",
+"title": "¿Cuáles son las últimas novedades en el estado de salud de la reina Camilla?",
+"ts": 1798653660
+}
+],
+"type": "otro",
+"un": false
 }
 ],
 "pending": [],
@@ -334,8 +305,9 @@
 "042a04b93700c197": 1798562966,
 "060eb76aa2c4d522": 1798418646,
 "066bdb5de824ea69": 1798562966,
-"075799d5e8d2b693": 1798061335,
+"06735284fb04f2d3": 1798671375,
 "07cec563740e3024": 1798583286,
+"0a73a4948b3b7660": 1798671375,
 "0b9bc84f544f9f74": 1798562966,
 "0bc477ddb80b54a1": 1798329082,
 "0cad34a98255c872": 1798182069,
@@ -362,7 +334,6 @@
 "1ae6c7044778ac27": 1798303032,
 "1b411c854a0bbdac": 1798562966,
 "1b59d550f7871e08": 1798229172,
-"1d8550b62d5d4f09": 1798061335,
 "1eacdd32fff67f37": 1798562966,
 "1fe121f37bb72f9e": 1798242806,
 "206f27982d2cfa65": 1798418646,
@@ -385,13 +356,11 @@
 "28c3ee57d513c227": 1798480898,
 "28d38088a1d5336b": 1798652292,
 "28db82319b3483f1": 1798625179,
-"295bb8ee394f3fbf": 1798061335,
 "29969b5cff9c4e3e": 1798652292,
 "299a351ecd23a8d8": 1798583286,
 "2a25fe06ed6d9517": 1798562966,
 "2a2825c59831790f": 1798625179,
 "2ba1eb74712f8f23": 1798159406,
-"2c07b4d81b586fba": 1798061335,
 "2c61a7e3cb580284": 1798405136,
 "2c7edaa54c504f2c": 1798583286,
 "2fe64c4dfbf4a184": 1798534251,
@@ -426,7 +395,7 @@
 "410a53a2e17c4f36": 1798418646,
 "4118ba0f9b67900e": 1798625179,
 "416be7340001b5fe": 1798125073,
-"41c20f46fbca89b8": 1798061335,
+"41bfd865ea9c6d3a": 1798671375,
 "4250eb18d302cecb": 1798562966,
 "4382136abe100f8e": 1798652292,
 "442bcbcbbce138bb": 1798534251,
@@ -434,7 +403,6 @@
 "45fe3b95ebd6ebe4": 1798144699,
 "474179776d275f0f": 1798125073,
 "478bc39b774fc1f6": 1798303032,
-"48f05c3f8a0c20ea": 1798061335,
 "49564455e339ce4f": 1798229172,
 "49f3aa44affe5af5": 1798303032,
 "4bb8c8c5132c5f34": 1798144699,
@@ -445,6 +413,7 @@
 "4eb9bc11396851d1": 1798329082,
 "4ed23b52c758f1b5": 1798098811,
 "4f53f05db85384b7": 1798652292,
+"5028273b59b7c6fd": 1798671375,
 "5141aa10bcf6bf64": 1798316718,
 "51a9eae64f24b8db": 1798583286,
 "5202c7bf4aa6d8df": 1798562966,
@@ -452,13 +421,11 @@
 "531f9320eca29be3": 1798562966,
 "536399f899f6d06a": 1798281243,
 "54f76d8377e7dbfa": 1798418646,
-"56b15ac4874b2ab5": 1798061335,
 "57e15187b037c7e5": 1798652292,
 "586d54272e0e294d": 1798303032,
 "595177548f173218": 1798562966,
 "5955a43e00c1260a": 1798364471,
 "598fee27b8085e53": 1798182069,
-"5a0cc6a664bc1351": 1798061335,
 "5beac0424a906f3f": 1798652292,
 "5c5b5921b43033e5": 1798625179,
 "5da799704a606c02": 1798125073,
@@ -471,14 +438,14 @@
 "5ffe630ffd975f48": 1798562966,
 "613533dead100276": 1798125073,
 "623969a3a803eb83": 1798209549,
-"626942cd816f44fc": 1798061335,
 "64a09c667250f33d": 1798625179,
-"64a4a52eb29ee7e8": 1798061335,
 "651c68308c536a84": 1798329082,
 "659101d479a6634d": 1798562966,
 "666c70bc3ac97b24": 1798125073,
+"6a155963147b7ab3": 1798671375,
 "6a18a4f4dcead366": 1798303032,
 "6a2bf4fc9647b281": 1798418646,
+"6b211aed66a5a053": 1798671375,
 "6b2a3f2f0b483431": 1798281243,
 "6b5cfb3c3cf37531": 1798625179,
 "6bd04c947980e034": 1798364471,
@@ -494,6 +461,7 @@
 "706b11f7d2644aec": 1798652292,
 "70b003886b3df6fa": 1798652292,
 "70e9952fcd625018": 1798480898,
+"710cdc433e1ede55": 1798671375,
 "72534c5625e31766": 1798562966,
 "75f5fb96dc00266f": 1798583286,
 "75f826f0522100a5": 1798076581,
@@ -512,12 +480,10 @@
 "7f03c9c1147eb9e5": 1798389485,
 "801cecbda99c5e87": 1798125073,
 "80b6f87d2a90e566": 1798652292,
-"824ac600e6ae0dbb": 1798061335,
 "82dd2bf2e2f0ba3a": 1798418646,
 "83599cd0c0a3a5d6": 1798562966,
 "837fa309c86c3c90": 1798303032,
 "8466212ee6d3b08d": 1798098811,
-"8487f5b0a59a433c": 1798061335,
 "8591eae0fddb9e44": 1798242806,
 "85ef6555c89ff4f0": 1798329082,
 "860ad1f51d753cf1": 1798389485,
@@ -536,7 +502,7 @@
 "90b8ffdaa3bf633f": 1798405136,
 "9143590aa1ab08af": 1798562966,
 "91aee7ccf187d0f7": 1798534251,
-"921f269e88ede5b3": 1798061335,
+"91c2b5d333eaaa70": 1798671375,
 "92e6c809dc8abf49": 1798281243,
 "93a6e8d4c309427d": 1798534251,
 "93cf400b8f484dfb": 1798562966,
@@ -557,7 +523,6 @@
 "99068c5c843617bd": 1798303032,
 "997467be440df03e": 1798144699,
 "99f35eb17aabdd97": 1798303032,
-"9b226d7f379fbe3d": 1798061335,
 "9c2b6742b2d66297": 1798389485,
 "9c989926f21c14d2": 1798562966,
 "9d77235d61a9ca5b": 1798125073,
@@ -568,28 +533,31 @@
 "a1b6a3e28c8124cb": 1798144699,
 "a25347c5661f52b9": 1798562966,
 "a2bacad9ed5b848f": 1798418646,
+"a40e941ff5ee773c": 1798671375,
+"a4b8645dccbbea35": 1798671375,
 "a703d923fd2a1ca6": 1798562966,
 "a7737fc1048f1302": 1798480898,
 "a7fbb3a8aaab9e4a": 1798303032,
+"a808c6a2842f90ce": 1798671375,
 "a8b39a0371719c05": 1798281243,
 "aa0d38a49ad3865f": 1798125073,
-"aa76c21766497b7d": 1798061335,
 "aabfb8b9ebcfb437": 1798562966,
 "aad29741815d3b98": 1798562966,
 "ac70bc0c4044e6ac": 1798562966,
 "ad0ff1cb85387730": 1798144699,
 "ad7815b48b143f00": 1798562966,
 "ae002ee49a674a68": 1798534251,
-"ae7899e06349cf14": 1798061335,
 "af66594ae46ca0e9": 1798562966,
 "afc5d86bcb6073db": 1798389485,
 "b1c197da841d4e9f": 1798209549,
+"b22ed6e5564161b1": 1798671375,
 "b277d4917f53b257": 1798508666,
 "b2cadead22c20475": 1798125073,
 "b32c8a0e6a3c7814": 1798562966,
 "b408c24dd671f872": 1798303032,
 "b57cd220bcc49254": 1798209549,
 "b588933076f720d1": 1798562966,
+"b7095693bcc095ac": 1798671375,
 "b7366d831952d95e": 1798583286,
 "b75a75e361316e3a": 1798534251,
 "b7d74fb5430f0891": 1798329082,
@@ -601,12 +569,11 @@
 "ba4124804cca28da": 1798098811,
 "bb9f0d72295b428d": 1798316718,
 "bbaf920b3d16e027": 1798583286,
+"bc6e4218ffd65a3d": 1798671375,
 "bcbd6e6784f605c8": 1798652292,
 "bece8ebac388ffd2": 1798652292,
-"bf3c7bc801df0bea": 1798061335,
 "bf4356b64e33eae8": 1798562966,
 "bfa93e2df79b6a27": 1798144699,
-"c07b1441586e3f13": 1798061335,
 "c127fd4d37e2a5d8": 1798125073,
 "c1ac6a62eb27052b": 1798625179,
 "c29020939e709895": 1798652292,
@@ -615,7 +582,6 @@
 "c4055c7db37ac9c4": 1798562966,
 "c4664b44e5cab06c": 1798583286,
 "c4a1f820f9214d86": 1798125073,
-"c5ab94a2766f781e": 1798061335,
 "c6c0459d247d6b4f": 1798125073,
 "c70ac1ecef98f3b2": 1798281243,
 "c7fc7c98effcdf52": 1798652292,
@@ -624,14 +590,17 @@
 "cc51f9beaaf4d489": 1798281243,
 "cc7118db450eca39": 1798534251,
 "cce313e9a1b17a94": 1798364471,
+"cd48492f4b5ded39": 1798671375,
 "cdce703b0b9d6391": 1798583286,
 "ce1f21e2febd1af1": 1798125073,
 "ce9905496146b72f": 1798281243,
+"cf31d69d2274b819": 1798671375,
 "cf36e76966f3cd6d": 1798125073,
 "d0071707fce4714b": 1798534251,
 "d095a58533d85b53": 1798303032,
 "d0a19c8a5290489d": 1798229172,
 "d168dd2ea75c0d55": 1798125073,
+"d2e7942a89ca8d72": 1798671375,
 "d3246e1d248325b3": 1798562966,
 "d327f6a270a231eb": 1798562966,
 "d4072182eaa41ac9": 1798144699,
@@ -648,15 +617,14 @@
 "dda3168fd4aa161a": 1798534251,
 "de479596185d5b35": 1798281243,
 "de7fed70b4b2c790": 1798534251,
-"de9e78d3386a3442": 1798061335,
+"deda6215919db1c1": 1798671375,
 "df231d4fcf754293": 1798144699,
 "df69cc9e95c5c63d": 1798534251,
 "e14e0a0d60bb6885": 1798625179,
-"e1f6b90fb697422c": 1798061335,
+"e429cad9be9ad286": 1798671375,
 "e5186a54c11e0447": 1798534251,
 "e5273cdf7f87169d": 1798418646,
 "e5d6bbab0c2a21a1": 1798562966,
-"e6aaa2604a05633a": 1798061335,
 "e6c26fe80352b2aa": 1798652292,
 "e722b6ac8794443e": 1798583286,
 "e741511b7bf68339": 1798125073,
@@ -691,7 +659,6 @@
 "fc6b674f8e65586d": 1798076581,
 "fca4cca1bfae0224": 1798583286,
 "fce8a2946d6f4c8c": 1798229172,
-"fd7e85926f4f240f": 1798061335,
 "fe82c4dec660bed1": 1798625179,
 "fe8afcd8c62979b1": 1798329082,
 "ff870dad4b50042c": 1798389485
