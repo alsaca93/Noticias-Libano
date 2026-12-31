@@ -167,6 +167,62 @@
 {
 "title": "Guterres elogia a las fuerzas de la FPNUL cuando finalizan sus funciones el jueves",
 "ts": 1798671375
+},
+{
+"title": "La FPNUL cierra el 31 de diciembre y los 761 soldados de Italia no tienen fecha de salida",
+"ts": 1798687336
+},
+{
+"title": "Guterres elogia el papel de la FPNUL con el fin de su misión en el Líbano",
+"ts": 1798687336
+},
+{
+"title": "Naciones Unidas anuncia el fin del mandato de FPNUL en Líbano y el inicio de su retirada gradual",
+"ts": 1798687336
+},
+{
+"title": "La FPNUL pone fin a 48 años en el Líbano y comienza su viaje de retirada",
+"ts": 1798687336
+},
+{
+"title": "Urgente | Portavoz del Secretario General de las Naciones Unidas: FPNUL concluye hoy su mandato e iniciará un proceso de retirada ordenada del #Líbano",
+"ts": 1798687336
+},
+{
+"title": "Antes de su partida, Antonio Guterres saluda a la FPNUL y pide a los hutíes que liberen a los empleados de la ONU",
+"ts": 1798687336
+},
+{
+"title": "Declaración atribuible al Portavoz del Secretario General – sobre la conclusión del mandato de la FPNUL",
+"ts": 1798687336
+},
+{
+"title": "Naciones Unidas: FPNUL finaliza su mandato en Líbano e inicia una retirada organizada que se completará dentro de un año",
+"ts": 1798687336
+},
+{
+"title": "Los cascos azules se despiden del Líbano tras casi 50 años donde dejan un escenario incierto",
+"ts": 1798687336
+},
+{
+"title": "El jefe de la ONU pide la retirada israelí del Líbano mientras expira el mandato de mantenimiento de la paz de 48 años",
+"ts": 1798687336
+},
+{
+"title": "La FINUL termina su mandato en Líbano y emprende una retirada que durará un año",
+"ts": 1798687336
+},
+{
+"title": "La FINUL concluye su mandato e inicia su retirada de Líbano en el plazo de un año",
+"ts": 1798687336
+},
+{
+"title": "Líbano se prepara para la salida de los cascos azules tras casi cinco décadas de presencia internacional",
+"ts": 1798687336
+},
+{
+"title": "La misión de 48 años de FPNUL en el sur del Líbano termina oficialmente hoy",
+"ts": 1798687336
 }
 ],
 "diag": {
@@ -183,28 +239,6 @@
 ]
 },
 "events": [
-{
-"body": "En una continua escalada israelí, aviones de combate lanzaron hoy martes una serie de ataques contra las afueras de Mays al-Jabal-Muhaybib en el sur del Líbano. Se informó que el número de ataques israelíes llegó a 10. Hoy temprano, la altura de Ali al-Tahir y las cercanías de Tallet al-Dabshah en las afueras de Nabatiyeh al-Fawqa fueron objeto de bombardeos de artillería intermitentes. Un dron israelí con trampa explosiva explotó en el tejado de una casa en la ciudad de Shukin, en el sur. Continuos ataques... y desde el pasado 2 de marzo, la guerra israelí contra el Líbano ha provocado la muerte de 4.393 personas y herido a otras 12.441, además del desplazamiento de más de un millón de personas, según las autoridades libanesas. La guerra continúa a pesar de que Israel firmó, con mediación estadounidense el 26 de junio, el acuerdo marco, que estipula su retirada gradual del Líbano, a cambio del despliegue del ejército libanés y el confinamiento de armas al Estado. Israel continúa ocupando zonas en el sur del Líbano, algunas de las cuales han estado en manos del Estado durante mucho tiempo. Décadas después de la guerra, entre 2023 y 2024, su incursión durante la actual guerra superó los 10 kilómetros.",
-"first_ts": 1798551000,
-"msg_id": "1587512947650072659",
-"places": [
-"Nabatieh",
-"Mais al-Jabal"
-],
-"sig": "Nabatieh|aereo",
-"sources": [
-{
-"level": "B",
-"link": "https://www.annahar.com/lebanon/379322/بالفيديو--سلسلة-غارات-إسرائيلية-في-جنوب-لبنان",
-"name": "An-Nahar",
-"origin": "Diario libanés",
-"title": "Vídeo - Una serie de incursiones israelíes en el sur del Líbano",
-"ts": 1798551000
-}
-],
-"type": "aereo",
-"un": false
-},
 {
 "body": "",
 "first_ts": 1798620646,
@@ -306,6 +340,7 @@
 "060eb76aa2c4d522": 1798418646,
 "066bdb5de824ea69": 1798562966,
 "06735284fb04f2d3": 1798671375,
+"06c0f6dd6cfbbd48": 1798687336,
 "07cec563740e3024": 1798583286,
 "0a73a4948b3b7660": 1798671375,
 "0b9bc84f544f9f74": 1798562966,
@@ -328,12 +363,15 @@
 "185de1d86af96aef": 1798209549,
 "186f15dd9df634ff": 1798303032,
 "1902fe203987a16a": 1798125073,
+"190794a6b38b9210": 1798687336,
 "193f519c1410dd4e": 1798534251,
 "198b4053f9291788": 1798125073,
+"1a982fec350a48f2": 1798687336,
 "1aa2f208ac205352": 1798256169,
 "1ae6c7044778ac27": 1798303032,
 "1b411c854a0bbdac": 1798562966,
 "1b59d550f7871e08": 1798229172,
+"1b73f1a4593e9cd7": 1798687336,
 "1eacdd32fff67f37": 1798562966,
 "1fe121f37bb72f9e": 1798242806,
 "206f27982d2cfa65": 1798418646,
@@ -341,8 +379,10 @@
 "21e3d80775bae120": 1798364471,
 "22e8a840e301e412": 1798389485,
 "241503d41a274250": 1798209549,
+"250c03cf434c8270": 1798687336,
 "2537ce113c517c7e": 1798562966,
 "25cf08213570c921": 1798405136,
+"25d5f26ccf425fff": 1798687336,
 "25dedd1a43e7cc50": 1798562966,
 "2629bb83ee2ad09a": 1798364471,
 "2635341113dfd619": 1798303032,
@@ -360,6 +400,7 @@
 "299a351ecd23a8d8": 1798583286,
 "2a25fe06ed6d9517": 1798562966,
 "2a2825c59831790f": 1798625179,
+"2a361855213d7a38": 1798687336,
 "2ba1eb74712f8f23": 1798159406,
 "2c61a7e3cb580284": 1798405136,
 "2c7edaa54c504f2c": 1798583286,
@@ -380,8 +421,10 @@
 "364e64d7a60f2abc": 1798562966,
 "369dabbdab918791": 1798125073,
 "37eeceffa480b28b": 1798329082,
+"385c065f90bbe567": 1798687336,
 "387bffb0ba4d0cd8": 1798209549,
 "38db7241fae94721": 1798562966,
+"38ee8d1093d342fa": 1798687336,
 "39f1c8cdd3f15090": 1798125073,
 "3af080e1bdc132db": 1798229172,
 "3b239e50b4f85ebd": 1798562966,
@@ -421,8 +464,10 @@
 "531f9320eca29be3": 1798562966,
 "536399f899f6d06a": 1798281243,
 "54f76d8377e7dbfa": 1798418646,
+"56c0ebc4bc5e57cf": 1798687336,
 "57e15187b037c7e5": 1798652292,
 "586d54272e0e294d": 1798303032,
+"5924059ffdda6acc": 1798687336,
 "595177548f173218": 1798562966,
 "5955a43e00c1260a": 1798364471,
 "598fee27b8085e53": 1798182069,
@@ -435,6 +480,7 @@
 "5ee87077c836da3f": 1798405136,
 "5f2d236c07442000": 1798562966,
 "5fa14170f144a831": 1798209549,
+"5fdfab9e73ed86fd": 1798687336,
 "5ffe630ffd975f48": 1798562966,
 "613533dead100276": 1798125073,
 "623969a3a803eb83": 1798209549,
@@ -454,6 +500,7 @@
 "6c4929e5971be70d": 1798209549,
 "6c73fb3eb16ebeb8": 1798625179,
 "6ca7e2760f56844e": 1798303032,
+"6d7b98605aec17b6": 1798687336,
 "6e20adb28606acce": 1798652292,
 "6e9ab60cbb9f27cf": 1798625179,
 "6eb6b7829ff5581b": 1798583286,
@@ -464,12 +511,10 @@
 "710cdc433e1ede55": 1798671375,
 "72534c5625e31766": 1798562966,
 "75f5fb96dc00266f": 1798583286,
-"75f826f0522100a5": 1798076581,
 "76624334ce0a646a": 1798418646,
 "779166530e4ef252": 1798562966,
 "788d2bd25a7958ad": 1798562966,
 "79b569a0d6a8ded2": 1798562966,
-"79c8de8d3de8568b": 1798076581,
 "7afc4e1ebbbf8c49": 1798329082,
 "7b13e8a53bd235a2": 1798303032,
 "7b5094b0cabbeff6": 1798303032,
@@ -491,6 +536,7 @@
 "8648bf1e7d4199c0": 1798144699,
 "870274c3ac47ed4c": 1798405136,
 "870954b32bdf133c": 1798418646,
+"87830189111f22b6": 1798687336,
 "897b4b4909b01b4d": 1798144699,
 "899643ed404d91a8": 1798209549,
 "8ae196b38800d224": 1798364471,
@@ -504,6 +550,7 @@
 "91aee7ccf187d0f7": 1798534251,
 "91c2b5d333eaaa70": 1798671375,
 "92e6c809dc8abf49": 1798281243,
+"937dbb1e3e389800": 1798687336,
 "93a6e8d4c309427d": 1798534251,
 "93cf400b8f484dfb": 1798562966,
 "93d4f57389087302": 1798583286,
@@ -526,7 +573,6 @@
 "9c2b6742b2d66297": 1798389485,
 "9c989926f21c14d2": 1798562966,
 "9d77235d61a9ca5b": 1798125073,
-"9e9bbb4ca92bdac3": 1798076581,
 "9ffe32f602577401": 1798144699,
 "a0327f47656b56f6": 1798389485,
 "a05e5113e7c8a547": 1798534251,
@@ -547,6 +593,7 @@
 "ad0ff1cb85387730": 1798144699,
 "ad7815b48b143f00": 1798562966,
 "ae002ee49a674a68": 1798534251,
+"ae2bec5934e25b75": 1798687336,
 "af66594ae46ca0e9": 1798562966,
 "afc5d86bcb6073db": 1798389485,
 "b1c197da841d4e9f": 1798209549,
@@ -555,6 +602,7 @@
 "b2cadead22c20475": 1798125073,
 "b32c8a0e6a3c7814": 1798562966,
 "b408c24dd671f872": 1798303032,
+"b53ebae649c08000": 1798687336,
 "b57cd220bcc49254": 1798209549,
 "b588933076f720d1": 1798562966,
 "b7095693bcc095ac": 1798671375,
@@ -567,8 +615,10 @@
 "b95b9ef271eab4af": 1798652292,
 "b9cb99c185ae8d0c": 1798625179,
 "ba4124804cca28da": 1798098811,
+"bab975406166d863": 1798687336,
 "bb9f0d72295b428d": 1798316718,
 "bbaf920b3d16e027": 1798583286,
+"bc343319ce863129": 1798687336,
 "bc6e4218ffd65a3d": 1798671375,
 "bcbd6e6784f605c8": 1798652292,
 "bece8ebac388ffd2": 1798652292,
@@ -584,8 +634,10 @@
 "c4a1f820f9214d86": 1798125073,
 "c6c0459d247d6b4f": 1798125073,
 "c70ac1ecef98f3b2": 1798281243,
+"c7f247389908061d": 1798687336,
 "c7fc7c98effcdf52": 1798652292,
 "c80d59a357c602cb": 1798480898,
+"c81c0bbfe24148a6": 1798687336,
 "c8e46a48ea5cbe75": 1798562966,
 "cc51f9beaaf4d489": 1798281243,
 "cc7118db450eca39": 1798534251,
@@ -613,13 +665,13 @@
 "da25f05916bd166c": 1798125073,
 "db84ae68b365f67d": 1798534251,
 "dc1b53ecfab487b5": 1798229172,
-"dc663d9bb2ee49ff": 1798076581,
 "dda3168fd4aa161a": 1798534251,
 "de479596185d5b35": 1798281243,
 "de7fed70b4b2c790": 1798534251,
 "deda6215919db1c1": 1798671375,
 "df231d4fcf754293": 1798144699,
 "df69cc9e95c5c63d": 1798534251,
+"e0cdf85d24b1c4b0": 1798687336,
 "e14e0a0d60bb6885": 1798625179,
 "e429cad9be9ad286": 1798671375,
 "e5186a54c11e0447": 1798534251,
@@ -649,14 +701,14 @@
 "f34b3853fa8408c9": 1798329082,
 "f3d67ba9d60b5b97": 1798562966,
 "f3fc49997aa8e7e6": 1798209549,
-"f4adf88cb82acc45": 1798076581,
+"f3fd3f6be902cb34": 1798687336,
+"f44d6c7035279057": 1798687336,
 "f5b4de104701fbdd": 1798562966,
 "f6980ce06cc8aba7": 1798098811,
 "f836c5129e036632": 1798583286,
 "f9de20808e2550e5": 1798242806,
 "fa386adf52f144b0": 1798418646,
 "fb4666798e0ddab9": 1798125073,
-"fc6b674f8e65586d": 1798076581,
 "fca4cca1bfae0224": 1798583286,
 "fce8a2946d6f4c8c": 1798229172,
 "fe82c4dec660bed1": 1798625179,
