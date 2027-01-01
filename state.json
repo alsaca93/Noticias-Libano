@@ -1,62 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "La FPNUL cierra el 31 de diciembre y los 761 soldados de Italia no tienen fecha de salida",
-"ts": 1798687336
-},
-{
-"title": "Guterres elogia el papel de la FPNUL con el fin de su misión en el Líbano",
-"ts": 1798687336
-},
-{
-"title": "Naciones Unidas anuncia el fin del mandato de FPNUL en Líbano y el inicio de su retirada gradual",
-"ts": 1798687336
-},
-{
-"title": "La FPNUL pone fin a 48 años en el Líbano y comienza su viaje de retirada",
-"ts": 1798687336
-},
-{
-"title": "Urgente | Portavoz del Secretario General de las Naciones Unidas: FPNUL concluye hoy su mandato e iniciará un proceso de retirada ordenada del #Líbano",
-"ts": 1798687336
-},
-{
-"title": "Antes de su partida, Antonio Guterres saluda a la FPNUL y pide a los hutíes que liberen a los empleados de la ONU",
-"ts": 1798687336
-},
-{
-"title": "Declaración atribuible al Portavoz del Secretario General – sobre la conclusión del mandato de la FPNUL",
-"ts": 1798687336
-},
-{
-"title": "Naciones Unidas: FPNUL finaliza su mandato en Líbano e inicia una retirada organizada que se completará dentro de un año",
-"ts": 1798687336
-},
-{
-"title": "Los cascos azules se despiden del Líbano tras casi 50 años donde dejan un escenario incierto",
-"ts": 1798687336
-},
-{
-"title": "El jefe de la ONU pide la retirada israelí del Líbano mientras expira el mandato de mantenimiento de la paz de 48 años",
-"ts": 1798687336
-},
-{
-"title": "La FINUL termina su mandato en Líbano y emprende una retirada que durará un año",
-"ts": 1798687336
-},
-{
-"title": "La FINUL concluye su mandato e inicia su retirada de Líbano en el plazo de un año",
-"ts": 1798687336
-},
-{
-"title": "Líbano se prepara para la salida de los cascos azules tras casi cinco décadas de presencia internacional",
-"ts": 1798687336
-},
-{
-"title": "La misión de 48 años de FPNUL en el sur del Líbano termina oficialmente hoy",
-"ts": 1798687336
-},
-{
 "title": "Antes de abandonar la ONU, António Guterres elogia la labor de la FPNUL",
 "ts": 1798715920
 },
@@ -631,6 +575,34 @@
 {
 "title": "La seguridad del norte de Israel después de la FPNUL",
 "ts": 1798761334
+},
+{
+"title": "La finalización del mandato de la FPNUL en el sur del Líbano da inicio a un plazo de un año para reducir sus operaciones.",
+"ts": 1798779344
+},
+{
+"title": "El cambio de Gobierno y la retirada de la FPNUL no influyen en las acciones de Israel contra Hezbolá",
+"ts": 1798779344
+},
+{
+"title": "Líbano: el fin del mandato de la FPNUL abre un período de incertidumbre",
+"ts": 1798779344
+},
+{
+"title": "La FPNUL pone fin a la coordinación entre Israel y el Líbano al comenzar la retirada de las tropas",
+"ts": 1798779344
+},
+{
+"title": "La FPNUL pone fin a su mandato en el Líbano",
+"ts": 1798779344
+},
+{
+"title": "Portavoz de la FPNUL desde las localidades fronterizas: Destrucción generalizada, desaparición de puntos de referencia y zonas que siguen estando deshabitadas",
+"ts": 1798779344
+},
+{
+"title": "Retirada de la FINUL cierra casi 50 años de misión en Líbano",
+"ts": 1798779344
 }
 ],
 "diag": {
@@ -643,37 +615,10 @@
 "toi"
 ],
 "traductores": [
-"google"
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1798640261,
-"msg_id": "1587887607487144008",
-"places": [],
-"sig": "UNIFIL|otro",
-"sources": [
-{
-"level": "B",
-"link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPeGRxRVlBRmpwdWd6eXkxc0JjSzN0MDlJZ0RuLWk3eVBDRnVxUjRrLU1QMGtwZjdHdnlqWWNyYTE2R3V5V0NralI1SXZwaHJwM0JqN1Q2S2lJU1BMRFN3dVNIZkM0UENxcFY1T1dhMy16T1E4djQ2MU52LWh4bDE5VmN0YWMwR2R2TVV5SHpkUmp3b3hUY09nTEQycTNabDh5VkF2V0N3aEd3dlk4WjNuSG9Ba0NOZTlESWttdTRucjNaQWlMOWdWbk5NNU03VGIxVEVObE1wWWtxeXNTbWZST1RtbmpsSWRtUmMtQlpCNF94TXFXbG1PaVQ2UG1nSkJEaEUzSkdjOXVSYkdjWFNHYkFnZ1NiWUN3S1FTU1d4ejAwaVk0REl0UWMtQ2ZXNWgtQWdwU0xsODFnaC10bmVqZXRoWXpJVm9CR2VMOUIyOA?oc=5",
-"name": "المركزية (vía Google News)",
-"origin": "Medio libanés o árabe",
-"title": "Líbano 2026 Entre el desafío del partido, la ocupación de Israel y el vacío de la FPNUL, la cobertura saudí y parlamentaria del Estado... Al-Dosari: El apoyo a las decisiones gubernamentales Hezbollah se intensifica “circunstancialmente” en la calle: un ataque a los ciudadanos y un discurso de Qasim",
-"ts": 1798640261
-},
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVdCbkR5UVZUTUE2V2J3NDRXWHdiZmpVQzBXTGR0WWFFY2JpX01WNnRTX0dGY2NCTnp0NlN2blVCaVB3YkVkOUNYR1UxbnZHNElMdW9QNFR6a0h3TmxZUVlYOHB1bFVpM1ZNLTc0NUFRWmoxZnpwY3lFSjdTeUp3U1pwd1NRemhGRG51YUdZczRZNGZNdjNFbk5rNjQ2X2pOY1BpcEQwS2lnRkxKNXV0dVFjV3ZoTEgwM2tuaVdzeEljQdIBwgFBVV95cUxQZmVDckFmVXhHTkM4YzlBUmoyckx6UUs3V3pXVDdQWUowaGNDVmNyZEdkYkZmU21kbWx3ZEgyajZIMUNuY2JvZFJnWlloTlR5RnB1MnZndllQVmJDbTVRV04yMm43OFVyaDBIM2VVY2VsTUlLdWNTTGgyVS1TaVB1OG9oQVpXQUtVa2VFSGRtaFAwb1dueS1MSkJjaWd3NE9yQjJXU1ZjUGtrei1IeXo2ZTljS0p6Nzdfamd2V1dQbEdZQQ?oc=5",
-"name": "El Periódico (vía Google News)",
-"origin": "Vía Google News",
-"title": "Los cascos azules españoles hacen sus últimas patrullas en el Líbano: comienza el fin de su misión",
-"ts": 1798693298
-}
-],
-"type": "otro",
-"un": true
-},
 {
 "body": "La familia real británica solía reunirse para asistir a la misa anual de temporada festiva en Sandringham, pero este año, la reina Camilla estuvo ausente, lo que generó dudas sobre su estado de salud. El rey Carlos explicó que padecía gripe estacional, revelando la evolución de su condición. En los detalles del estado de la reina Camilla, en la reunión que se celebra anualmente en la que miembros de la familia real británica se reúnen con el público, el rey Carlos respondió a una pregunta de uno de los asistentes sobre el estado de la reina Camilla, explicando que estaba mejorando pero padecía una tos fuerte. El Palacio de Buckingham emitió un comunicado diciendo que la reina se estaba recuperando de la gripe estacional, pero los médicos le aconsejaron que diera prioridad al reposo. El comunicado también afirma: La Reina está muy decepcionada por no poder asistir a la tradicional misa, además de no tener la oportunidad de agradecer al público el apoyo y los buenos sentimientos. Señalando que se supone que la Reina se preparará en 2027 para emprender su primera gira en solitario por el extranjero antes de cumplir 80 años en julio. Es probable que esta c",
 "first_ts": 1798653660,
@@ -799,10 +744,12 @@
 "066bdb5de824ea69": 1798562966,
 "06735284fb04f2d3": 1798671375,
 "06c0f6dd6cfbbd48": 1798687336,
+"079aa6acb57979ca": 1798779344,
 "07cec563740e3024": 1798583286,
 "0a73a4948b3b7660": 1798671375,
 "0a8559563a9cd504": 1798715920,
 "0aa2cffc4c9ba325": 1798761334,
+"0ae59bf0403baa94": 1798779344,
 "0b3958e62c7fcf57": 1798715920,
 "0b9bc84f544f9f74": 1798562966,
 "0bc477ddb80b54a1": 1798329082,
@@ -810,6 +757,7 @@
 "0bdf76bcd4f334dc": 1798743150,
 "0cad34a98255c872": 1798182069,
 "0cd2d05bca357b83": 1798743150,
+"0d01135778570358": 1798779344,
 "0d08e1d5c7c84437": 1798562966,
 "0ddd8b0fbf425bb1": 1798508666,
 "0e784a6bd2c61722": 1798562966,
@@ -854,6 +802,7 @@
 "2195bbc22e20c5ca": 1798715920,
 "21e3d80775bae120": 1798364471,
 "22e8a840e301e412": 1798389485,
+"22e9c6a63f9d8457": 1798779344,
 "241503d41a274250": 1798209549,
 "250c03cf434c8270": 1798687336,
 "2537ce113c517c7e": 1798562966,
@@ -875,12 +824,12 @@
 "28c3ee57d513c227": 1798480898,
 "28d38088a1d5336b": 1798652292,
 "28db82319b3483f1": 1798625179,
+"2936ae4bb7ebb1c3": 1798779344,
 "29969b5cff9c4e3e": 1798652292,
 "299a351ecd23a8d8": 1798583286,
 "2a25fe06ed6d9517": 1798562966,
 "2a2825c59831790f": 1798625179,
 "2a361855213d7a38": 1798687336,
-"2ba1eb74712f8f23": 1798159406,
 "2c61a7e3cb580284": 1798405136,
 "2c7edaa54c504f2c": 1798583286,
 "2d1cbe383ffcc173": 1798715920,
@@ -998,6 +947,7 @@
 "659101d479a6634d": 1798562966,
 "65fbf0542377d7dd": 1798761334,
 "672501eb523875cc": 1798715920,
+"69cca68a4785f177": 1798779344,
 "6a155963147b7ab3": 1798671375,
 "6a18a4f4dcead366": 1798303032,
 "6a2bf4fc9647b281": 1798418646,
@@ -1159,6 +1109,7 @@
 "a7fbb3a8aaab9e4a": 1798303032,
 "a808c6a2842f90ce": 1798671375,
 "a8b39a0371719c05": 1798281243,
+"aab1902a5bb29e47": 1798779344,
 "aabfb8b9ebcfb437": 1798562966,
 "aad29741815d3b98": 1798562966,
 "aaf09fb0d398d552": 1798715920,
@@ -1168,6 +1119,7 @@
 "ad7815b48b143f00": 1798562966,
 "ad90453dde2e2946": 1798715920,
 "ae002ee49a674a68": 1798534251,
+"ae261af59df75d73": 1798779344,
 "ae2bec5934e25b75": 1798687336,
 "af1c647268569705": 1798761334,
 "af66594ae46ca0e9": 1798562966,
@@ -1192,6 +1144,7 @@
 "b75a75e361316e3a": 1798534251,
 "b7ae842f408dbb05": 1798715920,
 "b7b931136260fafe": 1798715920,
+"b7bd5b52baa265a2": 1798779344,
 "b7c8854bdc204d2c": 1798715920,
 "b7cc2a2f4e8badb5": 1798761334,
 "b7d74fb5430f0891": 1798329082,
@@ -1258,6 +1211,7 @@
 "d2e7942a89ca8d72": 1798671375,
 "d3246e1d248325b3": 1798562966,
 "d327f6a270a231eb": 1798562966,
+"d39ddd8aee727a0e": 1798779344,
 "d3f4e21c9b26d041": 1798715920,
 "d40e289379df1a5f": 1798743150,
 "d551ccaa803b9707": 1798715920,
