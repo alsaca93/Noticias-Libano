@@ -1,34 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "La finalización del mandato de la FPNUL en el sur del Líbano da inicio a un plazo de un año para reducir sus operaciones.",
-"ts": 1798779344
-},
-{
-"title": "El cambio de Gobierno y la retirada de la FPNUL no influyen en las acciones de Israel contra Hezbolá",
-"ts": 1798779344
-},
-{
-"title": "Líbano: el fin del mandato de la FPNUL abre un período de incertidumbre",
-"ts": 1798779344
-},
-{
-"title": "La FPNUL pone fin a la coordinación entre Israel y el Líbano al comenzar la retirada de las tropas",
-"ts": 1798779344
-},
-{
-"title": "La FPNUL pone fin a su mandato en el Líbano",
-"ts": 1798779344
-},
-{
-"title": "Portavoz de la FPNUL desde las localidades fronterizas: Destrucción generalizada, desaparición de puntos de referencia y zonas que siguen estando deshabitadas",
-"ts": 1798779344
-},
-{
-"title": "Retirada de la FINUL cierra casi 50 años de misión en Líbano",
-"ts": 1798779344
-},
-{
 "title": "Tras la FPNUL, Francia se moviliza para apoyar al Ejército libanés en el sur",
 "ts": 1798809699
 },
@@ -427,6 +399,30 @@
 {
 "title": "Internacional - La FPNUL informa de que ha comenzado su retirada",
 "ts": 1798854414
+},
+{
+"title": "La FPNUL inicia su retirada gradual del Líbano tras casi cinco décadas",
+"ts": 1798878835
+},
+{
+"title": "La Finul, la misión de la ONU en Líbano, inicia su retirada del país aunque habrá tropas españolas hasta el próximo mes de mayo",
+"ts": 1798878835
+},
+{
+"title": "La FPNUL inicia la reducción y retirada seguras y ordenadas de las tropas del sur del Líbano",
+"ts": 1798878835
+},
+{
+"title": "El mandato de la FPNUL finaliza tras 48 años; 625 soldados ghaneses se retirarán del Líbano en 2027",
+"ts": 1798878835
+},
+{
+"title": "Líbano en una espiral de escalada… Presión interna, enfrentamiento entre Estados Unidos e Irán y retirada de la FPNUL",
+"ts": 1798878835
+},
+{
+"title": "Más allá de la FPNUL… La soberanía se construye, no se hereda",
+"ts": 1798878835
 }
 ],
 "diag": {
@@ -443,28 +439,6 @@
 ]
 },
 "events": [
-{
-"body": "Este jueves por la tarde, el primer ministro libanés, Nawaf Salam, envió un mensaje de felicitación a todos los libaneses con motivo de la víspera de Año Nuevo. Dijo en un mensaje en video publicado en su página en el Pasamos por una guerra que le costó mucho a nuestro país; Con vidas, destrucción y medios de vida. Pero incluso en el punto álgido de la guerra, los libaneses nos apoyamos unos a otros. Gracias a esta solidaridad entre nosotros, pudimos, como Estado y sociedad juntos, enfrentar una crisis de desplazamiento que afectó a más de un millón de nuestro pueblo y evitar una catástrofe humanitaria y política mucho mayor. Y añadió: Recordemos, aunque sea rápidamente, lo que pudimos lograr a pesar de todas estas circunstancias difíciles. Hace apenas una semana, el primer vuelo comercial despegó hacia el aeropuerto René Mouawad, y un viejo sueño se hizo realidad para nuestro pueblo en Akkar y en el norte y para todos los libaneses. Hemos recorrido un largo camino para restablecer la confianza entre el Líbano y sus hermanos árabes. Señaló que uno de los frutos de estos esfuerzos es que nuestros productos libaneses regresaron a los mercados saudíes después de unos cinco años.",
-"first_ts": 1798731480,
-"msg_id": "1588268689151758452",
-"places": [
-"Nabatieh",
-"Zawtar"
-],
-"sig": "Nabatieh|aereo",
-"sources": [
-{
-"level": "B",
-"link": "https://www.annahar.com/lebanon/379985/رسالة-تهنئة-من-سلام-إلى-اللبنانيين-وعد-بأنني-مستمر-في-هذه-المسيرة",
-"name": "An-Nahar",
-"origin": "Diario libanés",
-"title": "Un mensaje de felicitación de Salam a los libaneses: “Una promesa de que continuaré por este camino”.",
-"ts": 1798731480
-}
-],
-"type": "aereo",
-"un": true
-},
 {
 "body": "",
 "first_ts": 1798782641,
@@ -695,7 +669,6 @@
 "1a39afce3be10ef5": 1798715920,
 "1a684fc80c749e70": 1798809699,
 "1a982fec350a48f2": 1798687336,
-"1aa2f208ac205352": 1798256169,
 "1ad1da17d0ea664f": 1798809699,
 "1ae6c7044778ac27": 1798303032,
 "1b411c854a0bbdac": 1798562966,
@@ -824,6 +797,7 @@
 "456659e6e044e391": 1798743150,
 "478bc39b774fc1f6": 1798303032,
 "4799a501921e0823": 1798836928,
+"47dd1f7f2e284318": 1798878835,
 "488227d0309bb94b": 1798715920,
 "49179d52480f2e86": 1798715920,
 "4972d70058bcdeb5": 1798836928,
@@ -970,7 +944,6 @@
 "7c550e9bfd72dd70": 1798836928,
 "7c63a8ffe8458116": 1798715920,
 "7cbcea62295b5f31": 1798562966,
-"7d3228d960a4966c": 1798256169,
 "7f03c9c1147eb9e5": 1798389485,
 "7f3da0a872e520bb": 1798715920,
 "80b6f87d2a90e566": 1798652292,
@@ -1053,6 +1026,7 @@
 "98556c82b270dd87": 1798534251,
 "9863ef61ee48aaad": 1798329082,
 "98c376c5178e13f4": 1798583286,
+"98e7c069a7af1af3": 1798878835,
 "99068c5c843617bd": 1798303032,
 "99b10c27e37bd551": 1798715920,
 "99d4c3d8ec4026e5": 1798715920,
@@ -1119,6 +1093,7 @@
 "ae002ee49a674a68": 1798534251,
 "ae261af59df75d73": 1798779344,
 "ae2bec5934e25b75": 1798687336,
+"aef657cb0f23bc20": 1798878835,
 "af1c647268569705": 1798761334,
 "af375a8e4562087e": 1798809699,
 "af66594ae46ca0e9": 1798562966,
@@ -1213,6 +1188,7 @@
 "c9c2f3219dfadabe": 1798715920,
 "ca0d2186b348c504": 1798743150,
 "ca37d87d8bc240ee": 1798809699,
+"ca57f8693d035b26": 1798878835,
 "cc51f9beaaf4d489": 1798281243,
 "cc7118db450eca39": 1798534251,
 "cce313e9a1b17a94": 1798364471,
@@ -1263,6 +1239,7 @@
 "dead70eaa14953df": 1798715920,
 "deb478a8f372fb5d": 1798836928,
 "deda6215919db1c1": 1798671375,
+"df21914c6b645971": 1798878835,
 "df65a339aa91647e": 1798743150,
 "df69cc9e95c5c63d": 1798534251,
 "df787c5081b95bb2": 1798743150,
@@ -1274,6 +1251,7 @@
 "e0cdf85d24b1c4b0": 1798687336,
 "e14e0a0d60bb6885": 1798625179,
 "e1bb02b75b73e093": 1798836928,
+"e303a7eed063a9c8": 1798878835,
 "e36237634cd321ae": 1798715920,
 "e3c8945b3e67dd05": 1798836928,
 "e429cad9be9ad286": 1798671375,
@@ -1345,6 +1323,7 @@
 "f76491ec718378a7": 1798836928,
 "f836c5129e036632": 1798583286,
 "f85150e0ae713822": 1798743150,
+"f8f7a71c4a1d0968": 1798878835,
 "f984ac1812a86ad4": 1798836928,
 "f9d8c6c30ac75b65": 1798836928,
 "f9e2abd879f6469f": 1798809699,
