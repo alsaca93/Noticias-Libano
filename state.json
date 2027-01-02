@@ -1,62 +1,6 @@
 {
 "ctx_titles": [
 {
-"title": "El Líbano da la bienvenida al nuevo año pasando página sobre la FPNUL",
-"ts": 1798761334
-},
-{
-"title": "Las fuerzas de paz de la ONU comenzarán su retirada gradual del Líbano después de casi 49 años",
-"ts": 1798761334
-},
-{
-"title": "Finaliza la misión de paz de la ONU en el Líbano",
-"ts": 1798761334
-},
-{
-"title": "Líbano: “Despertar una mañana y decir que la FPNUL ya no está ahí es inimaginable”",
-"ts": 1798761334
-},
-{
-"title": "Israel tiene buenos motivos para no lamentar el fin del mandato de la FINUL",
-"ts": 1798761334
-},
-{
-"title": "Inter de Francia. . El fin del mandato de la FPNUL en el sur del Líbano, a partir del 1 de enero de 2027, genera temores de un preocupante vacío de seguridad en una región fronteriza en gran medida devastada por los bombardeos israelíes. Pascal Confavreux, portavoz del Ministerio para Europa y de Asuntos Exteriores, confirma la necesidad del país de \"resurgir un Estado libanés\".\n\nPara saber más, escuche Le 6/9 de Nicolas Teillard ➡️ https://l.franceinter.fr/CiR",
-"ts": 1798761334
-},
-{
-"title": "La ONU señala las violaciones israelíes mientras la FPNUL se prepara para retirarse del Líbano",
-"ts": 1798761334
-},
-{
-"title": "- Fin del mandato de la FPNUL en el Líbano",
-"ts": 1798761334
-},
-{
-"title": "Después de la FPNUL: ¿quién documentará las violaciones y garantizará las conexiones con el sur del Líbano?",
-"ts": 1798761334
-},
-{
-"title": "El Líbano recibe el Año Nuevo con frágiles esperanzas y Hezbolá persiste en las provocaciones",
-"ts": 1798761334
-},
-{
-"title": "Beirut, deseos de Aoun y FPNUL | Lo imprescindible del 1 de enero de 2027 a medianoche",
-"ts": 1798761334
-},
-{
-"title": "FPNUL en el sur del Líbano... 15 mil soldados después de la guerra de 2006 y más de 7 mil de 45 países en 2026",
-"ts": 1798761334
-},
-{
-"title": "Informe internacional - Líbano: con soldados franceses de la FPNUL, a las puertas de la zona ocupada",
-"ts": 1798761334
-},
-{
-"title": "La seguridad del norte de Israel después de la FPNUL",
-"ts": 1798761334
-},
-{
 "title": "La finalización del mandato de la FPNUL en el sur del Líbano da inicio a un plazo de un año para reducir sus operaciones.",
 "ts": 1798779344
 },
@@ -443,6 +387,46 @@
 {
 "title": "مراسل \"ليبانون ديبايت\": الطيران الحربي الإسرائيلي أغار على بلدة كفرتبنيت على دفعتين",
 "ts": 1798836928
+},
+{
+"title": "De los marines a la FPNUL... Etapas de la intervención militar extranjera en el Líbano...",
+"ts": 1798854414
+},
+{
+"title": "La fuerza de mantenimiento de la paz de la ONU inicia una retirada «ordenada» de un año de duración del Líbano",
+"ts": 1798854414
+},
+{
+"title": "Novedad: Estados Unidos se esfuerza por sustituir a la FPNUL por empresas de seguridad privadas, pero actualmente la prioridad es Siria, donde Washington está trabajando para establecer un entendimiento de seguridad entre Siria e Israel.",
+"ts": 1798854414
+},
+{
+"title": "49 años después de su creación, la Fuerza Provisional de las Naciones Unidas en el Líbano (FPNUL) inicia su retirada.",
+"ts": 1798854414
+},
+{
+"title": "Las fuerzas de paz de la ONU comienzan a retirarse del Líbano tras finalizar su mandato",
+"ts": 1798854414
+},
+{
+"title": "Con el inicio de la retirada de la FPNUL, Israel intensifica sus incursiones en el sur del Líbano https://hdth.tv/ypm4c",
+"ts": 1798854414
+},
+{
+"title": "Tariq Touhami: El fin de la misión de la FPNUL podría volver a generar tensión en el sur del Líbano",
+"ts": 1798854414
+},
+{
+"title": "FPNUL: Hoy ha comenzado el proceso de reducción y retirada segura y ordenada de nuestras fuerzas tras la finalización del mandato de la fuerza ayer. · Shams",
+"ts": 1798854414
+},
+{
+"title": "Dra. Sahar Arnaout: La retirada de la FPNUL del sur del Líbano plantea nuevos desafíos en materia de seguridad y humanitarios",
+"ts": 1798854414
+},
+{
+"title": "Internacional - La FPNUL informa de que ha comenzado su retirada",
+"ts": 1798854414
 }
 ],
 "diag": {
@@ -455,30 +439,10 @@
 "toi"
 ],
 "traductores": [
-"mymemory",
-"ninguno"
+"mymemory"
 ]
 },
 "events": [
-{
-"body": "",
-"first_ts": 1798713012,
-"msg_id": "1588154508389916836",
-"places": [],
-"sig": "UNIFIL|otro",
-"sources": [
-{
-"level": "?",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3A5WVhsNExENENVbVR6STdRTnQwOE13YUJ1MTgtTzFKREV6YjNGWUY4cUNyMUNiMUpYY2Y5VXZpZTh1eEZGRkpzMm02RjZvaHd4M1ZWeTNPSG5yWUthSGxTRld0MjVkUWRwZlFhQUJicmNmTHZBNkptUkVYYWpEV0xKVUJ3Mi1oRHNqREdIYzdGZHo1dGJaUUNIOW02dXRyVkdDd2s0XzlTVWRkSENMMXNfNTFVX2tyMTJ5dF9JbWVrRXNsdEJkb0lvckloZnIwNHfSAdcBQVVfeXFMTWFUeFZwaEY0SXpiR2xZNDJRb2N6ZkF4UDBJd3VzLW5ZRW1ObkZtWjJpT0xWNWg5UG9JOVVLQkI3VjdjR0FMQlJ6SEI0NVIwdkVnNmtTTU1uU0huSF9TWTNPT1FMSzQyWjVtbzFWSmdFbnc1TkRkdHQwMjAtOGZ5QmpkSWRCREItZ3h1RklYdExDYUhlbXpfYTRXTDVVWVBCbTBaWnJWeEE4ZzBfbnZrbWJMZ01xSE5QSEpPVXg0SDVjRUFESHpKajJ2dFpHRHd6V1hiMUVLalk?oc=5",
-"name": "Times Now (vía Google News)",
-"origin": "Vía Google News",
-"title": "48 años, 346 cascos azules muertos: la FPNUL se retirará del Líbano en diciembre de 2027",
-"ts": 1798713012
-}
-],
-"type": "otro",
-"un": true
-},
 {
 "body": "Este jueves por la tarde, el primer ministro libanés, Nawaf Salam, envió un mensaje de felicitación a todos los libaneses con motivo de la víspera de Año Nuevo. Dijo en un mensaje en video publicado en su página en el Pasamos por una guerra que le costó mucho a nuestro país; Con vidas, destrucción y medios de vida. Pero incluso en el punto álgido de la guerra, los libaneses nos apoyamos unos a otros. Gracias a esta solidaridad entre nosotros, pudimos, como Estado y sociedad juntos, enfrentar una crisis de desplazamiento que afectó a más de un millón de nuestro pueblo y evitar una catástrofe humanitaria y política mucho mayor. Y añadió: Recordemos, aunque sea rápidamente, lo que pudimos lograr a pesar de todas estas circunstancias difíciles. Hace apenas una semana, el primer vuelo comercial despegó hacia el aeropuerto René Mouawad, y un viejo sueño se hizo realidad para nuestro pueblo en Akkar y en el norte y para todos los libaneses. Hemos recorrido un largo camino para restablecer la confianza entre el Líbano y sus hermanos árabes. Señaló que uno de los frutos de estos esfuerzos es que nuestros productos libaneses regresaron a los mercados saudíes después de unos cinco años.",
 "first_ts": 1798731480,
@@ -631,6 +595,22 @@
 "origin": "TV libanesa",
 "title": "Nuevo corresponsal: Ataque contra la localidad de Kafr Tibnit, en el distrito de Nabatieh",
 "ts": 1798836242
+},
+{
+"level": "C",
+"link": "https://t.me/alakhbar_news/104820",
+"name": "Al Akhbar (Telegram)",
+"origin": "Diario libanés afín a Hezbolá",
+"title": "«Agencia Nacional»: Un ataque israelí se dirige contra los alrededores de la zona del cruce en Kafr Tibnit",
+"ts": 1798838512
+},
+{
+"level": "C",
+"link": "https://t.me/alakhbar_news/104821",
+"name": "Al Akhbar (Telegram)",
+"origin": "Diario libanés afín a Hezbolá",
+"title": "«Agencia Nacional»: Un ataque israelí se dirige contra la zona situada entre las localidades de Nabatieh al-Fawqa y Kafr Tibnit.",
+"ts": 1798840146
 }
 ],
 "type": "aereo",
@@ -673,6 +653,7 @@
 "094f5452b087c307": 1798836928,
 "09a3377d85dfb187": 1798836928,
 "0a73a4948b3b7660": 1798671375,
+"0a7df38169ae4139": 1798854414,
 "0a8559563a9cd504": 1798715920,
 "0aa2cffc4c9ba325": 1798761334,
 "0ae59bf0403baa94": 1798779344,
@@ -706,6 +687,7 @@
 "1615487884415547": 1798281243,
 "16679d672c674978": 1798743150,
 "167ae261e95d5f7a": 1798715920,
+"178ec8ac5ea4468d": 1798854414,
 "186f15dd9df634ff": 1798303032,
 "190794a6b38b9210": 1798687336,
 "193f519c1410dd4e": 1798534251,
@@ -732,7 +714,6 @@
 "1f48a8876b3e859f": 1798715920,
 "1f8256f2b13cf07c": 1798715920,
 "1f8af2a892d28b54": 1798836928,
-"1fe121f37bb72f9e": 1798242806,
 "206f27982d2cfa65": 1798418646,
 "20b659e424ca1f45": 1798809699,
 "20cc9537153594a2": 1798715920,
@@ -740,6 +721,7 @@
 "2195bbc22e20c5ca": 1798715920,
 "21e3d80775bae120": 1798364471,
 "224a816f8fc69e10": 1798809699,
+"229b4a73bc528fa9": 1798854414,
 "22e8a840e301e412": 1798389485,
 "22e9c6a63f9d8457": 1798779344,
 "250c03cf434c8270": 1798687336,
@@ -768,6 +750,7 @@
 "299a351ecd23a8d8": 1798583286,
 "2a25fe06ed6d9517": 1798562966,
 "2a2825c59831790f": 1798625179,
+"2a2d7aaacf291b09": 1798854414,
 "2a361855213d7a38": 1798687336,
 "2adf8d0a5d89e125": 1798809699,
 "2be6255ba3eaad62": 1798836928,
@@ -785,6 +768,7 @@
 "3218db3be56914c9": 1798715920,
 "321faf9bcc247bb5": 1798652292,
 "32ec36f72df1ae42": 1798715920,
+"32ff38248ba74f45": 1798854414,
 "330575eb96c66185": 1798715920,
 "3317c07443042112": 1798508666,
 "33ec15f8a6ad48d6": 1798389485,
@@ -799,6 +783,7 @@
 "3671a063b12b0515": 1798836928,
 "368ef9ec7c4d7fcd": 1798761334,
 "36ed50ab3ca56f95": 1798743150,
+"3778c98ccfb8a607": 1798854414,
 "37eeceffa480b28b": 1798329082,
 "3805bed1324ca0ac": 1798836928,
 "385c065f90bbe567": 1798687336,
@@ -879,10 +864,12 @@
 "5471626b041ad0ab": 1798836928,
 "5479509935e6f299": 1798809699,
 "54f76d8377e7dbfa": 1798418646,
+"55f9e9d896e1bb14": 1798854414,
 "5609df7e83f13752": 1798809699,
 "561e23bfe79eaab1": 1798715920,
 "56af98b8f501997e": 1798836928,
 "56c0ebc4bc5e57cf": 1798687336,
+"57626b126a9e233d": 1798854414,
 "57e15187b037c7e5": 1798652292,
 "586d54272e0e294d": 1798303032,
 "5874605ef25bbb2a": 1798761334,
@@ -927,6 +914,7 @@
 "6b211aed66a5a053": 1798671375,
 "6b2a3f2f0b483431": 1798281243,
 "6b5cfb3c3cf37531": 1798625179,
+"6b712440e2402cb1": 1798854414,
 "6bca7ac0fd092270": 1798836928,
 "6bd04c947980e034": 1798364471,
 "6c0d7aca8a483358": 1798583286,
@@ -996,11 +984,11 @@
 "841930c53ef8084a": 1798836928,
 "8474ff1868bbec1a": 1798836928,
 "84f3cd63a66f5ae1": 1798715920,
-"8591eae0fddb9e44": 1798242806,
 "85ef6555c89ff4f0": 1798329082,
 "860ad1f51d753cf1": 1798389485,
 "860c09a1085e84c4": 1798562966,
 "863cf46f6d2209aa": 1798836928,
+"864b3e4f5d59d245": 1798854414,
 "864dd8f7cfb22b6f": 1798715920,
 "8680a5c23db08467": 1798715920,
 "870274c3ac47ed4c": 1798405136,
@@ -1028,6 +1016,7 @@
 "9143590aa1ab08af": 1798562966,
 "91aee7ccf187d0f7": 1798534251,
 "91c2b5d333eaaa70": 1798671375,
+"921f1d68af9f0e69": 1798854414,
 "9258a8aab05f7237": 1798715920,
 "9279d1cadc1adefe": 1798761334,
 "928ca73d3aa2c840": 1798743150,
@@ -1043,7 +1032,6 @@
 "93cf400b8f484dfb": 1798562966,
 "93d4f57389087302": 1798583286,
 "93deb6924bfca10d": 1798809699,
-"93e47f8e11651d24": 1798242806,
 "93e6837c59d148a5": 1798743150,
 "93ecee99c658fbbb": 1798418646,
 "93f4aa88d93fcd61": 1798281243,
@@ -1094,6 +1082,7 @@
 "a0b6cc9c9a3812dc": 1798715920,
 "a12c47ef6e0050ed": 1798836928,
 "a15f8066ea1a5c3e": 1798836928,
+"a16df20da1c460ab": 1798854414,
 "a2120d4c8bb55023": 1798715920,
 "a25347c5661f52b9": 1798562966,
 "a28ba2018520e550": 1798715920,
@@ -1102,6 +1091,7 @@
 "a3b7bfb7aab68e4d": 1798715920,
 "a40e941ff5ee773c": 1798671375,
 "a40ee1f0bba5f1ed": 1798715920,
+"a40f06d9950d9b8f": 1798854414,
 "a4b8645dccbbea35": 1798671375,
 "a575fc923a189434": 1798715920,
 "a593ae0e8274f9c5": 1798715920,
@@ -1124,6 +1114,7 @@
 "ad170f31679e3fd9": 1798836928,
 "ad5f9d150b446048": 1798743150,
 "ad7815b48b143f00": 1798562966,
+"ad89d3fc80bd4d95": 1798854414,
 "ad90453dde2e2946": 1798715920,
 "ae002ee49a674a68": 1798534251,
 "ae261af59df75d73": 1798779344,
@@ -1166,6 +1157,7 @@
 "b9af08509a1eb5ab": 1798836928,
 "b9cb99c185ae8d0c": 1798625179,
 "ba41e632febf8766": 1798743150,
+"ba52ab28125505c1": 1798854414,
 "bab975406166d863": 1798687336,
 "bad5edfbb40217c3": 1798715920,
 "bb3a237e2b6f17d6": 1798761334,
@@ -1202,6 +1194,7 @@
 "c4828fd6e66278d9": 1798715920,
 "c4950ec8e0d5adc2": 1798809699,
 "c501706d10f244ce": 1798836928,
+"c5c35d16f75d1344": 1798854414,
 "c69e5f2acb217e61": 1798743150,
 "c6deba61832da3de": 1798809699,
 "c70ac1ecef98f3b2": 1798281243,
@@ -1258,6 +1251,7 @@
 "d99e9706be3d0f52": 1798715920,
 "d9ac8e7292ef03c1": 1798583286,
 "dabc74275de91a3a": 1798743150,
+"daec88a0648ebd2a": 1798854414,
 "db1e7083318eeeb0": 1798761334,
 "db84ae68b365f67d": 1798534251,
 "dba3c180a2a1c975": 1798715920,
@@ -1297,6 +1291,7 @@
 "e7ceb887b90ccc0b": 1798836928,
 "e886ebd8232de41c": 1798743150,
 "e913419139612af4": 1798303032,
+"e91c5a5e93eb1c29": 1798854414,
 "e95047a9442a09b9": 1798364471,
 "e9672fb89b1c014c": 1798562966,
 "e9b11c23e869474e": 1798836928,
@@ -1323,7 +1318,9 @@
 "ef530ab3c2f99709": 1798534251,
 "ef8825e09099f334": 1798809699,
 "ef89ff623e7d81e6": 1798809699,
+"efef326c3076e9fa": 1798854414,
 "f0c40670ea8f58bb": 1798652292,
+"f12ad9be00b3a80d": 1798854414,
 "f15c6874a3027194": 1798743150,
 "f1ecaef86c725817": 1798715920,
 "f1f4b63ddd26b020": 1798836928,
@@ -1350,7 +1347,6 @@
 "f85150e0ae713822": 1798743150,
 "f984ac1812a86ad4": 1798836928,
 "f9d8c6c30ac75b65": 1798836928,
-"f9de20808e2550e5": 1798242806,
 "f9e2abd879f6469f": 1798809699,
 "fa386adf52f144b0": 1798418646,
 "fb3abad966d0d7a1": 1798836928,
